@@ -1,0 +1,61 @@
+name: Vigilar entradas
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+    inputs:
+      modo:
+        type: choice
+        description: Qué hacer
+        options: [vigilar, prueba, diagnostico]
+        default: vigilar
+      vueltas:
+        description: Vueltas de 10 minutos
+        default: "5"
+
+permissions:
+  contents: write
+  issues: write
+
+# Solo un vigilante a la vez; el siguiente espera y entra cuando termina.
+concurrency:
+  group: vigilante-${{ inputs.modo || 'vigilar' }}
+  cancel-in-progress: false
+
+jobs:
+  vigilar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      GITHUB_TOKEN: ${{ github.token }}
+      MODO: ${{ inputs.modo || 'vigilar' }}
+      VUELTAS: ${{ inputs.vueltas || '5' }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt && playwright install --with-deps chromium
+      - run: python -m unittest -q > pruebas.log 2>&1 || { cat pruebas.log; exit 1; }
+      - name: Vigilar
+        run: |
+          if [ "$MODO" != "vigilar" ]; then python vigilante.py "$MODO"; exit; fi
+          git config user.name "${{ github.repository_owner }}"
+          git config user.email "${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com"
+          fallo=0
+          for i in $(seq 1 "$VUELTAS"); do
+            inicio=$(date +%s)
+            git pull -q --rebase
+            python vigilante.py vigilar || fallo=1
+            git add estado.json
+            if ! git diff --cached --quiet; then
+              git commit -qm "Actualiza el estado" && git pull -q --rebase && git push -q || fallo=1
+            fi
+            resto=$(( 600 - ($(date +%s) - inicio) ))
+            if [ "$i" -lt "$VUELTAS" ] && [ "$resto" -gt 0 ]; then sleep "$resto"; fi
+          done
+          exit $fallo

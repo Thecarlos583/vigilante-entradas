@@ -1,0 +1,202 @@
+"""Una vuelta de vigilancia.  Uso: python vigilante.py [vigilar|prueba|diagnostico]"""
+import json
+import sys
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import avisos
+import fuentes
+from filtro import clasificar
+
+RAIZ = Path(__file__).parent
+CARACAS = timezone(timedelta(hours=-4))
+FALLOS_PARA_AVISAR = 6
+PAGINAS_NUEVAS_POR_VUELTA = 8
+
+
+def cargar(nombre, defecto=None):
+    ruta = RAIZ / nombre
+    return json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else defecto
+
+
+def hora(momento):
+    return momento.astimezone(CARACAS).strftime("%d-%m-%Y %I:%M %p (Caracas)")
+
+
+def recolectar(cfg, estado, navegador, ahora):
+    """Lee todas las fuentes activas. Devuelve las novedades que avisar y las fuentes que respondieron."""
+    nuevas, respondieron, caidas, ya = [], [], [], set(estado.setdefault("noticias_vistas", []))
+    por_revisar = PAGINAS_NUEVAS_POR_VUELTA
+    for fuente in fuentes.todas(cfg):
+        if not fuente.get("activa", True):
+            continue
+        memoria = estado.setdefault("fuentes", {}).setdefault(fuente["id"], {"fallos": 0})
+        try:
+            items, enlaces = fuentes.leer(fuente, navegador)
+        except Exception as e:
+            memoria["fallos"] += 1
+            print(f"FALLA  {fuente['nombre']}: {type(e).__name__}: {str(e)[:90]}")
+            if memoria["fallos"] >= FALLOS_PARA_AVISAR and not memoria.get("avisado"):
+                memoria["avisado"] = True
+                caidas.append(fuente["nombre"])
+            continue
+        memoria["fallos"], memoria["avisado"] = 0, False
+        respondieron.append(fuente["nombre"])
+        primera = not memoria.get("iniciada")
+        memoria["iniciada"] = True
+        es_noticia = fuente["tipo"] == "noticias"
+        vistos = ya if es_noticia else set(memoria.get("vistos", []))
+        conocidos = set(memoria.get("enlaces", []))
+        coincidencias = 0
+
+        for item in items:
+            juicio = clasificar(item, cfg)
+            # página nueva de una boletería que no dice el artista en el enlace: se abre y se lee
+            if (not juicio and fuente["tipo"] == "boleteria" and not primera and por_revisar
+                    and item["url"] not in conocidos and any(d in item["url"] for d in cfg["dominios_boleterias"])):
+                por_revisar -= 1
+                texto = fuentes.pagina_habla_del_artista(item["url"], cfg, navegador)
+                if texto:
+                    item["titulo"] = texto
+                    juicio = clasificar(item, cfg)
+            if not juicio or item["id"] in vistos:
+                continue
+            coincidencias += 1
+            vistos.add(item["id"])
+            if es_noticia:
+                estado["noticias_vistas"].append(item["id"])
+            atrasada = item.get("fecha") and ahora - item["fecha"] > timedelta(days=3)
+            if not primera and not atrasada:
+                nuevas.append({**item, **juicio, "visto": ahora.isoformat()})
+
+        if not es_noticia:
+            memoria["vistos"] = sorted(vistos)
+            memoria["enlaces"] = sorted(conocidos | set(enlaces))[-3000:]
+        print(f"OK     {fuente['nombre']}: {len(items)} elementos, {coincidencias} del evento" + (" (primera vez, solo se guardan)" if primera else ""))
+    estado["noticias_vistas"] = estado["noticias_vistas"][-1500:]
+    return nuevas, respondieron, caidas
+
+
+def linea(item):
+    return f"• {item['titulo'][:150]}\n  Fuente: {item['fuente']}\n  {item['url']}"
+
+
+def frenar_rumores(nuevas, cfg, estado, ahora):
+    """Las noticias sin señal clara de venta suenan fuerte como máximo una vez cada tantas horas."""
+    urgentes = [n for n in nuevas if n["urgencia"] == "urgente" and n["fuerte"]]
+    rumores = [n for n in nuevas if n["urgencia"] == "urgente" and not n["fuerte"]]
+    normales = [n for n in nuevas if n["urgencia"] == "normal"]
+    if rumores:
+        ultimo = estado.get("ultimo_rumor_urgente")
+        espera = timedelta(hours=cfg["horas_entre_urgentes_de_rumor"])
+        if ultimo and ahora - datetime.fromisoformat(ultimo) < espera:
+            normales, rumores = rumores + normales, []
+        else:
+            estado["ultimo_rumor_urgente"] = ahora.isoformat()
+    return urgentes, rumores, normales
+
+
+def avisar_urgente(grupo, titulo, cfg, estado, ahora):
+    principal = grupo[0]
+    compra = principal["url"] if principal["tipo"] != "noticias" else fuentes.enlace_de_compra(principal["url"], cfg)
+    destino = compra or principal["url"]
+    cuerpo = "\n\n".join(linea(i) for i in grupo[:5])
+    if len(grupo) > 5:
+        cuerpo += f"\n\n…y {len(grupo) - 5} más."
+    cuerpo += f"\n\nVisto: {hora(ahora)}"
+    botones = [("COMPRAR" if compra else "Abrir noticia", destino)]
+    botones += [(a["nombre"], a["url"]) for a in cfg["atajos"]]
+    llego = avisos.ntfy(titulo, cuerpo, destino, urgente=True, botones=botones)
+    atajos = "\n".join(f"- [{a['nombre']}]({a['url']})" for a in cfg["atajos"])
+    numero = avisos.crear_issue(
+        f"{titulo}: {principal['titulo'][:150]}",
+        f"@{cfg['usuario_github']}\n\n## 👉 {destino}\n\n{cuerpo}\n\n**Atajos**\n{atajos}\n\n"
+        "Cierra este issue para dejar de recibir el recordatorio.")
+    if any(i["abierta"] for i in grupo):
+        abierta = next(i for i in grupo if i["abierta"])
+        estado["venta"] = {"issue": numero, "titulo": abierta["titulo"][:200], "url": destino,
+                           "ultimo": ahora.isoformat()}
+    if not llego and not numero:
+        raise RuntimeError("el aviso urgente no salió por ningún canal")
+
+
+def repetir_venta(cfg, estado, ahora):
+    venta = estado.get("venta")
+    if not venta:
+        return
+    if venta.get("issue") and avisos.issue_cerrado(venta["issue"]):
+        estado["venta"] = None
+        return
+    if ahora - datetime.fromisoformat(venta["ultimo"]) >= timedelta(minutes=58):
+        avisos.ntfy("YA HAY ENTRADAS (recordatorio)",
+                    f"{venta['titulo']}\n{venta['url']}\n\n{hora(ahora)}\nPara que pare, cierra el issue en GitHub.",
+                    venta["url"], urgente=True, botones=[("COMPRAR", venta["url"])])
+        venta["ultimo"] = ahora.isoformat()
+
+
+def vuelta(cfg, estado, ahora, navegador):
+    repetir_venta(cfg, estado, ahora)
+    nuevas, respondieron, caidas = recolectar(cfg, estado, navegador, ahora)
+    urgentes, rumores, normales = frenar_rumores(nuevas, cfg, estado, ahora)
+
+    for item in urgentes[:4]:
+        avisar_urgente([item], "YA HAY ENTRADAS" if item["abierta"] else "FECHA DE VENTA", cfg, estado, ahora)
+    if urgentes[4:]:
+        avisar_urgente(urgentes[4:], "FECHA DE VENTA", cfg, estado, ahora)
+    if rumores:
+        avisar_urgente(rumores, "FECHA DE VENTA / PRECIOS", cfg, estado, ahora)
+    if normales:
+        avisos.ntfy(f"Rawayana Caracas: {len(normales)} novedad(es)",
+                    "\n\n".join(linea(i) for i in normales[:4]) + f"\n\nVisto: {hora(ahora)}",
+                    normales[0]["url"])
+    if caidas:
+        avisos.ntfy("Vigilante: fuentes caídas", "Llevan 6 intentos sin responder:\n" + "\n".join(caidas))
+
+    local = ahora.astimezone(CARACAS)
+    hoy = local.date().isoformat()
+    if local.hour >= cfg["hora_latido_caracas"] and estado.get("latido") != hoy:
+        noticias = sum(" Noticias: " in n for n in respondieron)
+        otras = [n for n in respondieron if " Noticias: " not in n]
+        if avisos.ntfy("Sigo vigilando", f"{hora(ahora)}\nBúsquedas de noticias OK: {noticias}\nOtras fuentes OK: {', '.join(otras)}"):
+            estado["latido"] = hoy
+    print(f"Nuevas: {len(urgentes)} urgentes, {len(rumores)} de precios/venta, {len(normales)} normales")
+
+
+def diagnostico(cfg, navegador):
+    for fuente in fuentes.todas(cfg):
+        try:
+            items, _ = fuentes.leer(fuente, navegador)
+            resultado = f"RESPONDE ({len(items)})"
+        except Exception as e:
+            resultado = f"NO ({str(e).splitlines()[0][:70]})"
+        marca = "activa" if fuente.get("activa", True) else f"APAGADA: {fuente['motivo']}"
+        print(f"{fuente['nombre']} | {resultado} | {marca}")
+
+
+def main(modo):
+    cfg = cargar("config.json")
+    ahora = datetime.now(timezone.utc)
+    if modo == "prueba":
+        ok = avisos.ntfy("YA HAY ENTRADAS (PRUEBA)", f"Esto es una prueba. Debe sonar fuerte.\nToca para abrir la web.\n{hora(ahora)}",
+                         cfg["atajos"][0]["url"], urgente=True, botones=[(a["nombre"], a["url"]) for a in cfg["atajos"]])
+        numero = avisos.crear_issue("PRUEBA del vigilante (puedes cerrarlo)",
+                                    f"@{cfg['usuario_github']} si te llegó este correo, el canal funciona. {hora(ahora)}")
+        print(f"ntfy: {'enviado' if ok else 'FALLÓ'} | issue: {numero or 'FALLÓ'}")
+        return
+    navegador = fuentes.Navegador()
+    try:
+        if modo == "diagnostico":
+            diagnostico(cfg, navegador)
+            return
+        estado = cargar("estado.json", {})
+        try:
+            vuelta(cfg, estado, ahora, navegador)
+        finally:
+            (RAIZ / "estado.json").write_text(json.dumps(estado, ensure_ascii=False, indent=1), encoding="utf-8")
+    finally:
+        navegador.cerrar()
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    main(sys.argv[1] if len(sys.argv) > 1 else "vigilar")

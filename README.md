@@ -1,0 +1,22 @@
+# vigilante-entradas
+
+Revisa cada 10 minutos noticias, boleterías y páginas oficiales, y avisa al teléfono (ntfy.sh) y por correo
+(issues de GitHub) cuando hay novedades sobre la venta de entradas de un concierto. No compra nada ni llena formularios.
+
+Evento actual: **Rawayana en Caracas, 2 y 3 de abril de 2027**.
+
+## Para vigilar otro concierto
+Cambia solo `config.json` (artista, alias, fechas, ciudad, búsquedas y fuentes) y borra `estado.json`.
+La primera vuelta guarda lo que ya existe sin avisar.
+
+## Uso
+- Secreto del repo `NTFY_TOPIC`: tema largo y aleatorio de ntfy.
+- Actions > *Vigilar entradas* > *Run workflow*: `vigilar`, `prueba` (aviso urgente de prueba) o `diagnostico`.
+- Para apagarlo: Actions > *Vigilar entradas* > `...` > *Disable workflow*.
+- Pruebas: `python -m unittest`.
+
+## Avisos
+- **Urgente** (prioridad máxima + issue): boletería o banco publica el evento, o noticia de venta, preventa, precios o plataforma.
+  Las que son solo rumor o precios suenan fuerte como máximo una vez cada 6 horas; el resto llega como normal.
+- **Venta abierta:** se repite cada hora hasta que se cierre el issue.
+- Una fuente que falla 6 veces seguidas avisa una sola vez. A las 9 a. m. llega "Sigo vigilando".

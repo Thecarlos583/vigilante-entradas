@@ -1,0 +1,47 @@
+{
+  "evento": "Rawayana en Caracas (2 y 3 de abril de 2027)",
+  "usuario_github": "Thecarlos583",
+  "artista": "rawayana",
+  "alias_en_enlaces": ["rawayana", "dondeeselafter", "donde-es-el-after", "es-en-casa", "esencasa"],
+  "ignorar_antes_de": "2026-12-01",
+  "anio_evento": "2027",
+  "anios_viejos": ["2024", "2025"],
+  "claves_ciudad": ["caracas", "monumental", "banesco", "es en casa", "la rinconada", "en venezuela", "a venezuela", "2 y 3 de abril"],
+  "otras_ciudades": ["bogota", "medellin", "cali", "lima", "quito", "guayaquil", "santiago de chile", "buenos aires", "montevideo", "madrid", "barcelona", "valencia", "mexico", "cdmx", "monterrey", "guadalajara", "puebla", "panama", "costa rica", "san jose", "miami", "orlando", "nueva york", "new york", "houston", "chicago", "los angeles", "toronto", "londres", "paris", "berlin", "amsterdam", "europa", "santo domingo", "puerto rico", "guatemala", "el salvador", "honduras", "maracaibo", "barquisimeto", "puerto ordaz", "margarita"],
+  "reventa": ["viagogo", "stubhub", "seatgeek", "stereoboard", "vividseats", "vivid seats", "ticketnetwork", "concertful", "songkick", "bandsintown", "ticombo", "gigsberg"],
+  "dominios_boleterias": ["ticketlive.co", "ticketmundo.com.ve", "ticketplate.com", "mitickera.com", "maketicket.online", "maketicket.com.ve", "passline.com", "tuentrada.com", "mdticket.com", "goliiive.com", "liveri.com.ve"],
+  "atajos": [
+    {"nombre": "Web Rawayana", "url": "https://www.rawayana.com/"},
+    {"nombre": "Ticketmundo", "url": "https://conciertos.ticketmundo.com.ve/"}
+  ],
+  "horas_entre_urgentes_de_rumor": 6,
+  "hora_latido_caracas": 9,
+  "busquedas_noticias": ["Rawayana Caracas entradas", "Rawayana preventa", "Rawayana Monumental", "Rawayana Banesco"],
+  "motores_noticias": [
+    {"id": "google", "nombre": "Google Noticias", "url": "https://news.google.com/rss/search?q={q}&hl=es-419&gl=VE&ceid=VE:es-419"},
+    {"id": "bing", "nombre": "Bing Noticias", "url": "https://www.bing.com/news/search?q={q}&format=rss&setlang=es&cc=ve"}
+  ],
+  "fuentes": [
+    {"id": "rawayana-web", "nombre": "rawayana.com (gira)", "tipo": "oficial", "modo": "navegador", "url": "https://www.rawayana.com/"},
+    {"id": "after-web", "nombre": "dondeeselafter.com", "tipo": "oficial", "modo": "navegador", "url": "https://www.dondeeselafter.com/"},
+    {"id": "ticketmundo", "nombre": "Ticketmundo VE", "tipo": "boleteria", "modo": "navegador", "url": "https://ticketmundo.com.ve/"},
+    {"id": "ticketmundo-conciertos", "nombre": "Ticketmundo conciertos", "tipo": "boleteria", "modo": "navegador", "url": "https://conciertos.ticketmundo.com.ve/"},
+    {"id": "maketicket", "nombre": "Maketicket cartelera", "tipo": "boleteria", "modo": "navegador", "url": "https://maketicket.online/"},
+    {"id": "maketicket-sitemap", "nombre": "Maketicket sitemap", "tipo": "boleteria", "modo": "sitemap", "url": "https://maketicket.online/sitemap.xml"},
+    {"id": "ticketplate-sitemap", "nombre": "Ticketplate sitemap", "tipo": "boleteria", "modo": "sitemap", "url": "https://ticketplate.com/sitemap.xml"},
+    {"id": "tuentrada", "nombre": "TuEntrada cartelera", "tipo": "boleteria", "modo": "navegador", "url": "https://www.tuentrada.com/"},
+    {"id": "tuentrada-sitemap", "nombre": "TuEntrada sitemap", "tipo": "boleteria", "modo": "sitemap", "url": "https://www.tuentrada.com/sitemap.xml"},
+    {"id": "mdticket", "nombre": "MdTicket", "tipo": "boleteria", "modo": "navegador", "url": "https://www.mdticket.com/"},
+    {"id": "banesco-promos", "nombre": "Banesco promociones", "tipo": "banco", "modo": "sitemap", "url": "https://www.banesco.com/promociones-sitemap.xml"},
+    {"id": "banesco-prensa", "nombre": "Banesco notas de prensa", "tipo": "banco", "modo": "sitemap", "url": "https://www.banesco.com/nota-de-prensa-sitemap.xml"},
+    {"id": "banesco-paginas", "nombre": "Banesco páginas", "tipo": "banco", "modo": "sitemap", "url": "https://www.banesco.com/page-sitemap.xml"},
+    {"id": "banesco-inicio", "nombre": "Banesco inicio", "tipo": "banco", "modo": "navegador", "url": "https://www.banesco.com/"},
+
+    {"id": "ticketlive", "nombre": "TicketLive", "tipo": "boleteria", "modo": "navegador", "url": "https://ticketlive.co/ve/artists/rawayana", "activa": false, "motivo": "muro anti-robots de Vercel"},
+    {"id": "mitickera", "nombre": "MiTickera", "tipo": "boleteria", "modo": "navegador", "url": "https://www.mitickera.com/", "activa": false, "motivo": "muro anti-robots de Cloudflare"},
+    {"id": "passline", "nombre": "Passline", "tipo": "boleteria", "modo": "navegador", "url": "https://www.passline.com/", "activa": false, "motivo": "muro anti-robots de Cloudflare"},
+    {"id": "x-concerts", "nombre": "X @ConcertsMusicVe", "tipo": "oficial", "modo": "navegador", "url": "https://x.com/ConcertsMusicVe", "activa": false, "motivo": "sin sesión no muestra publicaciones recientes"},
+    {"id": "ig-concerts", "nombre": "Instagram @concertsmusicve", "tipo": "oficial", "modo": "navegador", "url": "https://www.instagram.com/concertsmusicve/", "activa": false, "motivo": "pide iniciar sesión"},
+    {"id": "ig-rawayana", "nombre": "Instagram @rawayana", "tipo": "oficial", "modo": "navegador", "url": "https://www.instagram.com/rawayana/", "activa": false, "motivo": "pide iniciar sesión"}
+  ]
+}
