@@ -68,8 +68,8 @@ jobs:
 
       # Al terminar, deja encargada la siguiente corrida: así no depende del horario de GitHub.
       - name: Relevo
-        # always(): también releva si la corrida falló o se pasó de tiempo.
-        if: ${{ always() && env.MODO == 'vigilar' }}
+        # Releva también si la corrida falló; si la cancelas a mano, se detiene.
+        if: ${{ !cancelled() && env.MODO == 'vigilar' }}
         env:
           GH_TOKEN: ${{ github.token }}
           ESTADO_JOB: ${{ job.status }}
