@@ -19,10 +19,12 @@
 
 - Bark (alarma de 30 s) en los dos iPhone y tema de ntfy aparte para amigos.
 
+- Relevo con 8 reintentos (el horario de GitHub no había disparado ni una vez el 10-dic).
+
 ## Sin vigilar
 - TicketLive, MiTickera y Passline (muro anti-robots). X (sin sesión no muestra lo reciente).
 
 ## Falta
-- Carlos: confirmar que Bark sonó en los dos teléfonos y revisar el modo de Concentración (luna).
+- Sumar amigas/os a Bark con `agregar_bark.cmd` cuando pasen su clave.
 - Carlos (opcional): «Iniciar» en el chat privado del bot de Telegram para agregarlo como destino directo.
 - Después del concierto se detiene solo (4-abr-2027); borrar el acceso directo de Inicio en la PC.
