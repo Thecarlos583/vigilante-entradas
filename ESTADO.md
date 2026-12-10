@@ -17,11 +17,12 @@
 
 - Telegram conectado al grupo «rawayana entradas»: lo urgente suena, con botón por cada página.
 
+- Bark (alarma de 30 s) en los dos iPhone y tema de ntfy aparte para amigos.
+
 ## Sin vigilar
 - TicketLive, MiTickera y Passline (muro anti-robots). X (sin sesión no muestra lo reciente).
 
 ## Falta
-- Carlos: ponerle sonido propio al grupo de Telegram y confirmar el segundo teléfono.
-- Revisar en el iPhone los ajustes de sonido de ntfy.
-- Suscribir el segundo teléfono a ntfy.
-- Después del concierto se detiene solo (4-abr-2027).
+- Carlos: confirmar que Bark sonó en los dos teléfonos y revisar el modo de Concentración (luna).
+- Carlos (opcional): «Iniciar» en el chat privado del bot de Telegram para agregarlo como destino directo.
+- Después del concierto se detiene solo (4-abr-2027); borrar el acceso directo de Inicio en la PC.
