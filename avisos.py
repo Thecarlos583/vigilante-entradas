@@ -5,6 +5,9 @@ import time
 import urllib.request
 
 
+ENVIADOS_TELEGRAM = []  # (chat, mensaje) para poder borrar las pruebas
+
+
 def _pedir(url, datos=None, cabeceras=None):
     cuerpo = json.dumps(datos).encode() if datos is not None else None
     pedido = urllib.request.Request(url, data=cuerpo, headers={"User-Agent": "vigilante-entradas", **(cabeceras or {})})
@@ -20,11 +23,23 @@ def bark(titulo, mensaje, enlace=None):
                  "level": "critical", "volume": "10", "call": "1", "sound": "alarm"}
         if enlace:
             datos["url"] = enlace
+        if titulo.startswith("PRUEBA"):
+            datos["isArchive"] = "0"  # que la prueba no quede en el historial de Bark
         try:
             _pedir("https://api.day.app/push", datos, {"Content-Type": "application/json"})
             print(f"Bark teléfono {numero}: enviado")
         except Exception as e:
             print(f"Bark teléfono {numero} falló: {type(e).__name__} {getattr(e, 'code', '')}")
+
+
+def borrar_telegram():
+    token = os.environ.get("TELEGRAM_TOKEN", "").strip()
+    for chat, mensaje in ENVIADOS_TELEGRAM:
+        try:
+            _pedir(f"https://api.telegram.org/bot{token}/deleteMessage", {"chat_id": chat, "message_id": mensaje},
+                   {"Content-Type": "application/json"})
+        except Exception as e:
+            print(f"Telegram no borró la prueba: {type(e).__name__} {getattr(e, 'code', '')}")
 
 
 def telegram(titulo, mensaje, enlace=None, urgente=False, botones=()):
@@ -41,8 +56,9 @@ def telegram(titulo, mensaje, enlace=None, urgente=False, botones=()):
     llego = False
     for destino in chat.split(","):
         try:
-            _pedir(f"https://api.telegram.org/bot{token}/sendMessage", {**datos, "chat_id": destino.strip()},
-                   {"Content-Type": "application/json"})
+            r = _pedir(f"https://api.telegram.org/bot{token}/sendMessage", {**datos, "chat_id": destino.strip()},
+                       {"Content-Type": "application/json"})
+            ENVIADOS_TELEGRAM.append((destino.strip(), r.get("result", {}).get("message_id")))
             llego = True
         except Exception as e:  # sin imprimir la URL, que lleva el token
             print(f"Telegram falló: {type(e).__name__} {getattr(e, 'code', '')}")

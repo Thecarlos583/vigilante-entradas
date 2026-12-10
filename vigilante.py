@@ -1,6 +1,7 @@
 """Una vuelta de vigilancia.  Uso: python vigilante.py [vigilar|prueba|diagnostico]"""
 import json
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlparse
@@ -211,10 +212,13 @@ def main(modo):
     ahora = datetime.now(timezone.utc)
     if modo == "prueba":
         botones = [(p["nombre"], p["url"]) for p in cfg["atajos"]]
-        numero = avisos.crear_issue("PRUEBA (no son entradas)", f"@{cfg['usuario_github']} esto es una prueba. {hora(ahora)}")
         ok = avisos.ntfy("PRUEBA (no son entradas)", f"Así llega un aviso. Toca un botón para abrir.\n{hora(ahora)}",
                          cfg["atajos"][0]["url"], urgente=True, botones=botones, compartir=True)
-        print(f"ntfy: {'enviado' if ok else 'FALLÓ'} | issue: {numero or 'FALLÓ'}")
+        print(f"ntfy: {'enviado' if ok else 'FALLÓ'}")
+        if avisos.ENVIADOS_TELEGRAM:
+            time.sleep(90)  # tiempo para verla en el grupo antes de borrarla
+            avisos.borrar_telegram()
+            print("Prueba borrada del grupo de Telegram")
         return
     navegador = fuentes.Navegador()
     try:
