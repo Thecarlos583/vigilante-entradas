@@ -22,7 +22,7 @@ def telegram(titulo, mensaje, enlace=None, urgente=False, botones=()):
     datos = {"chat_id": chat, "text": texto[:4000], "disable_notification": not urgente}
     unicos = {url: nombre for nombre, url in reversed(list(botones)) if url}
     if unicos:
-        datos["reply_markup"] = {"inline_keyboard": [[{"text": n, "url": u}] for u, n in reversed(list(unicos.items()))][:10]}
+        datos["reply_markup"] = {"inline_keyboard": [[{"text": n, "url": u}] for u, n in reversed(list(unicos.items()))][:14]}
     try:
         _pedir(f"https://api.telegram.org/bot{token}/sendMessage", datos, {"Content-Type": "application/json"})
         return True
@@ -73,6 +73,10 @@ def crear_issue(titulo, cuerpo):
     except Exception as e:
         print(f"No se pudo crear el issue: {type(e).__name__} {getattr(e, 'code', '')}")
         return None
+
+
+def enlace_issue(numero):
+    return f"https://github.com/{os.environ.get('GITHUB_REPOSITORY', '')}/issues/{numero}"
 
 
 def issue_cerrado(numero):

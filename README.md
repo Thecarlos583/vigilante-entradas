@@ -16,6 +16,11 @@ La primera vuelta guarda lo que ya existe sin avisar.
 - Para apagarlo: Actions > *Vigilar entradas* > `...` > *Disable workflow*.
 - Pruebas: `python -m unittest`.
 
+## En la PC (Windows)
+`escucha_pc.ps1` revisa el tema cada 20 segundos: con un aviso urgente suena una alarma, abre las páginas de venta
+y muestra una ventana. Necesita el tema en `%USERPROFILE%\secretos\vigilante-entradas-ntfy.txt`.
+Arranca solo con `vigilante-entradas.cmd` en la carpeta de Inicio (`shell:startup`); borrar ese archivo lo quita.
+
 ## Avisos
 Con `solo_venta_confirmada: true` (así está ahora) solo suenan fecha de venta, preventa, entradas a la venta
 o una boletería publicando el evento. Lo demás queda en el registro sin avisar.

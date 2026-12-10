@@ -126,17 +126,20 @@ def avisar_urgente(grupo, titulo, cfg, estado, ahora):
     if len(grupo) > 5:
         cuerpo += f"\n\n…y {len(grupo) - 5} más."
     cuerpo += f"\n\nVisto: {hora(ahora)}"
-    botones = [("COMPRAR" if compra else "Abrir", destino)]
-    botones += [(f"Comprar: {fuente}"[:40], url) for url, fuente in list(lugares.items())[-5:]]
-    botones += [(a["nombre"], a["url"]) for a in cfg["atajos"] + cfg.get("revisar_a_mano", [])]
+    paginas = cfg["atajos"] + cfg.get("revisar_a_mano", []) + cfg.get("otras_paginas", [])
     if lugares:
         cuerpo += "\n\nDónde se están ofreciendo:\n" + "\n".join(list(lugares)[-8:])
-    llego = avisos.ntfy(titulo, cuerpo, destino, urgente=True, botones=botones, compartir=True)
-    atajos = "\n".join(f"- [{a['nombre']}]({a['url']})" for a in cfg["atajos"])
+    lista = "\n".join(f"- [{a['nombre']}]({a['url']})" for a in paginas)
     numero = avisos.crear_issue(
         f"{titulo}: {principal['titulo'][:150]}",
-        f"@{cfg['usuario_github']}\n\n## 👉 {destino}\n\n{cuerpo}\n\n**Atajos**\n{atajos}\n\n"
+        f"@{cfg['usuario_github']}\n\n## 👉 {destino}\n\n{cuerpo}\n\n**Todas las páginas de venta**\n{lista}\n\n"
         "Cierra este issue para dejar de recibir el recordatorio.")
+    botones = [("COMPRAR" if compra else "Abrir", destino)]
+    if numero:
+        botones.append(("TODAS las páginas", avisos.enlace_issue(numero)))
+    botones += [(f"Comprar: {fuente}"[:40], url) for url, fuente in list(lugares.items())[-4:]]
+    botones += [(a["nombre"], a["url"]) for a in paginas]
+    llego = avisos.ntfy(titulo, cuerpo, destino, urgente=True, botones=botones, compartir=True)
     if any(i["abierta"] for i in grupo):
         abierta = next(i for i in grupo if i["abierta"])
         estado["venta"] = {"issue": numero, "titulo": abierta["titulo"][:200], "url": destino,

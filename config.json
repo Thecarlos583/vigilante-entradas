@@ -22,6 +22,13 @@
     {"nombre": "Ticketmundo", "url": "https://conciertos.ticketmundo.com.ve/"}
   ],
   "solo_venta_confirmada": true,
+  "otras_paginas": [
+    {"nombre": "Maketicket", "url": "https://maketicket.online/"},
+    {"nombre": "MdTicket", "url": "https://www.mdticket.com/"},
+    {"nombre": "TuEntrada", "url": "https://www.tuentrada.com/"},
+    {"nombre": "Ticketplate", "url": "https://www.ticketplate.com/"},
+    {"nombre": "Cusica", "url": "https://cusica.com/"}
+  ],
   "horas_entre_urgentes_de_rumor": 6,
   "hora_latido_caracas": 9,
   "busquedas_noticias": ["Rawayana Caracas entradas", "Rawayana preventa", "Rawayana Monumental", "Rawayana Banesco", "Rawayana 58 Nation", "Rawayana Cusica"],
