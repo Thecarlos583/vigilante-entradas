@@ -15,11 +15,13 @@
 
 - PC: la escucha arranca con Windows (acceso directo en Inicio).
 
+- Telegram conectado al grupo «rawayana entradas»: lo urgente suena, con botón por cada página.
+
 ## Sin vigilar
 - TicketLive, MiTickera y Passline (muro anti-robots). X (sin sesión no muestra lo reciente).
 
 ## Falta
+- Carlos: ponerle sonido propio al grupo de Telegram y confirmar el segundo teléfono.
 - Revisar en el iPhone los ajustes de sonido de ntfy.
-- Telegram: guardar el token en secretos\telegram-vigilante.txt, crear el grupo, agregar el bot y escribir /start.
 - Suscribir el segundo teléfono a ntfy.
 - Después del concierto se detiene solo (4-abr-2027).
