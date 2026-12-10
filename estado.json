@@ -46,7 +46,8 @@
   "rawayana regresara al pais los dias 2 y 3 de abril de 2027 con dos conciertos en el estadi",
   "rawayana regresa a venezuela en abril de 2027 tras cancelar conciertos en 2024",
   "confirmado rawayana regresa a venezuela con dos shows en el estadio monumental en 2027",
-  "rawayana volvera a presentarse en caracas tras la cancelacion de su gira en 2024"
+  "rawayana volvera a presentarse en caracas tras la cancelacion de su gira en 2024",
+  "tras los cuestionamientos del dictador maduro por la cancion veneka rawayana anuncia su re"
  ],
  "fuentes": {
   "google-1": {
@@ -70,7 +71,7 @@
    "iniciada": true
   },
   "bing-1": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true
   },
