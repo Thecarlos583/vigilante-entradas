@@ -8,11 +8,15 @@
 - Al tocar el aviso se abre el enlace; botón COMPRAR cuando hay enlace de boletería.
 - 16 pruebas del filtro y del ciclo.
 
+- Redes: Threads (rawayana, concertsmusicve), TikTok (concertsmusicve, cusica), Facebook (rawayana),
+  Instagram (rawayana y 58nation, solo saber que publicaron) y cusica.com.
+- Revisa cada 5 minutos y cada corrida deja encargada la siguiente (no depende de la PC ni del horario de GitHub).
+- Solo suena la venta confirmada; rumores, precios y noticias sueltas no avisan.
+
 ## Sin vigilar
-- TicketLive (muro de Vercel), MiTickera y Passline (muro de Cloudflare / sin cartelera).
-- X @ConcertsMusicVe y los Instagram de @concertsmusicve y @rawayana (piden sesión).
+- TicketLive, MiTickera y Passline (muro anti-robots). X (sin sesión no muestra lo reciente).
 
 ## Falta
-- Telegram (código listo): crear bot y canal, poner secretos y probar. Da sonido propio y canal para amigos.
-- Confirmar que el aviso de prueba urgente suena en el teléfono y que llega el correo de GitHub.
-- Después del concierto (o al comprar las entradas): desactivar el workflow.
+- Telegram: guardar el token en secretos\telegram-vigilante.txt, crear el grupo, agregar el bot y escribir /start.
+- Suscribir el segundo teléfono a ntfy.
+- Después del concierto se detiene solo (4-abr-2027).

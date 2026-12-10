@@ -12,6 +12,7 @@ FUERTES = [
     r"\bfecha (\w+ ){0,3}(venta|preventa|pre venta)\b",
     r"\b(venta|preventa|pre venta) (\w+ ){0,6}\d{1,2} de (diciembre|enero|febrero|marzo)\b",
     r"\b(como|donde) comprar\b",
+    r"\b(venta|preventa|pre venta) (\w+ ){0,5}(este|el|el proximo) (lunes|martes|miercoles|jueves|viernes|sabado|domingo)\b",
 ]
 ABIERTA = [
     r"\b(ya )?(estan|salieron|salio) a la venta\b",
@@ -111,7 +112,8 @@ def clasificar_publicacion(item, cfg):
         return None
     fuerte, abierta, debil = senales_de_venta(texto, texto)
     if item.get("compra") or fuerte or debil or re.search(r"\b(entradas|tickets|boletos)\b", texto):
-        return nivel("urgente", abierta or bool(item.get("compra")), True)
+        confirmada = bool(fuerte or item.get("compra") or item.get("propia"))
+        return nivel("urgente", abierta or bool(item.get("compra")), confirmada)
     return nivel("normal") if en_ciudad else None
 
 

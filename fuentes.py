@@ -85,15 +85,31 @@ def es_boleteria(enlace, dominios):
     return any(host == d or host.endswith("." + d) for d in dominios)
 
 
-def titulo_tiktok(url):
-    try:
-        return json.loads(descargar("https://www.tiktok.com/oembed?url=" + quote_plus(url))).get("title", "")
-    except Exception:
-        return ""
+def videos_tiktok(url):
+    """La página incrustada del perfil trae cada video con su texto."""
+    m = re.search(r'<script[^>]*id="__FRONTITY_CONNECT_STATE__"[^>]*>(.*?)</script>', descargar(url), re.S)
+    if not m:
+        raise RuntimeError("TikTok no entregó los videos")
+    videos, pendientes = {}, [json.loads(m.group(1))]
+    while pendientes:
+        nodo = pendientes.pop()
+        if isinstance(nodo, dict):
+            if "desc" in nodo and str(nodo.get("id", "")).isdigit():
+                videos[str(nodo["id"])] = nodo["desc"]
+            pendientes += nodo.values()
+        elif isinstance(nodo, list):
+            pendientes += nodo
+    if not videos:
+        raise RuntimeError("TikTok no entregó los videos")
+    return videos
 
 
 def leer_red(fuente, navegador):
     modo, base = fuente["modo"], {"fuente": fuente["nombre"], "tipo": "red", "propia": fuente.get("propia", False)}
+    if modo == "tiktok":
+        usuario = fuente["url"].rsplit("@", 1)[1]
+        return [{**base, "id": v, "titulo": texto, "url": f"https://www.tiktok.com/@{usuario}/video/{v}"}
+                for v, texto in videos_tiktok(fuente["url"]).items()]
     pagina = navegador.pagina(fuente["url"])
     try:
         if modo == "threads":
@@ -102,9 +118,6 @@ def leer_red(fuente, navegador):
             for ruta, (texto, externos) in posts.items():
                 compra = next((u for u in map(salida, externos) if es_boleteria(u, fuente["dominios"])), None)
                 items.append({**base, "id": ruta, "titulo": texto, "url": "https://www.threads.net" + ruta, "compra": compra})
-        elif modo == "tiktok":
-            urls = {u.split("?")[0] for u in pagina.eval_on_selector_all('a[href*="/video/"]', "e => e.map(a => a.href)")}
-            items = [{**base, "id": u, "titulo": titulo_tiktok(u), "url": u} for u in sorted(urls)]
         elif modo == "facebook":
             items = []
             for bloque in pagina.inner_text("body").split(f"\n{fuente['pagina']}\n")[1:]:

@@ -31,14 +31,14 @@ def telegram(titulo, mensaje, enlace=None, urgente=False, botones=()):
         return False
 
 
-def ntfy(titulo, mensaje, enlace=None, urgente=False, botones=(), compartir=False):
+def ntfy(titulo, mensaje, enlace=None, urgente=False, botones=(), compartir=False, silencioso=False):
     if compartir:
         telegram(titulo, mensaje, enlace, urgente, botones)
     tema = os.environ.get("NTFY_TOPIC", "").strip()
     if not tema:
         print("AVISO: falta el secreto NTFY_TOPIC")
         return False
-    datos = {"topic": tema, "title": titulo, "message": mensaje[:3500], "priority": 5 if urgente else 3,
+    datos = {"topic": tema, "title": titulo, "message": mensaje[:3500], "priority": 5 if urgente else 2 if silencioso else 3,
              "tags": ["rotating_light"] if urgente else ["ticket"]}
     if enlace:
         datos["click"] = enlace

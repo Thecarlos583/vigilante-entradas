@@ -21,6 +21,7 @@
     {"nombre": "Web Rawayana", "url": "https://www.rawayana.com/"},
     {"nombre": "Ticketmundo", "url": "https://conciertos.ticketmundo.com.ve/"}
   ],
+  "solo_venta_confirmada": true,
   "horas_entre_urgentes_de_rumor": 6,
   "hora_latido_caracas": 9,
   "busquedas_noticias": ["Rawayana Caracas entradas", "Rawayana preventa", "Rawayana Monumental", "Rawayana Banesco", "Rawayana 58 Nation", "Rawayana Cusica"],

@@ -17,6 +17,9 @@ La primera vuelta guarda lo que ya existe sin avisar.
 - Pruebas: `python -m unittest`.
 
 ## Avisos
+Con `solo_venta_confirmada: true` (así está ahora) solo suenan fecha de venta, preventa, entradas a la venta
+o una boletería publicando el evento. Lo demás queda en el registro sin avisar.
+
 - **Urgente** (prioridad máxima + issue): boletería o banco publica el evento, o noticia de venta, preventa, precios o plataforma.
   Las que son solo rumor o precios suenan fuerte como máximo una vez cada 6 horas; el resto llega como normal.
 - **Venta abierta:** se repite cada hora hasta que se cierre el issue.

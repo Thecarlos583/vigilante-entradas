@@ -94,6 +94,9 @@ class Redes(unittest.TestCase):
         self.assertEqual(clasificar(post("Rawayana en Caracas: entradas disponibles"), CFG)["urgencia"], "urgente")
         self.assertEqual(clasificar(post("El cierre de Donde es el after es en Venezuela"), CFG)["urgencia"], "normal")
 
+    def test_preventa_con_dia_de_la_semana_es_confirmada(self):
+        self.assertTrue(clasificar(noticia("Rawayana Caracas: la preventa sera este lunes"), CFG)["fuerte"])
+
     def test_enlace_de_boleteria_abre_la_venta(self):
         j = clasificar(post("Es en casa", propia=True, compra="https://x.ticketmundo.com.ve/"), CFG)
         self.assertEqual(j["abierta"], True)

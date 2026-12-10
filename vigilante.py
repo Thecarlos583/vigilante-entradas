@@ -163,6 +163,10 @@ def vuelta(cfg, estado, ahora, navegador):
     repetir_venta(cfg, estado, ahora)
     nuevas, respondieron, caidas = recolectar(cfg, estado, navegador, ahora)
     urgentes, rumores, normales = frenar_rumores(nuevas, cfg, estado, ahora)
+    if cfg.get("solo_venta_confirmada"):
+        for item in rumores + normales:
+            print(f"Sin aviso (no confirma venta): {item['titulo'][:100]}")
+        rumores, normales = [], []
 
     for item in urgentes[:4]:
         avisar_urgente([item], "YA HAY ENTRADAS" if item["abierta"] else "FECHA DE VENTA", cfg, estado, ahora)
@@ -175,14 +179,14 @@ def vuelta(cfg, estado, ahora, navegador):
                     "\n\n".join(linea(i) for i in normales[:4]) + f"\n\nVisto: {hora(ahora)}",
                     normales[0]["url"], compartir=True)
     if caidas:
-        avisos.ntfy("Vigilante: fuentes caídas", "Llevan 6 intentos sin responder:\n" + "\n".join(caidas))
+        avisos.ntfy("Vigilante: fuentes caídas", "Llevan 6 intentos sin responder:\n" + "\n".join(caidas), silencioso=True)
 
     local = ahora.astimezone(CARACAS)
     hoy = local.date().isoformat()
     if local.hour >= cfg["hora_latido_caracas"] and estado.get("latido") != hoy:
         noticias = sum(" Noticias: " in n for n in respondieron)
         otras = [n for n in respondieron if " Noticias: " not in n]
-        if avisos.ntfy("Sigo vigilando", f"{hora(ahora)}\nBúsquedas de noticias OK: {noticias}\nOtras fuentes OK: {', '.join(otras)}"):
+        if avisos.ntfy("Sigo vigilando", f"{hora(ahora)}\nBúsquedas de noticias OK: {noticias}\nOtras fuentes OK: {', '.join(otras)}", silencioso=True):
             estado["latido"] = hoy
     print(f"Nuevas: {len(urgentes)} urgentes, {len(rumores)} de precios/venta, {len(normales)} normales")
 
@@ -202,7 +206,7 @@ def main(modo):
     cfg = cargar("config.json")
     ahora = datetime.now(timezone.utc)
     if modo == "prueba":
-        ok = avisos.ntfy("YA HAY ENTRADAS (PRUEBA)", f"Esto es una prueba. Debe sonar fuerte.\nToca para abrir la web.\n{hora(ahora)}",
+        ok = avisos.ntfy("PRUEBA (no son entradas)", f"Solo se está probando el sonido.\nToca para abrir la web.\n{hora(ahora)}",
                          cfg["atajos"][0]["url"], urgente=True, botones=[(a["nombre"], a["url"]) for a in cfg["atajos"]], compartir=True)
         numero = avisos.crear_issue("PRUEBA del vigilante (puedes cerrarlo)",
                                     f"@{cfg['usuario_github']} si te llegó este correo, el canal funciona. {hora(ahora)}")
