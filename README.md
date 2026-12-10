@@ -24,7 +24,7 @@ y muestra una ventana. Necesita el tema en `%USERPROFILE%\secretos\vigilante-ent
 Se enciende con doble clic en `escuchar.cmd`. Para que arranque con Windows, pon un acceso directo
 de ese archivo en la carpeta de Inicio (`shell:startup`).
 
-Para sumar el iPhone de otra persona a la alarma: doble clic en `agregar_bark.cmd`.
+Para manejarlo todo (estado, prueba, sumar amigos a Bark, revisar sin VPN, apagar y encender): doble clic en `panel.cmd`.
 
 ## Avisos
 Los botones y la PC abren solo las páginas donde el vigilante vio la venta.
