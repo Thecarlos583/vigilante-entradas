@@ -211,10 +211,16 @@ def main(modo):
     cfg = cargar("config.json")
     ahora = datetime.now(timezone.utc)
     if modo == "prueba":
-        ok = avisos.ntfy("PRUEBA (no son entradas)", f"Solo se está probando el sonido.\nToca para abrir la web.\n{hora(ahora)}",
-                         cfg["atajos"][0]["url"], urgente=True, botones=[(a["nombre"], a["url"]) for a in cfg["atajos"]], compartir=True)
-        numero = avisos.crear_issue("PRUEBA del vigilante (puedes cerrarlo)",
-                                    f"@{cfg['usuario_github']} si te llegó este correo, el canal funciona. {hora(ahora)}")
+        paginas = cfg["atajos"] + cfg.get("revisar_a_mano", []) + cfg.get("otras_paginas", [])
+        lista = "\n".join(f"- [{p['nombre']}]({p['url']})" for p in paginas)
+        numero = avisos.crear_issue("PRUEBA (no son entradas): todas las páginas",
+                                    f"@{cfg['usuario_github']} esto es una prueba. {hora(ahora)}\n\n{lista}")
+        botones = [("Abrir", paginas[0]["url"])]
+        if numero:
+            botones.append(("TODAS las páginas", avisos.enlace_issue(numero)))
+        botones += [(p["nombre"], p["url"]) for p in paginas[1:]]
+        ok = avisos.ntfy("PRUEBA (no son entradas)", f"Así llega un aviso real. Toca un botón para abrir.\n{hora(ahora)}",
+                         paginas[0]["url"], urgente=True, botones=botones, compartir=True)
         print(f"ntfy: {'enviado' if ok else 'FALLÓ'} | issue: {numero or 'FALLÓ'}")
         return
     navegador = fuentes.Navegador()
