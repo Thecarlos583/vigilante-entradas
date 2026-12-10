@@ -15,15 +15,16 @@ def _pedir(url, datos=None, cabeceras=None):
 def bark(titulo, mensaje, enlace=None):
     """Alarma en el iPhone: suena 30 segundos aunque esté en silencio."""
     claves = [c.strip() for c in os.environ.get("BARK_KEY", "").split(",") if c.strip()]
-    for clave in claves:
+    for numero, clave in enumerate(claves, 1):
         datos = {"device_key": clave, "title": titulo, "body": mensaje[:1000], "group": "entradas",
                  "level": "critical", "volume": "10", "call": "1", "sound": "alarm"}
         if enlace:
             datos["url"] = enlace
         try:
             _pedir("https://api.day.app/push", datos, {"Content-Type": "application/json"})
+            print(f"Bark teléfono {numero}: enviado")
         except Exception as e:
-            print(f"Bark falló: {type(e).__name__} {getattr(e, 'code', '')}")
+            print(f"Bark teléfono {numero} falló: {type(e).__name__} {getattr(e, 'code', '')}")
 
 
 def telegram(titulo, mensaje, enlace=None, urgente=False, botones=()):
@@ -68,6 +69,14 @@ def ntfy(titulo, mensaje, enlace=None, urgente=False, botones=(), compartir=Fals
             acciones.append({"action": "view", "label": nombre, "url": url})
     if acciones:
         datos["actions"] = acciones
+    llego = _publicar(datos)
+    amigos = os.environ.get("NTFY_TOPIC_AMIGOS", "").strip()
+    if compartir and amigos:  # tema aparte: lo que escriban ahí no toca tu PC
+        _publicar({**datos, "topic": amigos})
+    return llego
+
+
+def _publicar(datos):
     for intento in range(3):
         try:
             _pedir("https://ntfy.sh/", datos, {"Content-Type": "application/json"})
