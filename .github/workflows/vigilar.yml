@@ -39,7 +39,7 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-      - run: pip install -r requirements.txt && playwright install --with-deps chromium
+      - run: pip install -r requirements.txt && playwright install chromium
       - run: python -m unittest -q > pruebas.log 2>&1 || { cat pruebas.log; exit 1; }
       - name: Vigilar
         run: |
