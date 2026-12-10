@@ -70,7 +70,7 @@
    "iniciada": true
   },
   "bing-1": {
-   "fallos": 1,
+   "fallos": 0,
    "avisado": false,
    "iniciada": true
   },
@@ -2282,7 +2282,7 @@
    "iniciada": true
   },
   "bing-6": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true
   },
@@ -2389,7 +2389,8 @@
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTUwMDMxLCJuYmYiOjE3OTY5NDUyMzF9.lbyim5owc9pVdsEcA30jan-hcReNE_DJdHJjAckw3ts",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTUwMzI0LCJuYmYiOjE3OTY5NDU1MjR9.Zr3ttNt2pm0OEWPIDArvitQ0z60MD7LczJnaHC93mLs",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTUwNTAzLCJuYmYiOjE3OTY5NDU3MDN9.YAoJNorBlYDjamRDKYYJRGo-F02T_5IZGg1eBXoevn4",
-    "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTUwNjgyLCJuYmYiOjE3OTY5NDU4ODJ9.0L2cTM4bEVos04rMw9ij9MuMsbjzjqGK9Nslbl8lIqI"
+    "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTUwNjgyLCJuYmYiOjE3OTY5NDU4ODJ9.0L2cTM4bEVos04rMw9ij9MuMsbjzjqGK9Nslbl8lIqI",
+    "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTUwODYxLCJuYmYiOjE3OTY5NDYwNjF9.bPcA7DFQv0RWVBuGEfPgZbUNIoGgs31QeI_Oe56QRyI"
    ]
   }
  },
