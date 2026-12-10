@@ -47,6 +47,7 @@ jobs:
       - run: pip install -r requirements.txt && playwright install chromium
       - run: python -m unittest -q > pruebas.log 2>&1 || { cat pruebas.log; exit 1; }
       - name: Vigilar
+        timeout-minutes: 65
         run: |
           if [ "$MODO" != "vigilar" ]; then python vigilante.py "$MODO"; exit; fi
           git config user.name "${{ github.repository_owner }}"
@@ -54,7 +55,7 @@ jobs:
           fallo=0
           for i in $(seq 1 "$VUELTAS"); do
             inicio=$(date +%s)
-            git pull -q --rebase
+            git pull -q --rebase || { git rebase --abort 2>/dev/null; true; }
             python vigilante.py vigilar || fallo=1
             git add estado.json
             if ! git diff --cached --quiet; then
@@ -67,7 +68,8 @@ jobs:
 
       # Al terminar, deja encargada la siguiente corrida: así no depende del horario de GitHub.
       - name: Relevo
-        if: ${{ !cancelled() && env.MODO == 'vigilar' }}
+        # always(): también releva si la corrida falló o se pasó de tiempo.
+        if: ${{ always() && env.MODO == 'vigilar' }}
         env:
           GH_TOKEN: ${{ github.token }}
           ESTADO_JOB: ${{ job.status }}
@@ -75,4 +77,8 @@ jobs:
           fin=$(python -c "import json;print(json.load(open('config.json',encoding='utf-8'))['dejar_de_vigilar'])")
           if [[ "$(date +%F)" > "$fin" ]]; then echo "El evento ya pasó"; exit 0; fi
           if [ "$ESTADO_JOB" != "success" ]; then sleep 300; fi
-          gh workflow run vigilar.yml -f modo=vigilar
+          for intento in 1 2 3 4 5 6 7 8; do
+            gh workflow run vigilar.yml -f modo=vigilar && exit 0
+            sleep $(( intento * 20 ))
+          done
+          exit 1
