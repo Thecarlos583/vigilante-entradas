@@ -37,26 +37,28 @@
   "la espera termino rawayana volvera a venezuela con dos presentaciones cuando y donde",
   "confirmado el regreso de rawayana sera en abril y con doble fecha",
   "revelan los precios oficiales para los conciertos de rawayana en caracas",
-  "rawayana perfila su regreso a venezuela con dos fechas en el estadio monumental para 2027"
+  "rawayana perfila su regreso a venezuela con dos fechas en el estadio monumental para 2027",
+  "rawayana confirma su regreso a caracas con dos conciertos",
+  "rawayana vuelve a venezuela tras cancelar una gira en 2024 en medio de criticas de maduro"
  ],
  "fuentes": {
   "google-1": {
-   "fallos": 1,
+   "fallos": 0,
    "avisado": false,
    "iniciada": true
   },
   "google-2": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true
   },
   "google-3": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true
   },
   "google-4": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true
   },
@@ -66,7 +68,7 @@
    "iniciada": true
   },
   "bing-2": {
-   "fallos": 1,
+   "fallos": 0,
    "avisado": false,
    "iniciada": true
   },
