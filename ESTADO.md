@@ -13,11 +13,12 @@
 - Revisa cada 5 minutos y cada corrida deja encargada la siguiente (no depende de la PC ni del horario de GitHub).
 - Solo suena la venta confirmada; rumores, precios y noticias sueltas no avisan.
 
+- PC: la escucha arranca con Windows (acceso directo en Inicio).
+
 ## Sin vigilar
 - TicketLive, MiTickera y Passline (muro anti-robots). X (sin sesión no muestra lo reciente).
 
 ## Falta
-- Encender la escucha en la PC (doble clic en `escuchar.cmd`; acceso directo en `shell:startup`).
 - Revisar en el iPhone los ajustes de sonido de ntfy.
 - Telegram: guardar el token en secretos\telegram-vigilante.txt, crear el grupo, agregar el bot y escribir /start.
 - Suscribir el segundo teléfono a ntfy.
