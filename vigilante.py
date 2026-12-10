@@ -48,7 +48,8 @@ def recolectar(cfg, estado, navegador, ahora):
             post = items[0]
             if not primera and post["numero"] > memoria.get("publicaciones", post["numero"]):
                 urge = fuente.get("urgente_si_publica", False)
-                nuevas.append({**post, "urgencia": "urgente" if urge else "normal", "abierta": False, "fuerte": urge})
+                nuevas.append({**post, "urgencia": "urgente" if urge else "normal", "abierta": False, "fuerte": urge,
+                               "aviso": f"REVISA: {fuente['nombre']} publicó"})
             memoria["publicaciones"] = post["numero"]
             print(f"OK     {fuente['nombre']}: {post['numero']} publicaciones")
             continue
@@ -172,7 +173,8 @@ def vuelta(cfg, estado, ahora, navegador):
         rumores, normales = [], []
 
     for item in urgentes[:4]:
-        avisar_urgente([item], "YA HAY ENTRADAS" if item["abierta"] else "FECHA DE VENTA", cfg, estado, ahora)
+        titulo = item.get("aviso") or ("YA HAY ENTRADAS" if item["abierta"] else "FECHA DE VENTA")
+        avisar_urgente([item], titulo, cfg, estado, ahora)
     if urgentes[4:]:
         avisar_urgente(urgentes[4:], "FECHA DE VENTA", cfg, estado, ahora)
     if rumores:

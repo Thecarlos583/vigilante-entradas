@@ -18,7 +18,7 @@ function Test-Confiable($url) {
 function Invoke-Aviso($m) {
     $abrir = @()
     $esPrueba = $m.title -like '*PRUEBA*'
-    if (-not $esPrueba -and $m.title -notlike '*recordatorio*') {
+    if (-not $esPrueba -and $m.title -notlike '*recordatorio*' -and $m.title -notlike 'REVISA*') {
         $enTexto = [regex]::Matches([string]$m.message, 'https://\S+') | ForEach-Object { $_.Value }
         $abrir = $paginas + $enTexto
     }

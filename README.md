@@ -19,7 +19,8 @@ La primera vuelta guarda lo que ya existe sin avisar.
 ## En la PC (Windows)
 `escucha_pc.ps1` revisa el tema cada 20 segundos: con un aviso urgente suena una alarma, abre las páginas de venta
 y muestra una ventana. Necesita el tema en `%USERPROFILE%\secretos\vigilante-entradas-ntfy.txt`.
-Arranca solo con `vigilante-entradas.cmd` en la carpeta de Inicio (`shell:startup`); borrar ese archivo lo quita.
+Se enciende con doble clic en `escuchar.cmd`. Para que arranque con Windows, pon un acceso directo
+de ese archivo en la carpeta de Inicio (`shell:startup`).
 
 ## Avisos
 Con `solo_venta_confirmada: true` (así está ahora) solo suenan fecha de venta, preventa, entradas a la venta
