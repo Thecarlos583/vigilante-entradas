@@ -10,7 +10,7 @@
 
 - Redes: Threads (rawayana, concertsmusicve), TikTok (concertsmusicve, cusica), Facebook (rawayana),
   Instagram (rawayana y 58nation, solo saber que publicaron) y cusica.com.
-- Revisa cada 5 minutos y cada corrida deja encargada la siguiente (no depende de la PC ni del horario de GitHub).
+- Revisa cada 3 minutos y cada corrida deja encargada la siguiente (no depende de la PC ni del horario de GitHub).
 - Solo suena la venta confirmada; rumores, precios y noticias sueltas no avisan.
 
 - PC: la escucha arranca con Windows (acceso directo en Inicio).
@@ -20,6 +20,8 @@
 - Bark (alarma de 30 s) en los dos iPhone y tema de ntfy aparte para amigos.
 
 - Relevo con 8 reintentos (el horario de GitHub no había disparado ni una vez el 10-dic).
+
+- 10-dic: Carlos confirmó que suenan los dos teléfonos y llega todo.
 
 ## Sin vigilar
 - TicketLive, MiTickera y Passline (muro anti-robots). X (sin sesión no muestra lo reciente).

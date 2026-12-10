@@ -11,8 +11,8 @@ on:
         options: [vigilar, prueba, diagnostico]
         default: vigilar
       vueltas:
-        description: Vueltas de 5 minutos
-        default: "10"
+        description: Vueltas de 3 minutos
+        default: "16"
 
 permissions:
   contents: write
@@ -36,7 +36,7 @@ jobs:
       BARK_KEY: ${{ secrets.BARK_KEY }}
       NTFY_TOPIC_AMIGOS: ${{ secrets.NTFY_TOPIC_AMIGOS }}
       MODO: ${{ inputs.modo || 'vigilar' }}
-      VUELTAS: ${{ inputs.vueltas || '10' }}
+      VUELTAS: ${{ inputs.vueltas || '16' }}
       PYTHONUNBUFFERED: "1"
     steps:
       - uses: actions/checkout@v4
@@ -61,7 +61,7 @@ jobs:
             if ! git diff --cached --quiet; then
               git commit -qm "Actualiza el estado" && git pull -q --rebase && git push -q || fallo=1
             fi
-            resto=$(( 300 - ($(date +%s) - inicio) ))
+            resto=$(( 180 - ($(date +%s) - inicio) ))
             if [ "$i" -lt "$VUELTAS" ] && [ "$resto" -gt 0 ]; then sleep "$resto"; fi
           done
           exit $fallo
