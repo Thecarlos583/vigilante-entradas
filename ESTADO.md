@@ -27,7 +27,7 @@
 - TicketLive, MiTickera y Passline (muro anti-robots). X (sin sesión no muestra lo reciente).
 
 ## Falta
-- Carlos: comprobar sin VPN (teléfonos y opción 4 del panel). La PC tiene Hotspot Shield: no se pudo probar desde aquí.
+- Teléfono principal confirmado sin VPN (los 3 canales). El secundario no recibe sin VPN: pendiente diagnóstico (abrir https://api.day.app/ping en Safari sin VPN).
 - Sumar amigas/os a Bark desde `panel.cmd` (opción 3) cuando pasen su clave.
 - Carlos (opcional): «Iniciar» en el chat privado del bot de Telegram para agregarlo como destino directo.
 - Después del concierto se detiene solo (4-abr-2027); borrar el acceso directo de Inicio en la PC.
