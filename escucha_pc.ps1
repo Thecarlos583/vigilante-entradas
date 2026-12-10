@@ -4,7 +4,6 @@ param([switch]$Ensayo)   # -Ensayo: solo muestra lo que abriria, sin sonar ni ab
 
 $tema = (Get-Content "$env:USERPROFILE\secretos\vigilante-entradas-ntfy.txt" -Raw).Trim()
 $cfg = Get-Content (Join-Path $PSScriptRoot 'config.json') -Raw -Encoding UTF8 | ConvertFrom-Json
-$paginas = @($cfg.atajos + $cfg.revisar_a_mano + $cfg.otras_paginas | ForEach-Object { $_.url })
 # Solo se abren solos los sitios conocidos: un mensaje ajeno no puede abrir cualquier cosa.
 $confiables = @($cfg.dominios_boleterias) + 'rawayana.com', 'dondeeselafter.com', 'banesco.com', 'github.com', 'threads.net', 'instagram.com', 'tiktok.com', 'facebook.com'
 
@@ -19,8 +18,9 @@ function Invoke-Aviso($m) {
     $abrir = @()
     $esPrueba = $m.title -like '*PRUEBA*'
     if (-not $esPrueba -and $m.title -notlike '*recordatorio*' -and $m.title -notlike 'REVISA*') {
-        $enTexto = [regex]::Matches([string]$m.message, 'https://\S+') | ForEach-Object { $_.Value }
-        $abrir = $paginas + $enTexto
+        # solo las paginas donde ya se vio la venta (van despues de "Entradas confirmadas en:")
+        $partes = ([string]$m.message) -split 'Entradas confirmadas en:'
+        if ($partes.Count -gt 1) { $abrir = [regex]::Matches($partes[1], 'https://\S+') | ForEach-Object { $_.Value } }
     }
     # el enlace directo se abre de ultimo para que quede delante
     $abrir = @($abrir | Where-Object { $_ -ne $m.click }) + $m.click

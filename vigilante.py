@@ -3,6 +3,7 @@ import json
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from urllib.parse import urlparse
 
 import avisos
 import fuentes
@@ -113,33 +114,31 @@ def avisar_urgente(grupo, titulo, cfg, estado, ahora):
         compra = principal.get("compra")
     else:
         compra = principal["url"]
-    # todas las páginas donde se ha visto la venta, para tenerlas juntas en cada aviso
+    destino = compra or principal["url"]
+    cuerpo = "\n\n".join(linea(i) for i in grupo[:5])
+    if len(grupo) > 5:
+        cuerpo += f"\n\n…y {len(grupo) - 5} más."
+    cuerpo += f"\n\nVisto: {hora(ahora)}"
+    # solo entran las páginas donde de verdad se vio la venta, nunca portadas genéricas
     lugares = estado.setdefault("lugares", {})
     for i in grupo:
         if i["tipo"] == "boleteria" or (i["tipo"] == "oficial" and i["abierta"]):
             lugares[i["url"]] = i["fuente"]
         elif i.get("compra"):
             lugares[i["compra"]] = i["fuente"]
-    if compra:
-        lugares.setdefault(compra, principal["fuente"])
-    destino = compra or principal["url"]
-    cuerpo = "\n\n".join(linea(i) for i in grupo[:5])
-    if len(grupo) > 5:
-        cuerpo += f"\n\n…y {len(grupo) - 5} más."
-    cuerpo += f"\n\nVisto: {hora(ahora)}"
-    paginas = cfg["atajos"] + cfg.get("revisar_a_mano", []) + cfg.get("otras_paginas", [])
-    if lugares:
-        cuerpo += "\n\nDónde se están ofreciendo:\n" + "\n".join(list(lugares)[-8:])
-    lista = "\n".join(f"- [{a['nombre']}]({a['url']})" for a in paginas)
+    if compra and principal["tipo"] == "noticias":
+        lugares.setdefault(compra, "enlace de la noticia")
+    confirmadas = list(lugares)[-6:]
+    if confirmadas:
+        cuerpo += "\n\nEntradas confirmadas en:\n" + "\n".join(confirmadas)
+        destino = compra or confirmadas[-1]
+        botones = [(f"COMPRAR en {urlparse(u).netloc.replace('www.', '')}"[:40], u) for u in reversed(confirmadas)]
+    else:
+        cuerpo += "\n\nTodavía no he visto ninguna página vendiendo."
+        botones = [("Ver el anuncio", destino), (cfg["atajos"][0]["nombre"], cfg["atajos"][0]["url"])]
     numero = avisos.crear_issue(
         f"{titulo}: {principal['titulo'][:150]}",
-        f"@{cfg['usuario_github']}\n\n## 👉 {destino}\n\n{cuerpo}\n\n**Todas las páginas de venta**\n{lista}\n\n"
-        "Cierra este issue para dejar de recibir el recordatorio.")
-    botones = [("COMPRAR" if compra else "Abrir", destino)]
-    if numero:
-        botones.append(("TODAS las páginas", avisos.enlace_issue(numero)))
-    botones += [(f"Comprar: {fuente}"[:40], url) for url, fuente in list(lugares.items())[-4:]]
-    botones += [(a["nombre"], a["url"]) for a in paginas]
+        f"@{cfg['usuario_github']}\n\n## 👉 {destino}\n\n{cuerpo}\n\nCierra este issue para dejar de recibir el recordatorio.")
     llego = avisos.ntfy(titulo, cuerpo, destino, urgente=True, botones=botones, compartir=True)
     if any(i["abierta"] for i in grupo):
         abierta = next(i for i in grupo if i["abierta"])
@@ -211,16 +210,10 @@ def main(modo):
     cfg = cargar("config.json")
     ahora = datetime.now(timezone.utc)
     if modo == "prueba":
-        paginas = cfg["atajos"] + cfg.get("revisar_a_mano", []) + cfg.get("otras_paginas", [])
-        lista = "\n".join(f"- [{p['nombre']}]({p['url']})" for p in paginas)
-        numero = avisos.crear_issue("PRUEBA (no son entradas): todas las páginas",
-                                    f"@{cfg['usuario_github']} esto es una prueba. {hora(ahora)}\n\n{lista}")
-        botones = [("Abrir", paginas[0]["url"])]
-        if numero:
-            botones.append(("TODAS las páginas", avisos.enlace_issue(numero)))
-        botones += [(p["nombre"], p["url"]) for p in paginas[1:]]
-        ok = avisos.ntfy("PRUEBA (no son entradas)", f"Así llega un aviso real. Toca un botón para abrir.\n{hora(ahora)}",
-                         paginas[0]["url"], urgente=True, botones=botones, compartir=True)
+        botones = [(p["nombre"], p["url"]) for p in cfg["atajos"]]
+        numero = avisos.crear_issue("PRUEBA (no son entradas)", f"@{cfg['usuario_github']} esto es una prueba. {hora(ahora)}")
+        ok = avisos.ntfy("PRUEBA (no son entradas)", f"Así llega un aviso. Toca un botón para abrir.\n{hora(ahora)}",
+                         cfg["atajos"][0]["url"], urgente=True, botones=botones, compartir=True)
         print(f"ntfy: {'enviado' if ok else 'FALLÓ'} | issue: {numero or 'FALLÓ'}")
         return
     navegador = fuentes.Navegador()

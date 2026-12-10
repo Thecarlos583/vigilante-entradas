@@ -24,6 +24,8 @@ Se enciende con doble clic en `escuchar.cmd`. Para que arranque con Windows, pon
 de ese archivo en la carpeta de Inicio (`shell:startup`).
 
 ## Avisos
+Los botones y la PC abren solo las páginas donde el vigilante vio la venta.
+
 Con `solo_venta_confirmada: true` (así está ahora) solo suenan fecha de venta, preventa, entradas a la venta
 o una boletería publicando el evento. Lo demás queda en el registro sin avisar.
 
