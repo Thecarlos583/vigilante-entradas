@@ -12,6 +12,20 @@ def _pedir(url, datos=None, cabeceras=None):
         return json.loads(r.read() or b"{}")
 
 
+def bark(titulo, mensaje, enlace=None):
+    """Alarma en el iPhone: suena 30 segundos aunque esté en silencio."""
+    claves = [c.strip() for c in os.environ.get("BARK_KEY", "").split(",") if c.strip()]
+    for clave in claves:
+        datos = {"device_key": clave, "title": titulo, "body": mensaje[:1000], "group": "entradas",
+                 "level": "critical", "volume": "10", "call": "1", "sound": "alarm"}
+        if enlace:
+            datos["url"] = enlace
+        try:
+            _pedir("https://api.day.app/push", datos, {"Content-Type": "application/json"})
+        except Exception as e:
+            print(f"Bark falló: {type(e).__name__} {getattr(e, 'code', '')}")
+
+
 def telegram(titulo, mensaje, enlace=None, urgente=False, botones=()):
     """Canal para compartir con amigos. Lo normal llega en silencio; solo lo urgente suena."""
     token, chat = os.environ.get("TELEGRAM_TOKEN", "").strip(), os.environ.get("TELEGRAM_CHAT", "").strip()
@@ -23,17 +37,22 @@ def telegram(titulo, mensaje, enlace=None, urgente=False, botones=()):
     unicos = {url: nombre for nombre, url in reversed(list(botones)) if url}
     if unicos:
         datos["reply_markup"] = {"inline_keyboard": [[{"text": n, "url": u}] for u, n in reversed(list(unicos.items()))][:14]}
-    try:
-        _pedir(f"https://api.telegram.org/bot{token}/sendMessage", datos, {"Content-Type": "application/json"})
-        return True
-    except Exception as e:  # sin imprimir la URL, que lleva el token
-        print(f"Telegram falló: {type(e).__name__} {getattr(e, 'code', '')}")
-        return False
+    llego = False
+    for destino in chat.split(","):
+        try:
+            _pedir(f"https://api.telegram.org/bot{token}/sendMessage", {**datos, "chat_id": destino.strip()},
+                   {"Content-Type": "application/json"})
+            llego = True
+        except Exception as e:  # sin imprimir la URL, que lleva el token
+            print(f"Telegram falló: {type(e).__name__} {getattr(e, 'code', '')}")
+    return llego
 
 
 def ntfy(titulo, mensaje, enlace=None, urgente=False, botones=(), compartir=False, silencioso=False):
     if compartir:
         telegram(titulo, mensaje, enlace, urgente, botones)
+    if urgente:
+        bark(titulo, mensaje, enlace)
     tema = os.environ.get("NTFY_TOPIC", "").strip()
     if not tema:
         print("AVISO: falta el secreto NTFY_TOPIC")

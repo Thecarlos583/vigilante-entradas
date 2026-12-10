@@ -12,6 +12,7 @@ La primera vuelta guarda lo que ya existe sin avisar.
 ## Uso
 - Secreto del repo `NTFY_TOPIC`: tema largo y aleatorio de ntfy.
 - Opcional, para compartir con amigos: secretos `TELEGRAM_TOKEN` (bot) y `TELEGRAM_CHAT` (canal).
+- Opcional, alarma en iPhone: secreto `BARK_KEY` (clave de la app Bark).
 - Actions > *Vigilar entradas* > *Run workflow*: `vigilar`, `prueba` (aviso urgente de prueba) o `diagnostico`.
 - Para apagarlo: Actions > *Vigilar entradas* > `...` > *Disable workflow*.
 - Pruebas: `python -m unittest`.

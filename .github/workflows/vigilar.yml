@@ -33,6 +33,7 @@ jobs:
       GITHUB_TOKEN: ${{ github.token }}
       TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
       TELEGRAM_CHAT: ${{ secrets.TELEGRAM_CHAT }}
+      BARK_KEY: ${{ secrets.BARK_KEY }}
       MODO: ${{ inputs.modo || 'vigilar' }}
       VUELTAS: ${{ inputs.vueltas || '10' }}
       PYTHONUNBUFFERED: "1"

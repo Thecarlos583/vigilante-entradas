@@ -7,8 +7,7 @@
   "dejar_de_vigilar": "2027-04-04",
   "revisar_a_mano": [
     {"nombre": "MiTickera", "url": "https://www.mitickera.com/"},
-    {"nombre": "TicketLive", "url": "https://ticketlive.co/ve/artists/rawayana"},
-    {"nombre": "Passline", "url": "https://www.passline.com/"}
+    {"nombre": "TicketLive", "url": "https://ticketlive.co/ve/artists/rawayana"}
   ],
   "ignorar_antes_de": "2026-12-01",
   "anio_evento": "2027",
@@ -23,11 +22,7 @@
   ],
   "solo_venta_confirmada": true,
   "otras_paginas": [
-    {"nombre": "Maketicket", "url": "https://maketicket.online/"},
-    {"nombre": "MdTicket", "url": "https://www.mdticket.com/"},
-    {"nombre": "TuEntrada", "url": "https://www.tuentrada.com/"},
-    {"nombre": "Ticketplate", "url": "https://www.ticketplate.com/"},
-    {"nombre": "Cusica", "url": "https://cusica.com/"}
+    {"nombre": "Maketicket", "url": "https://maketicket.online/"}
   ],
   "horas_entre_urgentes_de_rumor": 6,
   "hora_latido_caracas": 9,

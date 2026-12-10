@@ -28,7 +28,7 @@ function Invoke-Aviso($m) {
     if ($Ensayo) { Write-Output "[$($m.title)] abriria $($abrir.Count): $($abrir -join ' ')"; return }
     foreach ($url in $abrir) { Start-Process $url; Start-Sleep -Milliseconds 400 }
     $sonido = New-Object System.Media.SoundPlayer "$env:WINDIR\Media\Alarm01.wav"
-    1..4 | ForEach-Object { $sonido.PlaySync() }
+    $sonido.PlaySync()   # una sola vez, unos 5 segundos
     (New-Object -ComObject WScript.Shell).Popup($m.message, 3600, $m.title, 0x1030) | Out-Null
 }
 
