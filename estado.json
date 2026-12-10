@@ -39,7 +39,9 @@
   "revelan los precios oficiales para los conciertos de rawayana en caracas",
   "rawayana perfila su regreso a venezuela con dos fechas en el estadio monumental para 2027",
   "rawayana confirma su regreso a caracas con dos conciertos",
-  "rawayana vuelve a venezuela tras cancelar una gira en 2024 en medio de criticas de maduro"
+  "rawayana vuelve a venezuela tras cancelar una gira en 2024 en medio de criticas de maduro",
+  "rawayana en venezuela cantaran todas sus canciones en un estadio administrado por el chavi",
+  "rawayana llegara con su after a venezuela en 2027"
  ],
  "fuentes": {
   "google-1": {
@@ -48,17 +50,17 @@
    "iniciada": true
   },
   "google-2": {
-   "fallos": 1,
+   "fallos": 0,
    "avisado": false,
    "iniciada": true
   },
   "google-3": {
-   "fallos": 1,
+   "fallos": 0,
    "avisado": false,
    "iniciada": true
   },
   "google-4": {
-   "fallos": 1,
+   "fallos": 0,
    "avisado": false,
    "iniciada": true
   },
@@ -2257,6 +2259,110 @@
     "https://www.missolicitudes.banesco.com/",
     "https://www.trustedsite.com/verify?host=www.banesco.com",
     "https://www.youtube.com/user/BanescoenImagenes"
+   ]
+  },
+  "google-5": {
+   "fallos": 0,
+   "avisado": false,
+   "iniciada": true
+  },
+  "google-6": {
+   "fallos": 0,
+   "avisado": false,
+   "iniciada": true
+  },
+  "bing-5": {
+   "fallos": 0,
+   "avisado": false,
+   "iniciada": true
+  },
+  "bing-6": {
+   "fallos": 0,
+   "avisado": false,
+   "iniciada": true
+  },
+  "th-rawayana": {
+   "fallos": 0,
+   "avisado": false,
+   "iniciada": true,
+   "vistos": [],
+   "enlaces": []
+  },
+  "th-concerts": {
+   "fallos": 0,
+   "avisado": false,
+   "iniciada": true,
+   "vistos": [],
+   "enlaces": []
+  },
+  "tt-concerts": {
+   "fallos": 0,
+   "avisado": false,
+   "iniciada": true,
+   "vistos": [],
+   "enlaces": []
+  },
+  "tt-cusica": {
+   "fallos": 0,
+   "avisado": false,
+   "iniciada": true,
+   "vistos": [],
+   "enlaces": []
+  },
+  "fb-rawayana": {
+   "fallos": 0,
+   "avisado": false,
+   "iniciada": true,
+   "vistos": [],
+   "enlaces": []
+  },
+  "ig-rawayana": {
+   "fallos": 0,
+   "avisado": false,
+   "iniciada": true,
+   "publicaciones": 79
+  },
+  "ig-58nation": {
+   "fallos": 0,
+   "avisado": false,
+   "iniciada": true,
+   "publicaciones": 3
+  },
+  "cusica-web": {
+   "fallos": 0,
+   "avisado": false,
+   "iniciada": true,
+   "vistos": [],
+   "enlaces": [
+    "https://api.whatsapp.com/send?phone=584122097456&text=Hola%20Cusica%2C%20requiero%20informaci%C3%B3n%20sobre%20https%3A%2F%2Fcusica.com%2F",
+    "https://cusica.com/",
+    "https://cusica.com/#MainContent",
+    "https://cusica.com/academy",
+    "https://cusica.com/cart",
+    "https://cusica.com/collections/cusica-presenta",
+    "https://cusica.com/collections/de-la-rose",
+    "https://cusica.com/collections/manuel-turizo",
+    "https://cusica.com/customer_authentication/redirect?locale=es&region_country=US",
+    "https://cusica.com/pages/contact",
+    "https://cusica.com/pages/cusica-fest",
+    "https://cusica.com/pages/cusica-plus",
+    "https://cusica.com/pages/cusica-records",
+    "https://cusica.com/products/de-la-rose-caracas",
+    "https://cusica.com/products/de-la-rose-valencia",
+    "https://cusica.com/products/galeria-inesperada-morat",
+    "https://cusica.com/products/los-mesoneros-barquisimeto",
+    "https://cusica.com/products/los-mesoneros-caracas",
+    "https://cusica.com/products/los-mesoneros-caracas-2",
+    "https://cusica.com/products/los-mesoneros-maracaibo",
+    "https://cusica.com/products/los-mesoneros-valencia",
+    "https://cusica.com/products/manuel-turizo-caracas",
+    "https://cusica.com/products/manuel-turizo-valencia",
+    "https://cusica.com/products/marc-anthony",
+    "https://cusica.com/products/morat",
+    "https://cusica.com/products/perreolab",
+    "https://cusica.com/products/quevedo",
+    "https://refugiovzla.org/",
+    "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTQ1MzUxLCJuYmYiOjE3OTY5NDA1NTF9.2PZmdf1QNtO8V4ifvPqDF_R0NKRP58PhZnDHXyn2z5Q"
    ]
   }
  },
