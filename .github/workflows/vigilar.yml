@@ -30,6 +30,8 @@ jobs:
     env:
       NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       GITHUB_TOKEN: ${{ github.token }}
+      TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      TELEGRAM_CHAT: ${{ secrets.TELEGRAM_CHAT }}
       MODO: ${{ inputs.modo || 'vigilar' }}
       VUELTAS: ${{ inputs.vueltas || '5' }}
       PYTHONUNBUFFERED: "1"

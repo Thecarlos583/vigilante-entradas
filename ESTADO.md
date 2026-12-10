@@ -13,5 +13,6 @@
 - X @ConcertsMusicVe y los Instagram de @concertsmusicve y @rawayana (piden sesión).
 
 ## Falta
+- Telegram (código listo): crear bot y canal, poner secretos y probar. Da sonido propio y canal para amigos.
 - Confirmar que el aviso de prueba urgente suena en el teléfono y que llega el correo de GitHub.
 - Después del concierto (o al comprar las entradas): desactivar el workflow.

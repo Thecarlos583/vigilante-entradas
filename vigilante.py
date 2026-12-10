@@ -106,7 +106,7 @@ def avisar_urgente(grupo, titulo, cfg, estado, ahora):
     cuerpo += f"\n\nVisto: {hora(ahora)}"
     botones = [("COMPRAR" if compra else "Abrir noticia", destino)]
     botones += [(a["nombre"], a["url"]) for a in cfg["atajos"]]
-    llego = avisos.ntfy(titulo, cuerpo, destino, urgente=True, botones=botones)
+    llego = avisos.ntfy(titulo, cuerpo, destino, urgente=True, botones=botones, compartir=True)
     atajos = "\n".join(f"- [{a['nombre']}]({a['url']})" for a in cfg["atajos"])
     numero = avisos.crear_issue(
         f"{titulo}: {principal['titulo'][:150]}",
@@ -130,7 +130,7 @@ def repetir_venta(cfg, estado, ahora):
     if ahora - datetime.fromisoformat(venta["ultimo"]) >= timedelta(minutes=58):
         avisos.ntfy("YA HAY ENTRADAS (recordatorio)",
                     f"{venta['titulo']}\n{venta['url']}\n\n{hora(ahora)}\nPara que pare, cierra el issue en GitHub.",
-                    venta["url"], urgente=True, botones=[("COMPRAR", venta["url"])])
+                    venta["url"], urgente=True, botones=[("COMPRAR", venta["url"])], compartir=True)
         venta["ultimo"] = ahora.isoformat()
 
 
@@ -148,7 +148,7 @@ def vuelta(cfg, estado, ahora, navegador):
     if normales:
         avisos.ntfy(f"Rawayana Caracas: {len(normales)} novedad(es)",
                     "\n\n".join(linea(i) for i in normales[:4]) + f"\n\nVisto: {hora(ahora)}",
-                    normales[0]["url"])
+                    normales[0]["url"], compartir=True)
     if caidas:
         avisos.ntfy("Vigilante: fuentes caídas", "Llevan 6 intentos sin responder:\n" + "\n".join(caidas))
 
@@ -178,7 +178,7 @@ def main(modo):
     ahora = datetime.now(timezone.utc)
     if modo == "prueba":
         ok = avisos.ntfy("YA HAY ENTRADAS (PRUEBA)", f"Esto es una prueba. Debe sonar fuerte.\nToca para abrir la web.\n{hora(ahora)}",
-                         cfg["atajos"][0]["url"], urgente=True, botones=[(a["nombre"], a["url"]) for a in cfg["atajos"]])
+                         cfg["atajos"][0]["url"], urgente=True, botones=[(a["nombre"], a["url"]) for a in cfg["atajos"]], compartir=True)
         numero = avisos.crear_issue("PRUEBA del vigilante (puedes cerrarlo)",
                                     f"@{cfg['usuario_github']} si te llegó este correo, el canal funciona. {hora(ahora)}")
         print(f"ntfy: {'enviado' if ok else 'FALLÓ'} | issue: {numero or 'FALLÓ'}")
