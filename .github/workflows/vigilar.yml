@@ -2,7 +2,7 @@ name: Vigilar entradas
 
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
     inputs:
       modo:
@@ -11,12 +11,13 @@ on:
         options: [vigilar, prueba, diagnostico]
         default: vigilar
       vueltas:
-        description: Vueltas de 10 minutos
-        default: "5"
+        description: Vueltas de 5 minutos
+        default: "10"
 
 permissions:
   contents: write
   issues: write
+  actions: write
 
 # Solo un vigilante a la vez; el siguiente espera y entra cuando termina.
 concurrency:
@@ -33,7 +34,7 @@ jobs:
       TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
       TELEGRAM_CHAT: ${{ secrets.TELEGRAM_CHAT }}
       MODO: ${{ inputs.modo || 'vigilar' }}
-      VUELTAS: ${{ inputs.vueltas || '5' }}
+      VUELTAS: ${{ inputs.vueltas || '10' }}
       PYTHONUNBUFFERED: "1"
     steps:
       - uses: actions/checkout@v4
@@ -57,7 +58,19 @@ jobs:
             if ! git diff --cached --quiet; then
               git commit -qm "Actualiza el estado" && git pull -q --rebase && git push -q || fallo=1
             fi
-            resto=$(( 600 - ($(date +%s) - inicio) ))
+            resto=$(( 300 - ($(date +%s) - inicio) ))
             if [ "$i" -lt "$VUELTAS" ] && [ "$resto" -gt 0 ]; then sleep "$resto"; fi
           done
           exit $fallo
+
+      # Al terminar, deja encargada la siguiente corrida: así no depende del horario de GitHub.
+      - name: Relevo
+        if: ${{ !cancelled() && env.MODO == 'vigilar' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ESTADO_JOB: ${{ job.status }}
+        run: |
+          fin=$(python -c "import json;print(json.load(open('config.json',encoding='utf-8'))['dejar_de_vigilar'])")
+          if [[ "$(date +%F)" > "$fin" ]]; then echo "El evento ya pasó"; exit 0; fi
+          if [ "$ESTADO_JOB" != "success" ]; then sleep 300; fi
+          gh workflow run vigilar.yml -f modo=vigilar

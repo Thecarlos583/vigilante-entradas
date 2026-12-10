@@ -1,6 +1,6 @@
 # vigilante-entradas
 
-Revisa cada 10 minutos noticias, boleterías y páginas oficiales, y avisa al teléfono (ntfy.sh) y por correo
+Revisa cada 5 minutos noticias, redes sociales, boleterías y páginas oficiales, y avisa al teléfono (ntfy.sh) y por correo
 (issues de GitHub) cuando hay novedades sobre la venta de entradas de un concierto. No compra nada ni llena formularios.
 
 Evento actual: **Rawayana en Caracas, 2 y 3 de abril de 2027**.

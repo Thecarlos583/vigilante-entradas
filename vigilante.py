@@ -44,6 +44,14 @@ def recolectar(cfg, estado, navegador, ahora):
         respondieron.append(fuente["nombre"])
         primera = not memoria.get("iniciada")
         memoria["iniciada"] = True
+        if fuente["modo"] == "instagram":
+            post = items[0]
+            if not primera and post["numero"] > memoria.get("publicaciones", post["numero"]):
+                urge = fuente.get("urgente_si_publica", False)
+                nuevas.append({**post, "urgencia": "urgente" if urge else "normal", "abierta": False, "fuerte": urge})
+            memoria["publicaciones"] = post["numero"]
+            print(f"OK     {fuente['nombre']}: {post['numero']} publicaciones")
+            continue
         es_noticia = fuente["tipo"] == "noticias"
         vistos = ya if es_noticia else set(memoria.get("vistos", []))
         conocidos = set(memoria.get("enlaces", []))
@@ -98,14 +106,31 @@ def frenar_rumores(nuevas, cfg, estado, ahora):
 
 def avisar_urgente(grupo, titulo, cfg, estado, ahora):
     principal = grupo[0]
-    compra = principal["url"] if principal["tipo"] != "noticias" else fuentes.enlace_de_compra(principal["url"], cfg)
+    if principal["tipo"] == "noticias":
+        compra = fuentes.enlace_de_compra(principal["url"], cfg)
+    elif principal["tipo"] == "red":
+        compra = principal.get("compra")
+    else:
+        compra = principal["url"]
+    # todas las páginas donde se ha visto la venta, para tenerlas juntas en cada aviso
+    lugares = estado.setdefault("lugares", {})
+    for i in grupo:
+        if i["tipo"] == "boleteria" or (i["tipo"] == "oficial" and i["abierta"]):
+            lugares[i["url"]] = i["fuente"]
+        elif i.get("compra"):
+            lugares[i["compra"]] = i["fuente"]
+    if compra:
+        lugares.setdefault(compra, principal["fuente"])
     destino = compra or principal["url"]
     cuerpo = "\n\n".join(linea(i) for i in grupo[:5])
     if len(grupo) > 5:
         cuerpo += f"\n\n…y {len(grupo) - 5} más."
     cuerpo += f"\n\nVisto: {hora(ahora)}"
-    botones = [("COMPRAR" if compra else "Abrir noticia", destino)]
-    botones += [(a["nombre"], a["url"]) for a in cfg["atajos"]]
+    botones = [("COMPRAR" if compra else "Abrir", destino)]
+    botones += [(f"Comprar: {fuente}"[:40], url) for url, fuente in list(lugares.items())[-5:]]
+    botones += [(a["nombre"], a["url"]) for a in cfg["atajos"] + cfg.get("revisar_a_mano", [])]
+    if lugares:
+        cuerpo += "\n\nDónde se están ofreciendo:\n" + "\n".join(list(lugares)[-8:])
     llego = avisos.ntfy(titulo, cuerpo, destino, urgente=True, botones=botones, compartir=True)
     atajos = "\n".join(f"- [{a['nombre']}]({a['url']})" for a in cfg["atajos"])
     numero = avisos.crear_issue(

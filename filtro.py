@@ -99,10 +99,28 @@ def menciona_artista_en_enlace(item, cfg):
     return any(re.search(rf"\b{normalizar(a)}", junto) for a in cfg["alias_en_enlaces"])
 
 
+def clasificar_publicacion(item, cfg):
+    """Publicación en una red social. Las cuentas de la banda no necesitan nombrarse."""
+    texto = normalizar(item.get("titulo", ""))
+    if not texto or es_viejo_por_anio(texto, cfg):
+        return None
+    if not item.get("propia") and not contiene(texto, cfg["nombres_en_redes"]):
+        return None
+    en_ciudad = contiene(texto, cfg["claves_ciudad"] + ["venezuela"]) or "\U0001F1FB\U0001F1EA" in item["titulo"]
+    if contiene(texto, cfg["otras_ciudades"]) and not en_ciudad:
+        return None
+    fuerte, abierta, debil = senales_de_venta(texto, texto)
+    if item.get("compra") or fuerte or debil or re.search(r"\b(entradas|tickets|boletos)\b", texto):
+        return nivel("urgente", abierta or bool(item.get("compra")), True)
+    return nivel("normal") if en_ciudad else None
+
+
 def clasificar(item, cfg):
     tipo = item["tipo"]
     if tipo == "noticias":
         return clasificar_noticia(item, cfg)
+    if tipo == "red":
+        return clasificar_publicacion(item, cfg)
     if es_reventa(item, cfg):
         return None
     texto = normalizar(f"{item.get('titulo', '')} {item.get('url', '')}")

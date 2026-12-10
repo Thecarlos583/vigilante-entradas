@@ -3,20 +3,27 @@
   "usuario_github": "Thecarlos583",
   "artista": "rawayana",
   "alias_en_enlaces": ["rawayana", "dondeeselafter", "donde-es-el-after", "es-en-casa", "esencasa"],
+  "nombres_en_redes": ["rawayana", "rawa", "donde es el after", "es en casa"],
+  "dejar_de_vigilar": "2027-04-04",
+  "revisar_a_mano": [
+    {"nombre": "MiTickera", "url": "https://www.mitickera.com/"},
+    {"nombre": "TicketLive", "url": "https://ticketlive.co/ve/artists/rawayana"},
+    {"nombre": "Passline", "url": "https://www.passline.com/"}
+  ],
   "ignorar_antes_de": "2026-12-01",
   "anio_evento": "2027",
   "anios_viejos": ["2024", "2025"],
   "claves_ciudad": ["caracas", "monumental", "banesco", "es en casa", "la rinconada", "en venezuela", "a venezuela", "2 y 3 de abril"],
   "otras_ciudades": ["bogota", "medellin", "cali", "lima", "quito", "guayaquil", "santiago de chile", "buenos aires", "montevideo", "madrid", "barcelona", "valencia", "mexico", "cdmx", "monterrey", "guadalajara", "puebla", "panama", "costa rica", "san jose", "miami", "orlando", "nueva york", "new york", "houston", "chicago", "los angeles", "toronto", "londres", "paris", "berlin", "amsterdam", "europa", "santo domingo", "puerto rico", "guatemala", "el salvador", "honduras", "maracaibo", "barquisimeto", "puerto ordaz", "margarita"],
   "reventa": ["viagogo", "stubhub", "seatgeek", "stereoboard", "vividseats", "vivid seats", "ticketnetwork", "concertful", "songkick", "bandsintown", "ticombo", "gigsberg"],
-  "dominios_boleterias": ["ticketlive.co", "ticketmundo.com.ve", "ticketplate.com", "mitickera.com", "maketicket.online", "maketicket.com.ve", "passline.com", "tuentrada.com", "mdticket.com", "goliiive.com", "liveri.com.ve"],
+  "dominios_boleterias": ["ticketlive.co", "ticketmundo.com.ve", "ticketplate.com", "mitickera.com", "maketicket.online", "maketicket.com.ve", "passline.com", "tuentrada.com", "mdticket.com", "goliiive.com", "liveri.com.ve", "cusica.com"],
   "atajos": [
     {"nombre": "Web Rawayana", "url": "https://www.rawayana.com/"},
     {"nombre": "Ticketmundo", "url": "https://conciertos.ticketmundo.com.ve/"}
   ],
   "horas_entre_urgentes_de_rumor": 6,
   "hora_latido_caracas": 9,
-  "busquedas_noticias": ["Rawayana Caracas entradas", "Rawayana preventa", "Rawayana Monumental", "Rawayana Banesco"],
+  "busquedas_noticias": ["Rawayana Caracas entradas", "Rawayana preventa", "Rawayana Monumental", "Rawayana Banesco", "Rawayana 58 Nation", "Rawayana Cusica"],
   "motores_noticias": [
     {"id": "google", "nombre": "Google Noticias", "url": "https://news.google.com/rss/search?q={q}&hl=es-419&gl=VE&ceid=VE:es-419"},
     {"id": "bing", "nombre": "Bing Noticias", "url": "https://www.bing.com/news/search?q={q}&format=rss&setlang=es&cc=ve"}
@@ -37,11 +44,18 @@
     {"id": "banesco-paginas", "nombre": "Banesco páginas", "tipo": "banco", "modo": "sitemap", "url": "https://www.banesco.com/page-sitemap.xml"},
     {"id": "banesco-inicio", "nombre": "Banesco inicio", "tipo": "banco", "modo": "navegador", "url": "https://www.banesco.com/"},
 
+    {"id": "th-rawayana", "nombre": "Threads @rawayana", "tipo": "red", "modo": "threads", "url": "https://www.threads.net/@rawayana", "propia": true},
+    {"id": "th-concerts", "nombre": "Threads @concertsmusicve", "tipo": "red", "modo": "threads", "url": "https://www.threads.net/@concertsmusicve"},
+    {"id": "tt-concerts", "nombre": "TikTok @concertsmusicve", "tipo": "red", "modo": "tiktok", "url": "https://www.tiktok.com/embed/@concertsmusicve"},
+    {"id": "tt-cusica", "nombre": "TikTok @cusica", "tipo": "red", "modo": "tiktok", "url": "https://www.tiktok.com/embed/@cusica"},
+    {"id": "fb-rawayana", "nombre": "Facebook Rawayana", "tipo": "red", "modo": "facebook", "url": "https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Frawayana&tabs=timeline&width=500&height=900", "propia": true, "pagina": "Rawayana", "enlace": "https://www.facebook.com/rawayana"},
+    {"id": "ig-rawayana", "nombre": "Instagram @rawayana", "tipo": "red", "modo": "instagram", "url": "https://www.instagram.com/rawayana/embed/", "enlace": "https://www.instagram.com/rawayana/"},
+    {"id": "ig-58nation", "nombre": "Instagram @58nation", "tipo": "red", "modo": "instagram", "url": "https://www.instagram.com/58nation/embed/", "enlace": "https://www.instagram.com/58nation/", "urgente_si_publica": true},
+    {"id": "cusica-web", "nombre": "cusica.com", "tipo": "boleteria", "modo": "navegador", "url": "https://cusica.com/"},
+
     {"id": "ticketlive", "nombre": "TicketLive", "tipo": "boleteria", "modo": "navegador", "url": "https://ticketlive.co/ve/artists/rawayana", "activa": false, "motivo": "muro anti-robots de Vercel"},
     {"id": "mitickera", "nombre": "MiTickera", "tipo": "boleteria", "modo": "navegador", "url": "https://www.mitickera.com/", "activa": false, "motivo": "muro anti-robots de Cloudflare"},
     {"id": "passline", "nombre": "Passline", "tipo": "boleteria", "modo": "navegador", "url": "https://www.passline.com/", "activa": false, "motivo": "muro anti-robots de Cloudflare"},
-    {"id": "x-concerts", "nombre": "X @ConcertsMusicVe", "tipo": "oficial", "modo": "navegador", "url": "https://x.com/ConcertsMusicVe", "activa": false, "motivo": "sin sesión no muestra publicaciones recientes"},
-    {"id": "ig-concerts", "nombre": "Instagram @concertsmusicve", "tipo": "oficial", "modo": "navegador", "url": "https://www.instagram.com/concertsmusicve/", "activa": false, "motivo": "pide iniciar sesión"},
-    {"id": "ig-rawayana", "nombre": "Instagram @rawayana", "tipo": "oficial", "modo": "navegador", "url": "https://www.instagram.com/rawayana/", "activa": false, "motivo": "pide iniciar sesión"}
+    {"id": "x", "nombre": "X @ConcertsMusicVe y @rawayana", "tipo": "red", "modo": "navegador", "url": "https://x.com/ConcertsMusicVe", "activa": false, "motivo": "sin sesión no muestra publicaciones recientes"}
   ]
 }

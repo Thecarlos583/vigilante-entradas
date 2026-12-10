@@ -12,17 +12,19 @@ def _pedir(url, datos=None, cabeceras=None):
         return json.loads(r.read() or b"{}")
 
 
-def telegram(titulo, mensaje, enlace=None, urgente=False):
+def telegram(titulo, mensaje, enlace=None, urgente=False, botones=()):
     """Canal para compartir con amigos. Lo normal llega en silencio; solo lo urgente suena."""
     token, chat = os.environ.get("TELEGRAM_TOKEN", "").strip(), os.environ.get("TELEGRAM_CHAT", "").strip()
     if not token or not chat:
         return False
     cabeza = f"\U0001F6A8 {titulo} \U0001F6A8" if urgente else titulo
     texto = "\n\n".join(p for p in (cabeza, enlace if urgente else None, mensaje) if p)
+    datos = {"chat_id": chat, "text": texto[:4000], "disable_notification": not urgente}
+    unicos = {url: nombre for nombre, url in reversed(list(botones)) if url}
+    if unicos:
+        datos["reply_markup"] = {"inline_keyboard": [[{"text": n, "url": u}] for u, n in reversed(list(unicos.items()))][:10]}
     try:
-        _pedir(f"https://api.telegram.org/bot{token}/sendMessage",
-               {"chat_id": chat, "text": texto[:4000], "disable_notification": not urgente},
-               {"Content-Type": "application/json"})
+        _pedir(f"https://api.telegram.org/bot{token}/sendMessage", datos, {"Content-Type": "application/json"})
         return True
     except Exception as e:  # sin imprimir la URL, que lleva el token
         print(f"Telegram falló: {type(e).__name__} {getattr(e, 'code', '')}")
@@ -31,7 +33,7 @@ def telegram(titulo, mensaje, enlace=None, urgente=False):
 
 def ntfy(titulo, mensaje, enlace=None, urgente=False, botones=(), compartir=False):
     if compartir:
-        telegram(titulo, mensaje, enlace, urgente)
+        telegram(titulo, mensaje, enlace, urgente, botones)
     tema = os.environ.get("NTFY_TOPIC", "").strip()
     if not tema:
         print("AVISO: falta el secreto NTFY_TOPIC")

@@ -75,6 +75,30 @@ class Filtro(unittest.TestCase):
         self.assertIsNone(clasificar(enlace("https://eticket.cr/e", "DIC 12San José, CRParque VivaTickets", "oficial"), CFG))
 
 
+def post(texto, propia=False, compra=None):
+    return {"id": texto, "tipo": "red", "titulo": texto, "url": "https://www.threads.net/p", "propia": propia,
+            "compra": compra, "fuente": "prueba"}
+
+
+class Redes(unittest.TestCase):
+    def test_banda_anuncia_preventa_sin_nombrar_ciudad(self):
+        j = clasificar(post("Preventa Banesco este 15 de diciembre", propia=True), CFG)
+        self.assertEqual((j["urgencia"], j["fuerte"]), ("urgente", True))
+
+    def test_banda_hablando_de_otro_pais_se_ignora(self):
+        self.assertIsNone(clasificar(post("Entradas disponibles en Costa Rica", propia=True), CFG))
+        self.assertIsNone(clasificar(post("Gracias por tanto", propia=True), CFG))
+
+    def test_cuenta_ajena_solo_cuenta_si_nombra_a_la_banda(self):
+        self.assertIsNone(clasificar(post("Manuel Turizo en Caracas, entradas a la venta"), CFG))
+        self.assertEqual(clasificar(post("Rawayana en Caracas: entradas disponibles"), CFG)["urgencia"], "urgente")
+        self.assertEqual(clasificar(post("El cierre de Donde es el after es en Venezuela"), CFG)["urgencia"], "normal")
+
+    def test_enlace_de_boleteria_abre_la_venta(self):
+        j = clasificar(post("Es en casa", propia=True, compra="https://x.ticketmundo.com.ve/"), CFG)
+        self.assertEqual(j["abierta"], True)
+
+
 class Vuelta(unittest.TestCase):
     def correr(self, estado, items, ahora=HOY, falla=False):
         cfg = {**CFG, "motores_noticias": [], "fuentes": [{"id": "b", "nombre": "B", "tipo": "boleteria", "modo": "navegador", "url": "x"}]}

@@ -1,6 +1,7 @@
 """Lee cada fuente y la convierte en una lista de novedades."""
 import email.utils
 import html
+import json
 import re
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -30,7 +31,7 @@ class Navegador:
     def __init__(self):
         self._pw = self._browser = None
 
-    def abrir(self, url):
+    def pagina(self, url):
         if not self._browser:
             from playwright.sync_api import sync_playwright
             self._pw = sync_playwright().start()
@@ -41,10 +42,18 @@ class Navegador:
             if r and r.status >= 400:
                 raise RuntimeError(f"respondió {r.status}")
             pagina.wait_for_timeout(5000)
+        except Exception:
+            pagina.close()
+            raise
+        return pagina
+
+    def abrir(self, url):
+        pagina = self.pagina(url)
+        try:
             enlaces = pagina.eval_on_selector_all("a[href]", JS_ENLACES)
             if not enlaces:
                 raise RuntimeError("la página no mostró enlaces")
-            return enlaces, pagina.inner_text("body")
+            return enlaces, " ".join(pagina.inner_text("body").split())
         finally:
             pagina.close()
 
@@ -52,6 +61,69 @@ class Navegador:
         if self._browser:
             self._browser.close()
             self._pw.stop()
+
+
+# Cada publicación de Threads: sube hasta el bloque que contiene un solo post.
+JS_THREADS = """els => {
+  const ruta = a => (a.getAttribute("href").match(/\\/@[^/]+\\/post\\/[^/?]+/) || [""])[0];
+  return els.map(a => {
+    let n = a;
+    while (n.parentElement && new Set([...n.parentElement.querySelectorAll('a[href*="/post/"]')].map(ruta)).size === 1) n = n.parentElement;
+    return [ruta(a), n.innerText.replace(/\\s+/g, " ").slice(0, 600), [...n.querySelectorAll("a[href^=http]")].map(x => x.href)];
+  });
+}"""
+
+
+def salida(enlace):
+    """Threads envuelve los enlaces externos en l.threads.com/?u=..."""
+    partes = urlparse(enlace)
+    return parse_qs(partes.query).get("u", [enlace])[0] if partes.netloc.startswith("l.") else enlace
+
+
+def es_boleteria(enlace, dominios):
+    host = urlparse(enlace).netloc.lower()
+    return any(host == d or host.endswith("." + d) for d in dominios)
+
+
+def titulo_tiktok(url):
+    try:
+        return json.loads(descargar("https://www.tiktok.com/oembed?url=" + quote_plus(url))).get("title", "")
+    except Exception:
+        return ""
+
+
+def leer_red(fuente, navegador):
+    modo, base = fuente["modo"], {"fuente": fuente["nombre"], "tipo": "red", "propia": fuente.get("propia", False)}
+    pagina = navegador.pagina(fuente["url"])
+    try:
+        if modo == "threads":
+            posts = {r: (t, e) for r, t, e in pagina.eval_on_selector_all('a[href*="/post/"]', JS_THREADS) if r}
+            items = []
+            for ruta, (texto, externos) in posts.items():
+                compra = next((u for u in map(salida, externos) if es_boleteria(u, fuente["dominios"])), None)
+                items.append({**base, "id": ruta, "titulo": texto, "url": "https://www.threads.net" + ruta, "compra": compra})
+        elif modo == "tiktok":
+            urls = {u.split("?")[0] for u in pagina.eval_on_selector_all('a[href*="/video/"]', "e => e.map(a => a.href)")}
+            items = [{**base, "id": u, "titulo": titulo_tiktok(u), "url": u} for u in sorted(urls)]
+        elif modo == "facebook":
+            items = []
+            for bloque in pagina.inner_text("body").split(f"\n{fuente['pagina']}\n")[1:]:
+                texto = " ".join(bloque.split("\n")[1:])  # sin la fecha, que cambia sola
+                clave = re.sub(r"[^a-z]+", "", normalizar(texto))[:80]
+                if len(clave) > 8:
+                    items.append({**base, "id": clave, "titulo": texto[:600], "url": fuente["enlace"]})
+        else:  # instagram: sin sesión solo se ve cuántas publicaciones tiene
+            m = re.search(r"([\d.,]+)\s+(publicaciones|publicación|posts?)\b", pagina.inner_text("body"))
+            if not m:
+                raise RuntimeError("no mostró el número de publicaciones")
+            n = int(re.sub(r"\D", "", m.group(1)))
+            return [{**base, "id": f"publicaciones-{n}", "numero": n, "titulo": f"{fuente['nombre']} publicó algo nuevo",
+                     "url": fuente["enlace"]}]
+        if not items:
+            raise RuntimeError("no mostró publicaciones")
+        return items
+    finally:
+        pagina.close()
 
 
 def url_real(enlace):
@@ -86,7 +158,8 @@ def fuentes_de_noticias(cfg):
 
 
 def todas(cfg):
-    return list(fuentes_de_noticias(cfg)) + cfg["fuentes"]
+    extra = {"artista": cfg.get("artista", ""), "dominios": cfg.get("dominios_boleterias", [])}
+    return list(fuentes_de_noticias(cfg)) + [{**f, **extra} for f in cfg["fuentes"]]
 
 
 def leer(fuente, navegador):
@@ -94,6 +167,9 @@ def leer(fuente, navegador):
     modo = fuente["modo"]
     if modo == "rss":
         return leer_rss(descargar(fuente["url"]), fuente["nombre"]), []
+
+    if modo in ("threads", "tiktok", "facebook", "instagram"):
+        return leer_red(fuente, navegador), []
 
     if modo == "sitemap":
         enlaces = [[html.unescape(u.strip()), ""] for u in re.findall(r"<loc>(.*?)</loc>", descargar(fuente["url"]), re.S)]
@@ -105,6 +181,11 @@ def leer(fuente, navegador):
 
     items = [{"id": url, "titulo": rotulo or url, "url": url, "fuente": fuente["nombre"], "tipo": fuente["tipo"]}
              for url, rotulo in enlaces if url.startswith("http")]
+    # la portada nombra al artista aunque ningún enlace lo diga (por ejemplo, un afiche)
+    donde = texto.lower().find(fuente.get("artista") or "\0")
+    if donde >= 0 and fuente["tipo"] != "oficial":
+        items.append({"id": "portada:" + fuente["url"], "titulo": texto[max(0, donde - 60):donde + 120],
+                      "url": fuente["url"], "fuente": fuente["nombre"], "tipo": fuente["tipo"]})
     return items, [i["url"] for i in items] if fuente["tipo"] != "oficial" else []
 
 
