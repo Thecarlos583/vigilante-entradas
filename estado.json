@@ -2302,8 +2302,8 @@
    "iniciada": true
   },
   "th-rawayana": {
-   "fallos": 5,
-   "avisado": false,
+   "fallos": 6,
+   "avisado": true,
    "iniciada": true,
    "vistos": [
     "/@rawayana/post/DTgUoIqEv_w",
@@ -2312,8 +2312,8 @@
    "enlaces": []
   },
   "th-concerts": {
-   "fallos": 5,
-   "avisado": false,
+   "fallos": 6,
+   "avisado": true,
    "iniciada": true,
    "vistos": [],
    "enlaces": []
@@ -2340,14 +2340,14 @@
    "enlaces": []
   },
   "ig-rawayana": {
-   "fallos": 5,
-   "avisado": false,
+   "fallos": 6,
+   "avisado": true,
    "iniciada": true,
    "publicaciones": 80
   },
   "ig-58nation": {
-   "fallos": 5,
-   "avisado": false,
+   "fallos": 6,
+   "avisado": true,
    "iniciada": true,
    "publicaciones": 3
   },
