@@ -76,7 +76,7 @@
    "iniciada": true
   },
   "bing-2": {
-   "fallos": 1,
+   "fallos": 0,
    "avisado": false,
    "iniciada": true
   },
@@ -86,7 +86,7 @@
    "iniciada": true
   },
   "bing-4": {
-   "fallos": 1,
+   "fallos": 2,
    "avisado": false,
    "iniciada": true
   },
@@ -2279,12 +2279,12 @@
    "iniciada": true
   },
   "bing-5": {
-   "fallos": 1,
+   "fallos": 0,
    "avisado": false,
    "iniciada": true
   },
   "bing-6": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true
   },
@@ -2391,6 +2391,7 @@
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTU0MDM1LCJuYmYiOjE3OTY5NDkyMzV9.dklPEgp6jbyBlW2pAqxk1XVemw7XOfi2arK9_xSrH8Y",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTU0NzU1LCJuYmYiOjE3OTY5NDk5NTV9.2pJKer5djEAaSbuhDD4oHAoOM0A60v0a0mSYHGdugCE",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTU1Mjk2LCJuYmYiOjE3OTY5NTA0OTZ9.c4fpcO3Q8pDblE2WlzIDpX08ek3zECxtxYCi-m5UVOE",
+    "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTU1OTU1LCJuYmYiOjE3OTY5NTExNTV9.3qsOCK2x2QYIJrAlNLS3EKFH9zaAumN_Q20WnZeQbAI",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTUwMDMxLCJuYmYiOjE3OTY5NDUyMzF9.lbyim5owc9pVdsEcA30jan-hcReNE_DJdHJjAckw3ts",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTUwMzI0LCJuYmYiOjE3OTY5NDU1MjR9.Zr3ttNt2pm0OEWPIDArvitQ0z60MD7LczJnaHC93mLs",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTUwNTAzLCJuYmYiOjE3OTY5NDU3MDN9.YAoJNorBlYDjamRDKYYJRGo-F02T_5IZGg1eBXoevn4",
