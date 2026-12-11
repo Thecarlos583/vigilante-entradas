@@ -81,12 +81,12 @@
    "iniciada": true
   },
   "bing-3": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true
   },
   "bing-4": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true
   },
@@ -2285,7 +2285,7 @@
    "iniciada": true
   },
   "bing-6": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true
   },
@@ -2474,6 +2474,7 @@
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTg3MDc0LCJuYmYiOjE3OTY5ODIyNzR9._gcXu8ruKlpTRUX3qteJL3IPeuTuJu3voX_lKskHQLc",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTg3MjU2LCJuYmYiOjE3OTY5ODI0NTZ9.aNydtHO3rWdbRjDc6ha3CL4SCsSjG1s2-b4fCpnjrBY",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTg3NDM1LCJuYmYiOjE3OTY5ODI2MzV9.EwW9goKSniSuAUkRYOxEQF0zQmCMGHamOEcyaaBtmiE",
+    "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTg3Nzk0LCJuYmYiOjE3OTY5ODI5OTR9.qs0vZzgxlG1VMmYhxVnaXs6PXjyoQPp6GGYKxAB_zos",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTgwMDcxLCJuYmYiOjE3OTY5NzUyNzF9.-n8e5Cc6YlDPuI0lacP9jETNmlSAJCHTJKLp7R9Q2Dw",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTgwNzg3LCJuYmYiOjE3OTY5NzU5ODd9.-Xz7nuOeB8_wlUMzN4aOD4zoFr8lFTSv_fqtrxA9IAI",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTgxMjc1LCJuYmYiOjE3OTY5NzY0NzV9.oXGtIrY60ftnaU3ZtsyZZs27_7BQStHTPWXdABfVUq0",
