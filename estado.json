@@ -81,7 +81,7 @@
    "iniciada": true
   },
   "bing-3": {
-   "fallos": 2,
+   "fallos": 0,
    "avisado": false,
    "iniciada": true
   },
@@ -457,6 +457,7 @@
     "https://www.tuentrada.com/cmichelini4-prez",
     "https://www.tuentrada.com/disneyshexe-escobar",
     "https://www.tuentrada.com/dm-experience-tgr",
+    "https://www.tuentrada.com/fonseca-tgr",
     "https://www.tuentrada.com/frozen-tgr",
     "https://www.tuentrada.com/fundamentalistas",
     "https://www.tuentrada.com/geronimo-rauch-tgr",
@@ -2273,7 +2274,7 @@
    "iniciada": true
   },
   "google-6": {
-   "fallos": 1,
+   "fallos": 0,
    "avisado": false,
    "iniciada": true
   },
