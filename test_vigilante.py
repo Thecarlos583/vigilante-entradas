@@ -138,7 +138,7 @@ class Vuelta(unittest.TestCase):
 
     def test_fuente_caida_avisa_una_sola_vez(self):
         estado = {}
-        avisos_enviados = [t for _ in range(9) for t in self.correr(estado, [], falla=True)]
+        avisos_enviados = [t for i in range(9) for t in self.correr(estado, [], HOY + timedelta(hours=i), falla=True)]
         self.assertEqual(avisos_enviados, ["Vigilante: fuentes caídas"])
 
 

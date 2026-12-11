@@ -24,6 +24,8 @@
   "otras_paginas": [
     {"nombre": "Maketicket", "url": "https://maketicket.online/"}
   ],
+  "cada_n_vueltas": {"noticias": 3, "red": 2},
+  "horas_caida_para_avisar": 3,
   "horas_entre_urgentes_de_rumor": 6,
   "hora_latido_caracas": 9,
   "busquedas_noticias": ["Rawayana Caracas entradas", "Rawayana preventa", "Rawayana Monumental", "Rawayana Banesco", "Rawayana 58 Nation", "Rawayana Cusica"],

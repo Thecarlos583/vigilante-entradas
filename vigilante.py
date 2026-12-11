@@ -32,17 +32,24 @@ def recolectar(cfg, estado, navegador, ahora):
     for fuente in fuentes.todas(cfg):
         if not fuente.get("activa", True):
             continue
+        # Las redes y las noticias se piden menos seguido: más de eso GitHub-IP recibe 429 y se pierde todo el rato.
+        cada = cfg.get("cada_n_vueltas", {}).get(fuente["tipo"], 1)
+        if cada > 1 and (int(ahora.timestamp() // 180) + sum(map(ord, fuente["id"]))) % cada:
+            continue
         memoria = estado.setdefault("fuentes", {}).setdefault(fuente["id"], {"fallos": 0})
         try:
             items, enlaces = fuentes.leer(fuente, navegador)
         except Exception as e:
             memoria["fallos"] += 1
+            memoria["desde"] = memoria.get("desde") or ahora.isoformat()
             print(f"FALLA  {fuente['nombre']}: {type(e).__name__}: {str(e)[:90]}")
-            if memoria["fallos"] >= FALLOS_PARA_AVISAR and not memoria.get("avisado"):
+            caida_horas = (ahora - datetime.fromisoformat(memoria["desde"])).total_seconds() / 3600
+            if (memoria["fallos"] >= FALLOS_PARA_AVISAR and caida_horas >= cfg.get("horas_caida_para_avisar", 0)
+                    and not memoria.get("avisado")):
                 memoria["avisado"] = True
                 caidas.append(fuente["nombre"])
             continue
-        memoria["fallos"], memoria["avisado"] = 0, False
+        memoria["fallos"], memoria["avisado"], memoria["desde"], memoria["ultimo_ok"] = 0, False, None, ahora.isoformat()
         respondieron.append(fuente["nombre"])
         primera = not memoria.get("iniciada")
         memoria["iniciada"] = True
@@ -165,7 +172,9 @@ def repetir_venta(cfg, estado, ahora):
 
 def vuelta(cfg, estado, ahora, navegador):
     repetir_venta(cfg, estado, ahora)
-    nuevas, respondieron, caidas = recolectar(cfg, estado, navegador, ahora)
+    nuevas, _, caidas = recolectar(cfg, estado, navegador, ahora)
+    respondieron = [f["nombre"] for f in fuentes.todas(cfg) if f.get("activa", True) and estado["fuentes"].get(f["id"], {}).get("ultimo_ok")
+                    and ahora - datetime.fromisoformat(estado["fuentes"][f["id"]]["ultimo_ok"]) < timedelta(hours=3)]
     urgentes, rumores, normales = frenar_rumores(nuevas, cfg, estado, ahora)
     if cfg.get("solo_venta_confirmada"):
         for item in rumores + normales:
