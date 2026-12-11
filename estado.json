@@ -2300,8 +2300,8 @@
    "iniciada": true
   },
   "th-rawayana": {
-   "fallos": 5,
-   "avisado": false,
+   "fallos": 6,
+   "avisado": true,
    "iniciada": true,
    "vistos": [
     "/@rawayana/post/DTgUoIqEv_w",
@@ -2310,8 +2310,8 @@
    "enlaces": []
   },
   "th-concerts": {
-   "fallos": 5,
-   "avisado": false,
+   "fallos": 6,
+   "avisado": true,
    "iniciada": true,
    "vistos": [],
    "enlaces": []
@@ -2338,14 +2338,14 @@
    "enlaces": []
   },
   "ig-rawayana": {
-   "fallos": 5,
-   "avisado": false,
+   "fallos": 6,
+   "avisado": true,
    "iniciada": true,
    "publicaciones": 79
   },
   "ig-58nation": {
-   "fallos": 5,
-   "avisado": false,
+   "fallos": 6,
+   "avisado": true,
    "iniciada": true,
    "publicaciones": 3
   },
@@ -2555,7 +2555,8 @@
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NjExNTY4LCJuYmYiOjE3OTcwMDY3Njh9.iNLGH4QGNRKom5Wh7wLm118x2o-zSpUCyun_BVka8-E",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NjEyMzg1LCJuYmYiOjE3OTcwMDc1ODV9.XcXTeHtzAIKp9PWAZdcQx6Hl5sYJ8jN2UnxrgH0SiVQ",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NjEyNzQzLCJuYmYiOjE3OTcwMDc5NDN9.fUptbg5gh29DrQGSMwF0OdRlYU90JWLs8fvh-cV5mNo",
-    "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NjEyOTI4LCJuYmYiOjE3OTcwMDgxMjh9.VAUXroLMfNR9mwbaE_iOUnWSLUzpOcEGtUCem6ieSIM"
+    "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NjEyOTI4LCJuYmYiOjE3OTcwMDgxMjh9.VAUXroLMfNR9mwbaE_iOUnWSLUzpOcEGtUCem6ieSIM",
+    "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NjEzMTA1LCJuYmYiOjE3OTcwMDgzMDV9.mIW7xMI-HabDM_s1DcAyuRIyleUK6JRgYYNXSyhsL-M"
    ]
   }
  },
