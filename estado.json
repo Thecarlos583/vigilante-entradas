@@ -76,17 +76,17 @@
    "iniciada": true
   },
   "bing-2": {
-   "fallos": 1,
+   "fallos": 0,
    "avisado": false,
    "iniciada": true
   },
   "bing-3": {
-   "fallos": 1,
+   "fallos": 2,
    "avisado": false,
    "iniciada": true
   },
   "bing-4": {
-   "fallos": 2,
+   "fallos": 0,
    "avisado": false,
    "iniciada": true
   },
@@ -2273,7 +2273,7 @@
    "iniciada": true
   },
   "google-6": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true
   },
@@ -2387,6 +2387,7 @@
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTQ5MzExLCJuYmYiOjE3OTY5NDQ1MTF9.xx930m7SBXGiA1J7d8nyOrhmBQXucPcgQMaro3LdSWc",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTQ5NDkzLCJuYmYiOjE3OTY5NDQ2OTN9.Q3ipCVkKj4T6s_p5h5OMZimpMdW3rsp8ZvGVzvZz4OY",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTQ5ODUyLCJuYmYiOjE3OTY5NDUwNTJ9.jmw7oEwtot0lfrcFDonYpGzQnCuqG3XGMnCGNibKnZI",
+    "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTU0MDM1LCJuYmYiOjE3OTY5NDkyMzV9.dklPEgp6jbyBlW2pAqxk1XVemw7XOfi2arK9_xSrH8Y",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTUwMDMxLCJuYmYiOjE3OTY5NDUyMzF9.lbyim5owc9pVdsEcA30jan-hcReNE_DJdHJjAckw3ts",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTUwMzI0LCJuYmYiOjE3OTY5NDU1MjR9.Zr3ttNt2pm0OEWPIDArvitQ0z60MD7LczJnaHC93mLs",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTUwNTAzLCJuYmYiOjE3OTY5NDU3MDN9.YAoJNorBlYDjamRDKYYJRGo-F02T_5IZGg1eBXoevn4",
