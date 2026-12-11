@@ -77,12 +77,12 @@
    "iniciada": true
   },
   "bing-1": {
-   "fallos": 1,
+   "fallos": 0,
    "avisado": false,
    "iniciada": true
   },
   "bing-2": {
-   "fallos": 1,
+   "fallos": 0,
    "avisado": false,
    "iniciada": true
   },
@@ -2521,6 +2521,7 @@
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NjA2NTkzLCJuYmYiOjE3OTcwMDE3OTN9.Q_lE3EEg_VcoKLFvoh39rwWLIdeckMIWf5lEWajl_Gw",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NjA2NzcwLCJuYmYiOjE3OTcwMDE5NzB9.hIu-RYM19-wbRR8aZmemaLJuTJmVDITXUEZBAtdZE7Q",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NjA2OTUyLCJuYmYiOjE3OTcwMDIxNTJ9.sxiPuMWyYPvTD32_VlKE4dWzryiguwUBKBVwsnWBgvQ",
+    "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NjA3MzEyLCJuYmYiOjE3OTcwMDI1MTJ9.tiSIfW9lGCWLJtg0agHJ_DtYgt_ZR9rBhG6y1AU5QwQ",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NjAwODUwLCJuYmYiOjE3OTY5OTYwNTB9.3yFr90MmGV3TPEWVkEyIvCm4s53AJucNloSiQBAAOG8",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NjAwOTYzLCJuYmYiOjE3OTY5OTYxNjN9.YLbA_6wjsRq9efNPUU9OgeDZ6syW2Z7_yMbwuBTx0LE",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NjAxMTQxLCJuYmYiOjE3OTY5OTYzNDF9.i3NqNd6zWbPnfYuVIwMj3W5vQRlQdDdBhWL80gHBdcw",
