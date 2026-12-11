@@ -56,12 +56,12 @@
    "iniciada": true
   },
   "google-2": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true
   },
   "google-3": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true
   },
@@ -2476,6 +2476,7 @@
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTg3NDM1LCJuYmYiOjE3OTY5ODI2MzV9.EwW9goKSniSuAUkRYOxEQF0zQmCMGHamOEcyaaBtmiE",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTg3Nzk0LCJuYmYiOjE3OTY5ODI5OTR9.qs0vZzgxlG1VMmYhxVnaXs6PXjyoQPp6GGYKxAB_zos",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTg3OTc1LCJuYmYiOjE3OTY5ODMxNzV9.gdda-7Ypbo7mxa6P7B9VCqTEfopM_uERMRc987dBKoo",
+    "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTg4MTU0LCJuYmYiOjE3OTY5ODMzNTR9.IK62Kr-zOHmuzTjuQVrtYcegXO15THff1oCl7CIbsbQ",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTgwMDcxLCJuYmYiOjE3OTY5NzUyNzF9.-n8e5Cc6YlDPuI0lacP9jETNmlSAJCHTJKLp7R9Q2Dw",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTgwNzg3LCJuYmYiOjE3OTY5NzU5ODd9.-Xz7nuOeB8_wlUMzN4aOD4zoFr8lFTSv_fqtrxA9IAI",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTgxMjc1LCJuYmYiOjE3OTY5NzY0NzV9.oXGtIrY60ftnaU3ZtsyZZs27_7BQStHTPWXdABfVUq0",
