@@ -56,7 +56,7 @@
    "iniciada": true
   },
   "google-2": {
-   "fallos": 1,
+   "fallos": 0,
    "avisado": false,
    "iniciada": true
   },
@@ -2284,7 +2284,7 @@
    "iniciada": true
   },
   "bing-6": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true
   },
