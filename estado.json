@@ -71,7 +71,7 @@
    "iniciada": true
   },
   "bing-1": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true
   },
@@ -81,7 +81,7 @@
    "iniciada": true
   },
   "bing-3": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true
   },
@@ -2285,7 +2285,7 @@
    "iniciada": true
   },
   "bing-6": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true
   },
