@@ -56,7 +56,7 @@
    "iniciada": true
   },
   "google-2": {
-   "fallos": 1,
+   "fallos": 0,
    "avisado": false,
    "iniciada": true
   },
@@ -76,17 +76,17 @@
    "iniciada": true
   },
   "bing-2": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true
   },
   "bing-3": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true
   },
   "bing-4": {
-   "fallos": 1,
+   "fallos": 2,
    "avisado": false,
    "iniciada": true
   },
@@ -2396,7 +2396,8 @@
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTUzMTM4LCJuYmYiOjE3OTY5NDgzMzh9.ca7oSZCgmQj4GIXZvxBXT_sENINVc43kH3u55HtBqf8",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTUzMzE1LCJuYmYiOjE3OTY5NDg1MTV9.2gcbD-PfsGUOIhAXhVQBR8WZsEN5wbTplCt8wu-xnN8",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTUzNDk3LCJuYmYiOjE3OTY5NDg2OTd9.I-kCrwybEXVjZforIdC7KdgeA4QboqO4VbyfayObg_8",
-    "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTUzNjc1LCJuYmYiOjE3OTY5NDg4NzV9.0QtRx5L_nqjSvU3sT_MeFh1r1OOeUv51cpTRAlLfmYk"
+    "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTUzNjc1LCJuYmYiOjE3OTY5NDg4NzV9.0QtRx5L_nqjSvU3sT_MeFh1r1OOeUv51cpTRAlLfmYk",
+    "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NTUzODU2LCJuYmYiOjE3OTY5NDkwNTZ9.dq-zP0HSVFIl8SM6IH72z5Kzc-KRUT07RINuOkwEruQ"
    ]
   }
  },
