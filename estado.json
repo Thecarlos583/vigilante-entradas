@@ -63,7 +63,7 @@
    "iniciada": true
   },
   "google-2": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true
   },
@@ -83,7 +83,7 @@
    "iniciada": true
   },
   "bing-2": {
-   "fallos": 1,
+   "fallos": 0,
    "avisado": false,
    "iniciada": true
   },
@@ -93,7 +93,7 @@
    "iniciada": true
   },
   "bing-4": {
-   "fallos": 1,
+   "fallos": 0,
    "avisado": false,
    "iniciada": true
   },
@@ -2564,6 +2564,7 @@
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NjE3MzY3LCJuYmYiOjE3OTcwMTI1Njd9.nep1AFWFSkFTDT3_BMSeeWqxRTED90SQmgBsJJEb9H4",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NjE3NTQ5LCJuYmYiOjE3OTcwMTI3NDl9.ZzoJ8nEcNKEIT9U3AGi1M0Hl_lSHuzWNUmoZvioQQVA",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NjE3NzI5LCJuYmYiOjE3OTcwMTI5Mjl9.QFoXWk2eYJQIkF4zyhgdlgfDtU2GBUwmZuT1yCnFp08",
+    "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NjE3ODU1LCJuYmYiOjE3OTcwMTMwNTV9.Dtjj8n8pgqYEWqyXChQ3ehLINoOWhr6FOmE2v7NMTTY",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NjEwMTI3LCJuYmYiOjE3OTcwMDUzMjd9.oBHgOSx0YtPq2KyRPsfNEH-EmcJFXAitWogONxhYIVA",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NjEwMzEzLCJuYmYiOjE3OTcwMDU1MTN9.vPr7qHZ4clX1avcnzbp2gkM3o0BKriVZWah-A0M-p2c",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NjEwNjY3LCJuYmYiOjE3OTcwMDU4Njd9.Hy2HbYS20hTU3Nlt1JHtdAkTBDdl_P92egUV7ICyc0w",
