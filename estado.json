@@ -77,12 +77,12 @@
    "iniciada": true
   },
   "bing-1": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true
   },
   "bing-2": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true
   },
