@@ -66,7 +66,9 @@
   "google-2": {
    "fallos": 0,
    "avisado": false,
-   "iniciada": true
+   "iniciada": true,
+   "desde": null,
+   "ultimo_ok": "2026-12-11T22:05:30.467908+00:00"
   },
   "google-3": {
    "fallos": 0,
@@ -81,7 +83,9 @@
   "bing-1": {
    "fallos": 0,
    "avisado": false,
-   "iniciada": true
+   "iniciada": true,
+   "desde": null,
+   "ultimo_ok": "2026-12-11T22:05:30.467908+00:00"
   },
   "bing-2": {
    "fallos": 0,
@@ -96,21 +100,27 @@
   "bing-4": {
    "fallos": 0,
    "avisado": false,
-   "iniciada": true
+   "iniciada": true,
+   "desde": null,
+   "ultimo_ok": "2026-12-11T22:05:30.467908+00:00"
   },
   "rawayana-web": {
    "fallos": 0,
    "avisado": false,
    "iniciada": true,
    "vistos": [],
-   "enlaces": []
+   "enlaces": [],
+   "desde": null,
+   "ultimo_ok": "2026-12-11T22:05:30.467908+00:00"
   },
   "after-web": {
    "fallos": 0,
    "avisado": false,
    "iniciada": true,
    "vistos": [],
-   "enlaces": []
+   "enlaces": [],
+   "desde": null,
+   "ultimo_ok": "2026-12-11T22:05:30.467908+00:00"
   },
   "ticketmundo": {
    "fallos": 0,
@@ -151,7 +161,9 @@
     "https://youtube.com/shorts/9llWKFywVkk",
     "https://youtube.com/shorts/AmIoSQqBop8",
     "https://youtube.com/shorts/xGRG6iLtemA"
-   ]
+   ],
+   "desde": null,
+   "ultimo_ok": "2026-12-11T22:05:30.467908+00:00"
   },
   "ticketmundo-conciertos": {
    "fallos": 0,
@@ -183,7 +195,9 @@
     "https://youtube.com/shorts/9llWKFywVkk",
     "https://youtube.com/shorts/AmIoSQqBop8",
     "https://youtube.com/shorts/xGRG6iLtemA"
-   ]
+   ],
+   "desde": null,
+   "ultimo_ok": "2026-12-11T22:05:30.467908+00:00"
   },
   "maketicket": {
    "fallos": 0,
@@ -238,7 +252,9 @@
     "https://www.instagram.com/mascinevzla",
     "https://www.instagram.com/octopus.creativo.ve",
     "https://www.instagram.com/visual.lab"
-   ]
+   ],
+   "desde": null,
+   "ultimo_ok": "2026-12-11T22:05:30.467908+00:00"
   },
   "maketicket-sitemap": {
    "fallos": 0,
@@ -350,7 +366,9 @@
     "https://maketicket.online/soledad-bravo-en-intimo.html",
     "https://maketicket.online/soy-kleii-margarita.html",
     "https://maketicket.online/terminos.html"
-   ]
+   ],
+   "desde": null,
+   "ultimo_ok": "2026-12-11T22:05:30.467908+00:00"
   },
   "ticketplate-sitemap": {
    "fallos": 0,
@@ -414,7 +432,9 @@
     "https://www.ticketplate.com/yo-no-me-olvido-2612131500",
     "https://www.ticketplate.com/yo-no-me-olvido-2612131800",
     "https://www.ticketplate.com/yoha-run-and-coffee-party-2612200600"
-   ]
+   ],
+   "desde": null,
+   "ultimo_ok": "2026-12-11T22:05:30.467908+00:00"
   },
   "tuentrada": {
    "fallos": 0,
@@ -502,7 +522,9 @@
     "https://www.tuentrada.com/visita-guiada-amia",
     "https://www.youtube.com/channel/UCWBDAowyYqIzDzhkUWYP_3w/videos",
     "https://x.com/tuentrada"
-   ]
+   ],
+   "desde": null,
+   "ultimo_ok": "2026-12-11T22:05:30.467908+00:00"
   },
   "tuentrada-sitemap": {
    "fallos": 0,
@@ -866,7 +888,9 @@
     "https://www.tuentrada.com/viralfight",
     "https://www.tuentrada.com/visita-guiada-amia",
     "https://www.tuentrada.com/viudaehijas-pinamar"
-   ]
+   ],
+   "desde": null,
+   "ultimo_ok": "2026-12-11T22:05:30.467908+00:00"
   },
   "mdticket": {
    "fallos": 0,
@@ -961,7 +985,9 @@
     "https://www.mdticket.com/tienda/evento/todoempiezaalos40ycontinuaalos50margarita/",
     "https://www.mdticket.com/tienda/evento/tresvocestreshistorias/",
     "https://www.mdticket.com/tienda/puntos-de-venta/"
-   ]
+   ],
+   "desde": null,
+   "ultimo_ok": "2026-12-11T22:05:30.467908+00:00"
   },
   "banesco-promos": {
    "fallos": 0,
@@ -1001,7 +1027,9 @@
     "https://www.banesco.com/lonuevo/solicita-tus-pagos-a-traves-de-un-push/",
     "https://www.banesco.com/lonuevo/tu-banco-ya-no-es-un-lugar-es-tu-forma-de-vivir/",
     "https://www.banesco.com/lonuevo/tu-seguridad-evoluciona-con-la-clave-dinamica/"
-   ]
+   ],
+   "desde": null,
+   "ultimo_ok": "2026-12-11T22:05:30.467908+00:00"
   },
   "banesco-prensa": {
    "fallos": 0,
@@ -1925,7 +1953,9 @@
     "https://www.banesco.com/nota-de-prensa/vuelve-la-filuc-en-su-vigesima-edicion/",
     "https://www.banesco.com/nota-de-prensa/xiii-subasta-de-fundana-se-realizara-el-2611-en-ciudad-banesco/",
     "https://www.banesco.com/nota-de-prensa/zoom-es-el-nuevo-aliado-de-nativa-para-servicios-de-courier/"
-   ]
+   ],
+   "desde": null,
+   "ultimo_ok": "2026-12-11T22:05:30.467908+00:00"
   },
   "banesco-paginas": {
    "fallos": 0,
@@ -2099,7 +2129,9 @@
     "https://www.banesco.com/tasas-cargos-y-tarifas/tasas-activas/",
     "https://www.banesco.com/tasas-cargos-y-tarifas/tasas-pasivas-empresas/",
     "https://www.banesco.com/tasas-cargos-y-tarifas/tasas-pasivas-personas/"
-   ]
+   ],
+   "desde": null,
+   "ultimo_ok": "2026-12-11T22:05:30.467908+00:00"
   },
   "banesco-inicio": {
    "fallos": 0,
@@ -2279,12 +2311,16 @@
     "https://www.missolicitudes.banesco.com/",
     "https://www.trustedsite.com/verify?host=www.banesco.com",
     "https://www.youtube.com/user/BanescoenImagenes"
-   ]
+   ],
+   "desde": null,
+   "ultimo_ok": "2026-12-11T22:05:30.467908+00:00"
   },
   "google-5": {
    "fallos": 0,
    "avisado": false,
-   "iniciada": true
+   "iniciada": true,
+   "desde": null,
+   "ultimo_ok": "2026-12-11T22:05:30.467908+00:00"
   },
   "google-6": {
    "fallos": 1,
@@ -2302,14 +2338,15 @@
    "iniciada": true
   },
   "th-rawayana": {
-   "fallos": 14,
+   "fallos": 15,
    "avisado": true,
    "iniciada": true,
    "vistos": [
     "/@rawayana/post/DTgUoIqEv_w",
     "/@rawayana/post/DWB21VYkWD-"
    ],
-   "enlaces": []
+   "enlaces": [],
+   "desde": "2026-12-11T22:05:30.467908+00:00"
   },
   "th-concerts": {
    "fallos": 14,
@@ -2330,26 +2367,32 @@
    "avisado": false,
    "iniciada": true,
    "vistos": [],
-   "enlaces": []
+   "enlaces": [],
+   "desde": null,
+   "ultimo_ok": "2026-12-11T22:05:30.467908+00:00"
   },
   "fb-rawayana": {
    "fallos": 0,
    "avisado": false,
    "iniciada": true,
    "vistos": [],
-   "enlaces": []
+   "enlaces": [],
+   "desde": null,
+   "ultimo_ok": "2026-12-11T22:05:30.467908+00:00"
   },
   "ig-rawayana": {
-   "fallos": 14,
+   "fallos": 15,
    "avisado": true,
    "iniciada": true,
-   "publicaciones": 80
+   "publicaciones": 80,
+   "desde": "2026-12-11T22:05:30.467908+00:00"
   },
   "ig-58nation": {
-   "fallos": 14,
+   "fallos": 15,
    "avisado": true,
    "iniciada": true,
-   "publicaciones": 3
+   "publicaciones": 3,
+   "desde": "2026-12-11T22:05:30.467908+00:00"
   },
   "cusica-web": {
    "fallos": 0,
@@ -2615,8 +2658,11 @@
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NjIzODI5LCJuYmYiOjE3OTcwMTkwMjl9.iWx8Qk1P7UrLA49JKPJ7SMibsHd3RAB03M4R4bXKd5U",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NjMwMTYyLCJuYmYiOjE3OTcwMjUzNjJ9.Df6f1_yUaYxb_7p1lFTWI0p3Po-6XpLs_DKvwLF36Ds",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NjMwNTIyLCJuYmYiOjE3OTcwMjU3MjJ9.a00G9KuqYRnvfHAw7vs-5yolj_4HUx0Gh1eeJC4JNQo",
-    "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NjMwODgzLCJuYmYiOjE3OTcwMjYwODN9.DAumgbMSlRlMuLzrKbqInwF5vtGxac6dIGvSyWvqWWE"
-   ]
+    "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NjMwODgzLCJuYmYiOjE3OTcwMjYwODN9.DAumgbMSlRlMuLzrKbqInwF5vtGxac6dIGvSyWvqWWE",
+    "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3NjMxNjAwLCJuYmYiOjE3OTcwMjY4MDB9.JrLlmHiwvwWUgGWFg5HRg7aSnQXgVYu2MaVTegnXub0"
+   ],
+   "desde": null,
+   "ultimo_ok": "2026-12-11T22:05:30.467908+00:00"
   }
  },
  "latido": "2026-12-11",
