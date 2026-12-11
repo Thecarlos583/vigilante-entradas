@@ -59,7 +59,7 @@
  ],
  "fuentes": {
   "google-1": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true
   },
@@ -74,7 +74,7 @@
    "iniciada": true
   },
   "google-4": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true
   },
@@ -2287,7 +2287,7 @@
    "iniciada": true
   },
   "google-6": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true
   },
@@ -2302,7 +2302,7 @@
    "iniciada": true
   },
   "th-rawayana": {
-   "fallos": 13,
+   "fallos": 14,
    "avisado": true,
    "iniciada": true,
    "vistos": [
@@ -2312,7 +2312,7 @@
    "enlaces": []
   },
   "th-concerts": {
-   "fallos": 13,
+   "fallos": 14,
    "avisado": true,
    "iniciada": true,
    "vistos": [],
@@ -2340,13 +2340,13 @@
    "enlaces": []
   },
   "ig-rawayana": {
-   "fallos": 13,
+   "fallos": 14,
    "avisado": true,
    "iniciada": true,
    "publicaciones": 80
   },
   "ig-58nation": {
-   "fallos": 13,
+   "fallos": 14,
    "avisado": true,
    "iniciada": true,
    "publicaciones": 3
