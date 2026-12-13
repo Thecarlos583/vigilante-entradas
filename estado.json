@@ -58,7 +58,8 @@
   "manuel felipe miraval el regreso de rawayana a caracas sigue sujeto a equilibrios de poder",
   "rawayana confirma su regreso a venezuela con dos conciertos en caracas",
   "2027 donde es el after de rawayana llega a caracas el 2 y 3 abril en el monumental",
-  "rawayana vuelve a caracas con dos fechas en el monumental"
+  "rawayana vuelve a caracas con dos fechas en el monumental",
+  "pancarta de rawayana en caracas anticipa su regreso a venezuela"
  ],
  "fuentes": {
   "google-1": {
@@ -66,7 +67,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-13T17:37:49.297386+00:00"
+   "ultimo_ok": "2026-12-13T17:45:31.166579+00:00"
   },
   "google-2": {
    "fallos": 0,
@@ -87,7 +88,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-13T17:37:49.297386+00:00"
+   "ultimo_ok": "2026-12-13T17:45:31.166579+00:00"
   },
   "bing-1": {
    "fallos": 0,
@@ -108,7 +109,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-13T17:37:49.297386+00:00"
+   "ultimo_ok": "2026-12-13T17:45:31.166579+00:00"
   },
   "bing-4": {
    "fallos": 0,
@@ -124,7 +125,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-13T17:42:30.608037+00:00"
+   "ultimo_ok": "2026-12-13T17:45:31.166579+00:00"
   },
   "after-web": {
    "fallos": 0,
@@ -133,7 +134,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-13T17:42:30.608037+00:00"
+   "ultimo_ok": "2026-12-13T17:45:31.166579+00:00"
   },
   "ticketmundo": {
    "fallos": 0,
@@ -176,7 +177,7 @@
     "https://youtube.com/shorts/xGRG6iLtemA"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-13T17:42:30.608037+00:00"
+   "ultimo_ok": "2026-12-13T17:45:31.166579+00:00"
   },
   "ticketmundo-conciertos": {
    "fallos": 0,
@@ -210,7 +211,7 @@
     "https://youtube.com/shorts/xGRG6iLtemA"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-13T17:42:30.608037+00:00"
+   "ultimo_ok": "2026-12-13T17:45:31.166579+00:00"
   },
   "maketicket": {
    "fallos": 0,
@@ -267,7 +268,7 @@
     "https://www.instagram.com/visual.lab"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-13T17:42:30.608037+00:00"
+   "ultimo_ok": "2026-12-13T17:45:31.166579+00:00"
   },
   "maketicket-sitemap": {
    "fallos": 0,
@@ -381,7 +382,7 @@
     "https://maketicket.online/terminos.html"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-13T17:42:30.608037+00:00"
+   "ultimo_ok": "2026-12-13T17:45:31.166579+00:00"
   },
   "ticketplate-sitemap": {
    "fallos": 0,
@@ -447,7 +448,7 @@
     "https://www.ticketplate.com/yoha-run-and-coffee-party-2612200600"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-13T17:42:30.608037+00:00"
+   "ultimo_ok": "2026-12-13T17:45:31.166579+00:00"
   },
   "tuentrada": {
    "fallos": 0,
@@ -546,7 +547,7 @@
     "https://x.com/tuentrada"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-13T17:42:30.608037+00:00"
+   "ultimo_ok": "2026-12-13T17:45:31.166579+00:00"
   },
   "tuentrada-sitemap": {
    "fallos": 0,
@@ -912,7 +913,7 @@
     "https://www.tuentrada.com/viudaehijas-pinamar"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-13T17:42:30.608037+00:00"
+   "ultimo_ok": "2026-12-13T17:45:31.166579+00:00"
   },
   "mdticket": {
    "fallos": 0,
@@ -1009,7 +1010,7 @@
     "https://www.mdticket.com/tienda/puntos-de-venta/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-13T17:42:30.608037+00:00"
+   "ultimo_ok": "2026-12-13T17:45:31.166579+00:00"
   },
   "banesco-promos": {
    "fallos": 0,
@@ -1051,7 +1052,7 @@
     "https://www.banesco.com/lonuevo/tu-seguridad-evoluciona-con-la-clave-dinamica/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-13T17:42:30.608037+00:00"
+   "ultimo_ok": "2026-12-13T17:45:31.166579+00:00"
   },
   "banesco-prensa": {
    "fallos": 0,
@@ -1977,7 +1978,7 @@
     "https://www.banesco.com/nota-de-prensa/zoom-es-el-nuevo-aliado-de-nativa-para-servicios-de-courier/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-13T17:42:30.608037+00:00"
+   "ultimo_ok": "2026-12-13T17:45:31.166579+00:00"
   },
   "banesco-paginas": {
    "fallos": 0,
@@ -2153,7 +2154,7 @@
     "https://www.banesco.com/tasas-cargos-y-tarifas/tasas-pasivas-personas/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-13T17:42:30.608037+00:00"
+   "ultimo_ok": "2026-12-13T17:45:31.166579+00:00"
   },
   "banesco-inicio": {
    "fallos": 0,
@@ -2335,7 +2336,7 @@
     "https://www.youtube.com/user/BanescoenImagenes"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-13T17:42:30.608037+00:00"
+   "ultimo_ok": "2026-12-13T17:45:31.166579+00:00"
   },
   "google-5": {
    "fallos": 0,
@@ -2363,10 +2364,10 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-13T17:37:49.297386+00:00"
+   "ultimo_ok": "2026-12-13T17:45:31.166579+00:00"
   },
   "th-rawayana": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true,
    "vistos": [
@@ -2374,7 +2375,7 @@
     "/@rawayana/post/DWB21VYkWD-"
    ],
    "enlaces": [],
-   "desde": null,
+   "desde": "2026-12-13T17:45:31.166579+00:00",
    "ultimo_ok": "2026-12-13T17:40:49.298296+00:00"
   },
   "th-concerts": {
@@ -2402,7 +2403,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-13T17:40:49.298296+00:00"
+   "ultimo_ok": "2026-12-13T17:45:31.166579+00:00"
   },
   "fb-rawayana": {
    "fallos": 0,
@@ -2411,22 +2412,22 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-13T17:40:49.298296+00:00"
+   "ultimo_ok": "2026-12-13T17:45:31.166579+00:00"
   },
   "ig-rawayana": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true,
    "publicaciones": 80,
-   "desde": null,
+   "desde": "2026-12-13T17:45:31.166579+00:00",
    "ultimo_ok": "2026-12-13T17:40:49.298296+00:00"
   },
   "ig-58nation": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true,
    "publicaciones": 4,
-   "desde": null,
+   "desde": "2026-12-13T17:45:31.166579+00:00",
    "ultimo_ok": "2026-12-13T17:40:49.298296+00:00"
   },
   "cusica-web": {
@@ -2912,10 +2913,11 @@
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3Nzg3MDg0LCJuYmYiOjE3OTcxODIyODR9.V4GCVys7O1jMsxcBikkQe_-JoutCxphWpsS7LxAUcPQ",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3Nzg3OTY3LCJuYmYiOjE3OTcxODMxNjd9.C4YmIbXdGcThi6hs23nvGRsvo6dOOOGpJK59lfX0Yp8",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3Nzg4NTI0LCJuYmYiOjE3OTcxODM3MjR9.7taSXOctd6ui-Hr9SVt6K1i7Y8c2n5wgoM0URX3YeHc",
-    "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3Nzg4NjA0LCJuYmYiOjE3OTcxODM4MDR9.AC5mxposCPZvYWaT9tjFIh4h51zyneYfO3GnkFrHC1k"
+    "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3Nzg4NjA0LCJuYmYiOjE3OTcxODM4MDR9.AC5mxposCPZvYWaT9tjFIh4h51zyneYfO3GnkFrHC1k",
+    "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3Nzg4ODAwLCJuYmYiOjE3OTcxODQwMDB9.0lnH8Dlz6PQZ-fNZFFqHmJKgiAoYo39P1clWL9pH2ao"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-13T17:42:30.608037+00:00"
+   "ultimo_ok": "2026-12-13T17:45:31.166579+00:00"
   }
  },
  "latido": "2026-12-13",
