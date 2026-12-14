@@ -70,7 +70,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-14T02:54:22.702405+00:00"
+   "ultimo_ok": "2026-12-14T03:04:45.646369+00:00"
   },
   "google-2": {
    "fallos": 0,
@@ -91,7 +91,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-14T02:54:22.702405+00:00"
+   "ultimo_ok": "2026-12-14T03:04:45.646369+00:00"
   },
   "bing-1": {
    "fallos": 0,
@@ -112,7 +112,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-14T02:54:22.702405+00:00"
+   "ultimo_ok": "2026-12-14T03:04:45.646369+00:00"
   },
   "bing-4": {
    "fallos": 0,
@@ -128,7 +128,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-14T03:01:45.457946+00:00"
+   "ultimo_ok": "2026-12-14T03:04:45.646369+00:00"
   },
   "after-web": {
    "fallos": 0,
@@ -137,7 +137,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-14T03:01:45.457946+00:00"
+   "ultimo_ok": "2026-12-14T03:04:45.646369+00:00"
   },
   "ticketmundo": {
    "fallos": 0,
@@ -180,7 +180,7 @@
     "https://youtube.com/shorts/xGRG6iLtemA"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-14T03:01:45.457946+00:00"
+   "ultimo_ok": "2026-12-14T03:04:45.646369+00:00"
   },
   "ticketmundo-conciertos": {
    "fallos": 0,
@@ -221,7 +221,7 @@
     "https://youtube.com/shorts/xGRG6iLtemA"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-14T03:01:45.457946+00:00"
+   "ultimo_ok": "2026-12-14T03:04:45.646369+00:00"
   },
   "maketicket": {
    "fallos": 0,
@@ -278,7 +278,7 @@
     "https://www.instagram.com/visual.lab"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-14T03:01:45.457946+00:00"
+   "ultimo_ok": "2026-12-14T03:04:45.646369+00:00"
   },
   "maketicket-sitemap": {
    "fallos": 0,
@@ -392,7 +392,7 @@
     "https://maketicket.online/terminos.html"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-14T03:01:45.457946+00:00"
+   "ultimo_ok": "2026-12-14T03:04:45.646369+00:00"
   },
   "ticketplate-sitemap": {
    "fallos": 0,
@@ -458,7 +458,7 @@
     "https://www.ticketplate.com/yoha-run-and-coffee-party-2612200600"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-14T03:01:45.457946+00:00"
+   "ultimo_ok": "2026-12-14T03:04:45.646369+00:00"
   },
   "tuentrada": {
    "fallos": 0,
@@ -494,10 +494,13 @@
     "https://www.instagram.com/tuentrada/",
     "https://www.tiktok.com/@tuentrada",
     "https://www.tuentrada.com/",
+    "https://www.tuentrada.com/adpcetp-escobar",
+    "https://www.tuentrada.com/aiaies3hpo-prez",
     "https://www.tuentrada.com/alejandro-veliz-tco",
     "https://www.tuentrada.com/alexis-y-fido-tgr",
     "https://www.tuentrada.com/ans-prez",
     "https://www.tuentrada.com/aristida-escobar",
+    "https://www.tuentrada.com/avengersdoomsday-escobar",
     "https://www.tuentrada.com/babasonicos-amr",
     "https://www.tuentrada.com/ballet-flamenco-tc",
     "https://www.tuentrada.com/bomberitos",
@@ -510,6 +513,8 @@
     "https://www.tuentrada.com/busqueda?categoria=teatro",
     "https://www.tuentrada.com/busqueda?categoria=teatros",
     "https://www.tuentrada.com/casino-magic",
+    "https://www.tuentrada.com/catfonk-tbsj",
+    "https://www.tuentrada.com/cic-escobar",
     "https://www.tuentrada.com/cmichelini4-prez",
     "https://www.tuentrada.com/disneyshexe-escobar",
     "https://www.tuentrada.com/dm-experience-tgr",
@@ -524,9 +529,12 @@
     "https://www.tuentrada.com/go-vive-a-tu-manera-tgr",
     "https://www.tuentrada.com/grandes-interpretes-tc-27",
     "https://www.tuentrada.com/jerry-rivera-tgr",
+    "https://www.tuentrada.com/jmekler6-prez",
     "https://www.tuentrada.com/kevin-johansen-liniers-tgr",
     "https://www.tuentrada.com/lago-de-los-cisnes-tbsj",
     "https://www.tuentrada.com/lanuevafocker-escobar",
+    "https://www.tuentrada.com/living-rondewine-sumo-rondeman",
+    "https://www.tuentrada.com/lpdls-nqn",
     "https://www.tuentrada.com/luciano-pereyra-tgr",
     "https://www.tuentrada.com/magalactica-tbsj",
     "https://www.tuentrada.com/minormeet-prez",
@@ -559,7 +567,7 @@
     "https://x.com/tuentrada"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-14T03:01:45.457946+00:00"
+   "ultimo_ok": "2026-12-14T03:04:45.646369+00:00"
   },
   "tuentrada-sitemap": {
    "fallos": 0,
@@ -925,7 +933,7 @@
     "https://www.tuentrada.com/viudaehijas-pinamar"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-14T03:01:45.457946+00:00"
+   "ultimo_ok": "2026-12-14T03:04:45.646369+00:00"
   },
   "mdticket": {
    "fallos": 0,
@@ -1022,7 +1030,7 @@
     "https://www.mdticket.com/tienda/puntos-de-venta/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-14T03:01:45.457946+00:00"
+   "ultimo_ok": "2026-12-14T03:04:45.646369+00:00"
   },
   "banesco-promos": {
    "fallos": 0,
@@ -1064,7 +1072,7 @@
     "https://www.banesco.com/lonuevo/tu-seguridad-evoluciona-con-la-clave-dinamica/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-14T03:01:45.457946+00:00"
+   "ultimo_ok": "2026-12-14T03:04:45.646369+00:00"
   },
   "banesco-prensa": {
    "fallos": 0,
@@ -1990,7 +1998,7 @@
     "https://www.banesco.com/nota-de-prensa/zoom-es-el-nuevo-aliado-de-nativa-para-servicios-de-courier/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-14T03:01:45.457946+00:00"
+   "ultimo_ok": "2026-12-14T03:04:45.646369+00:00"
   },
   "banesco-paginas": {
    "fallos": 0,
@@ -2166,7 +2174,7 @@
     "https://www.banesco.com/tasas-cargos-y-tarifas/tasas-pasivas-personas/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-14T03:01:45.457946+00:00"
+   "ultimo_ok": "2026-12-14T03:04:45.646369+00:00"
   },
   "banesco-inicio": {
    "fallos": 0,
@@ -2348,7 +2356,7 @@
     "https://www.youtube.com/user/BanescoenImagenes"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-14T03:01:45.457946+00:00"
+   "ultimo_ok": "2026-12-14T03:04:45.646369+00:00"
   },
   "google-5": {
    "fallos": 0,
@@ -2376,7 +2384,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-14T02:54:22.702405+00:00"
+   "ultimo_ok": "2026-12-14T03:04:45.646369+00:00"
   },
   "th-rawayana": {
    "fallos": 0,
@@ -2388,7 +2396,7 @@
    ],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-14T02:57:22.941553+00:00"
+   "ultimo_ok": "2026-12-14T03:04:45.646369+00:00"
   },
   "th-concerts": {
    "fallos": 0,
@@ -2417,7 +2425,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-14T02:57:22.941553+00:00"
+   "ultimo_ok": "2026-12-14T03:04:45.646369+00:00"
   },
   "fb-rawayana": {
    "fallos": 0,
@@ -2426,7 +2434,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-14T02:57:22.941553+00:00"
+   "ultimo_ok": "2026-12-14T03:04:45.646369+00:00"
   },
   "ig-rawayana": {
    "fallos": 0,
@@ -2434,7 +2442,7 @@
    "iniciada": true,
    "publicaciones": 80,
    "desde": null,
-   "ultimo_ok": "2026-12-14T02:57:22.941553+00:00"
+   "ultimo_ok": "2026-12-14T03:04:45.646369+00:00"
   },
   "ig-58nation": {
    "fallos": 0,
@@ -2442,7 +2450,7 @@
    "iniciada": true,
    "publicaciones": 4,
    "desde": null,
-   "ultimo_ok": "2026-12-14T02:57:22.941553+00:00"
+   "ultimo_ok": "2026-12-14T03:04:45.646369+00:00"
   },
   "cusica-web": {
    "fallos": 0,
@@ -2970,7 +2978,7 @@
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3ODIyMTYzLCJuYmYiOjE3OTcyMTczNjN9.BgLMF9_Eyv78_fo8IFW1wSSKcS2JbIjA8NDUUPnJ4iQ"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-14T03:01:45.457946+00:00"
+   "ultimo_ok": "2026-12-14T03:04:45.646369+00:00"
   }
  },
  "latido": "2026-12-13",
