@@ -73,7 +73,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-14T18:21:43.920201+00:00"
+   "ultimo_ok": "2026-12-14T18:30:43.993559+00:00"
   },
   "google-2": {
    "fallos": 0,
@@ -94,7 +94,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-14T18:21:43.920201+00:00"
+   "ultimo_ok": "2026-12-14T18:30:43.993559+00:00"
   },
   "bing-1": {
    "fallos": 0,
@@ -115,7 +115,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-14T18:21:43.920201+00:00"
+   "ultimo_ok": "2026-12-14T18:30:43.993559+00:00"
   },
   "bing-4": {
    "fallos": 0,
@@ -131,7 +131,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-14T18:27:43.576491+00:00"
+   "ultimo_ok": "2026-12-14T18:30:43.993559+00:00"
   },
   "after-web": {
    "fallos": 0,
@@ -140,7 +140,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-14T18:27:43.576491+00:00"
+   "ultimo_ok": "2026-12-14T18:30:43.993559+00:00"
   },
   "ticketmundo": {
    "fallos": 0,
@@ -183,7 +183,7 @@
     "https://youtube.com/shorts/xGRG6iLtemA"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-14T18:27:43.576491+00:00"
+   "ultimo_ok": "2026-12-14T18:30:43.993559+00:00"
   },
   "ticketmundo-conciertos": {
    "fallos": 0,
@@ -224,7 +224,7 @@
     "https://youtube.com/shorts/xGRG6iLtemA"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-14T18:27:43.576491+00:00"
+   "ultimo_ok": "2026-12-14T18:30:43.993559+00:00"
   },
   "maketicket": {
    "fallos": 0,
@@ -281,7 +281,7 @@
     "https://www.instagram.com/visual.lab"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-14T18:27:43.576491+00:00"
+   "ultimo_ok": "2026-12-14T18:30:43.993559+00:00"
   },
   "maketicket-sitemap": {
    "fallos": 0,
@@ -395,7 +395,7 @@
     "https://maketicket.online/terminos.html"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-14T18:27:43.576491+00:00"
+   "ultimo_ok": "2026-12-14T18:30:43.993559+00:00"
   },
   "ticketplate-sitemap": {
    "fallos": 0,
@@ -462,7 +462,7 @@
     "https://www.ticketplate.com/yoha-run-and-coffee-party-2612200600"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-14T18:27:43.576491+00:00"
+   "ultimo_ok": "2026-12-14T18:30:43.993559+00:00"
   },
   "tuentrada": {
    "fallos": 0,
@@ -575,7 +575,7 @@
     "https://x.com/tuentrada"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-14T18:27:43.576491+00:00"
+   "ultimo_ok": "2026-12-14T18:30:43.993559+00:00"
   },
   "tuentrada-sitemap": {
    "fallos": 0,
@@ -587,6 +587,9 @@
     "https://www.tuentrada.com/afuven",
     "https://www.tuentrada.com/aiaies3hpo-prez",
     "https://www.tuentrada.com/alejandro-veliz-tco",
+    "https://www.tuentrada.com/alejandrolerner-parana",
+    "https://www.tuentrada.com/alejandrolerner-rafaela",
+    "https://www.tuentrada.com/alejandrolerner-sf",
     "https://www.tuentrada.com/alexis-y-fido-tgr",
     "https://www.tuentrada.com/all-right",
     "https://www.tuentrada.com/amia-asociacion-mutual-israelita-argentina",
@@ -625,6 +628,7 @@
     "https://www.tuentrada.com/centro-cultural-monte-hermoso",
     "https://www.tuentrada.com/centro-cultural-y-de-exposiciones-roberto-abel",
     "https://www.tuentrada.com/centro-de-congresos-alfredo-bufano",
+    "https://www.tuentrada.com/centro-provincial-de-convenciones",
     "https://www.tuentrada.com/cic-escobar",
     "https://www.tuentrada.com/cine-italia-escobar",
     "https://www.tuentrada.com/cine-italia-escobar-sala-b",
@@ -655,6 +659,7 @@
     "https://www.tuentrada.com/comuna-club",
     "https://www.tuentrada.com/concepto-yapire",
     "https://www.tuentrada.com/connieb-ctsl-dsmg",
+    "https://www.tuentrada.com/corali-tgr",
     "https://www.tuentrada.com/corazon-serrano-tgr",
     "https://www.tuentrada.com/costa-chaval",
     "https://www.tuentrada.com/costanera-solar-de-potero",
@@ -668,7 +673,9 @@
     "https://www.tuentrada.com/ehin-pinamar",
     "https://www.tuentrada.com/el-cubo-complejo-al-rio",
     "https://www.tuentrada.com/el-kanka-tgr",
+    "https://www.tuentrada.com/el4soda-pinamar",
     "https://www.tuentrada.com/elladoc-pinamar",
+    "https://www.tuentrada.com/escuadronar-pinamar",
     "https://www.tuentrada.com/espacio-arizu",
     "https://www.tuentrada.com/espacio-bendu",
     "https://www.tuentrada.com/espacio-bomberitos",
@@ -702,11 +709,13 @@
     "https://www.tuentrada.com/geronimo-rauch-tgr",
     "https://www.tuentrada.com/gier-music-club",
     "https://www.tuentrada.com/gimnasio-maria-auxiliadora",
+    "https://www.tuentrada.com/gimnasio-municipal-del-parque-central",
     "https://www.tuentrada.com/gkrsa-prez",
     "https://www.tuentrada.com/glow",
     "https://www.tuentrada.com/go-vive-a-tu-manera-m&g-tgr",
     "https://www.tuentrada.com/go-vive-a-tu-manera-tgr",
     "https://www.tuentrada.com/god-save-the-queen-tbsj",
+    "https://www.tuentrada.com/grandes-interpretes-tc-27",
     "https://www.tuentrada.com/groove",
     "https://www.tuentrada.com/heroe-pinamar",
     "https://www.tuentrada.com/hipodromo-de-rosario",
@@ -806,6 +815,8 @@
     "https://www.tuentrada.com/les-diabolettes-rondeman",
     "https://www.tuentrada.com/live-arena",
     "https://www.tuentrada.com/living-rondewine-sumo-rondeman",
+    "https://www.tuentrada.com/llao-llao-resort-golf-spa",
+    "https://www.tuentrada.com/lndm-escobar",
     "https://www.tuentrada.com/los-hijos-de-los-barrios-tgr",
     "https://www.tuentrada.com/los-palmeras-tgr",
     "https://www.tuentrada.com/lpdls-nqn",
@@ -834,6 +845,7 @@
     "https://www.tuentrada.com/nostalgeo-tbsj",
     "https://www.tuentrada.com/ntvg-tandil",
     "https://www.tuentrada.com/otto",
+    "https://www.tuentrada.com/oxitocina-cunill",
     "https://www.tuentrada.com/paccc-pinamar",
     "https://www.tuentrada.com/palacio-de-las-aguas-corrientes",
     "https://www.tuentrada.com/palacio-de-los-deportes-de-tucuman",
@@ -850,6 +862,7 @@
     "https://www.tuentrada.com/playon-del-estadio-del-bicentenario",
     "https://www.tuentrada.com/playon-madre-de-ciudades",
     "https://www.tuentrada.com/playon-norte-del-estadio-kempes",
+    "https://www.tuentrada.com/poderkpop-pinamar",
     "https://www.tuentrada.com/polideportivo-cochocho-vargas",
     "https://www.tuentrada.com/polideportivo-mar-del-plata",
     "https://www.tuentrada.com/predio-ferial-comodoro-rivadavia",
@@ -858,6 +871,7 @@
     "https://www.tuentrada.com/prez-jazz-music-club",
     "https://www.tuentrada.com/racing-de-trelew",
     "https://www.tuentrada.com/rata-blanca-nqn",
+    "https://www.tuentrada.com/ratablanca-nqn",
     "https://www.tuentrada.com/revolucion-9-rondeman",
     "https://www.tuentrada.com/rlpi-tdb",
     "https://www.tuentrada.com/roma-multiespacio",
@@ -865,6 +879,7 @@
     "https://www.tuentrada.com/sala-astor-piazzolla-centro-provincial-de-las-artes-teatro-argentino",
     "https://www.tuentrada.com/sala-auditorium",
     "https://www.tuentrada.com/sala-berta-vidal",
+    "https://www.tuentrada.com/sala-cunill-cabanellas-teatro-san-martin",
     "https://www.tuentrada.com/sala-del-libertador",
     "https://www.tuentrada.com/sala-del-sol",
     "https://www.tuentrada.com/sala-hugo-del-carril",
@@ -878,6 +893,7 @@
     "https://www.tuentrada.com/show-de-canto-rondeman",
     "https://www.tuentrada.com/sky-club",
     "https://www.tuentrada.com/skylab",
+    "https://www.tuentrada.com/sm-nocturno-27",
     "https://www.tuentrada.com/smunnd-escobar",
     "https://www.tuentrada.com/sociedad-espanola",
     "https://www.tuentrada.com/sociedad-italiana-de-san-fernando",
@@ -913,6 +929,7 @@
     "https://www.tuentrada.com/teatro-mendoza",
     "https://www.tuentrada.com/teatro-molino-fenix",
     "https://www.tuentrada.com/teatro-municipal-luis-conti-balcarce",
+    "https://www.tuentrada.com/teatro-municipal-manuel-belgrano",
     "https://www.tuentrada.com/teatro-nini-marshall",
     "https://www.tuentrada.com/teatro-pacheco",
     "https://www.tuentrada.com/teatro-patricio-lanusse",
@@ -941,7 +958,7 @@
     "https://www.tuentrada.com/viudaehijas-pinamar"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-14T18:27:43.576491+00:00"
+   "ultimo_ok": "2026-12-14T18:30:43.993559+00:00"
   },
   "mdticket": {
    "fallos": 0,
@@ -1038,7 +1055,7 @@
     "https://www.mdticket.com/tienda/puntos-de-venta/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-14T18:27:43.576491+00:00"
+   "ultimo_ok": "2026-12-14T18:30:43.993559+00:00"
   },
   "banesco-promos": {
    "fallos": 0,
@@ -1080,7 +1097,7 @@
     "https://www.banesco.com/lonuevo/tu-seguridad-evoluciona-con-la-clave-dinamica/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-14T18:27:43.576491+00:00"
+   "ultimo_ok": "2026-12-14T18:30:43.993559+00:00"
   },
   "banesco-prensa": {
    "fallos": 0,
@@ -2006,7 +2023,7 @@
     "https://www.banesco.com/nota-de-prensa/zoom-es-el-nuevo-aliado-de-nativa-para-servicios-de-courier/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-14T18:27:43.576491+00:00"
+   "ultimo_ok": "2026-12-14T18:30:43.993559+00:00"
   },
   "banesco-paginas": {
    "fallos": 0,
@@ -2182,7 +2199,7 @@
     "https://www.banesco.com/tasas-cargos-y-tarifas/tasas-pasivas-personas/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-14T18:27:43.576491+00:00"
+   "ultimo_ok": "2026-12-14T18:30:43.993559+00:00"
   },
   "banesco-inicio": {
    "fallos": 0,
@@ -2364,7 +2381,7 @@
     "https://www.youtube.com/user/BanescoenImagenes"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-14T18:27:43.576491+00:00"
+   "ultimo_ok": "2026-12-14T18:30:43.993559+00:00"
   },
   "google-5": {
    "fallos": 0,
@@ -2392,7 +2409,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-14T18:21:43.920201+00:00"
+   "ultimo_ok": "2026-12-14T18:30:43.993559+00:00"
   },
   "th-rawayana": {
    "fallos": 0,
@@ -2416,7 +2433,7 @@
    ],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-14T18:24:44.279974+00:00"
+   "ultimo_ok": "2026-12-14T18:30:43.993559+00:00"
   },
   "tt-concerts": {
    "fallos": 0,
@@ -2425,7 +2442,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-14T18:24:44.279974+00:00"
+   "ultimo_ok": "2026-12-14T18:30:43.993559+00:00"
   },
   "tt-cusica": {
    "fallos": 0,
@@ -3117,7 +3134,7 @@
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3ODczNjQ5LCJuYmYiOjE3OTcyNjg4NDl9.CNErY16EuM3270d4K9fmi_VciSzFo5ta_fy3oR-XYVk"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-14T18:27:43.576491+00:00"
+   "ultimo_ok": "2026-12-14T18:30:43.993559+00:00"
   }
  },
  "latido": "2026-12-14",
