@@ -34,7 +34,7 @@ def recolectar(cfg, estado, navegador, ahora):
             continue
         # Las redes y las noticias se piden menos seguido: más de eso GitHub-IP recibe 429 y se pierde todo el rato.
         cada = cfg.get("cada_n_vueltas", {}).get(fuente["tipo"], 1)
-        if cada > 1 and (int(ahora.timestamp() // 180) + sum(map(ord, fuente["id"]))) % cada:
+        if cada > 1 and (int(ahora.timestamp() // 120) + sum(map(ord, fuente["id"]))) % cada:
             continue
         memoria = estado.setdefault("fuentes", {}).setdefault(fuente["id"], {"fallos": 0})
         try:
@@ -170,7 +170,18 @@ def repetir_venta(cfg, estado, ahora):
         venta["ultimo"] = ahora.isoformat()
 
 
+def recordar(cfg, estado, ahora):
+    """Alarmas a hora fija antes de la venta. Sin compartir: no van al grupo ni a los amigos."""
+    hechos = estado.setdefault("recordados", [])
+    pendientes = [r for r in cfg.get("recordatorios", [])
+                  if r["cuando"] not in hechos and timedelta(0) <= ahora - datetime.fromisoformat(r["cuando"]) < timedelta(hours=1)]
+    if pendientes:  # si se juntaron varias, suena solo la más reciente
+        r = pendientes[-1]
+        if avisos.ntfy(r["titulo"], r["mensaje"], r["url"], urgente=True, botones=[("Ticketmundo", r["url"])]):
+            hechos.extend(x["cuando"] for x in pendientes)
+
 def vuelta(cfg, estado, ahora, navegador):
+    recordar(cfg, estado, ahora)
     repetir_venta(cfg, estado, ahora)
     nuevas, _, caidas = recolectar(cfg, estado, navegador, ahora)
     respondieron = [f["nombre"] for f in fuentes.todas(cfg) if f.get("activa", True) and estado["fuentes"].get(f["id"], {}).get("ultimo_ok")

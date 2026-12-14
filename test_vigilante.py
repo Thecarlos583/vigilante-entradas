@@ -136,6 +136,11 @@ class Vuelta(unittest.TestCase):
         self.correr(estado, [enlace("https://rawayana.ticketmundo.com.ve/")])
         self.assertEqual(list(estado["lugares"]), ["https://rawayana.ticketmundo.com.ve/"])
 
+    def test_recordatorio_de_venta_suena_una_vez_a_su_hora(self):
+        estado, hora = {}, datetime.fromisoformat("2026-12-22T09:46:00-04:00")
+        self.assertEqual(self.correr(estado, [], hora), ["Venta en 15 min (recordatorio)"])
+        self.assertEqual(self.correr(estado, [], hora + timedelta(minutes=2)), [])
+
     def test_fuente_caida_avisa_una_sola_vez(self):
         estado = {}
         avisos_enviados = [t for i in range(9) for t in self.correr(estado, [], HOY + timedelta(hours=i), falla=True)]

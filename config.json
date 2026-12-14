@@ -1,5 +1,5 @@
 {
-  "evento": "Rawayana en Caracas (2 y 3 de abril de 2027)",
+  "evento": "Rawayana en Caracas (2, 3 y 4 de abril de 2027)",
   "usuario_github": "Thecarlos583",
   "artista": "rawayana",
   "alias_en_enlaces": ["rawayana", "dondeeselafter", "donde-es-el-after", "es-en-casa", "esencasa"],
@@ -12,7 +12,7 @@
   "ignorar_antes_de": "2026-12-01",
   "anio_evento": "2027",
   "anios_viejos": ["2024", "2025"],
-  "claves_ciudad": ["caracas", "monumental", "banesco", "es en casa", "la rinconada", "en venezuela", "a venezuela", "2 y 3 de abril"],
+  "claves_ciudad": ["caracas", "monumental", "banesco", "es en casa", "la rinconada", "en venezuela", "a venezuela", "2 y 3 de abril", "3 y 4 de abril"],
   "otras_ciudades": ["bogota", "medellin", "cali", "lima", "quito", "guayaquil", "santiago de chile", "buenos aires", "montevideo", "madrid", "barcelona", "valencia", "mexico", "cdmx", "monterrey", "guadalajara", "puebla", "panama", "costa rica", "san jose", "miami", "orlando", "nueva york", "new york", "houston", "chicago", "los angeles", "toronto", "londres", "paris", "berlin", "amsterdam", "europa", "santo domingo", "puerto rico", "guatemala", "el salvador", "honduras", "maracaibo", "barquisimeto", "puerto ordaz", "margarita"],
   "reventa": ["viagogo", "stubhub", "seatgeek", "stereoboard", "vividseats", "vivid seats", "ticketnetwork", "concertful", "songkick", "bandsintown", "ticombo", "gigsberg"],
   "dominios_boleterias": ["ticketlive.co", "ticketmundo.com.ve", "ticketplate.com", "mitickera.com", "maketicket.online", "maketicket.com.ve", "passline.com", "tuentrada.com", "mdticket.com", "goliiive.com", "liveri.com.ve", "cusica.com"],
@@ -24,7 +24,8 @@
   "otras_paginas": [
     {"nombre": "Maketicket", "url": "https://maketicket.online/"}
   ],
-  "cada_n_vueltas": {"noticias": 3, "red": 2},
+  "recordatorios": [{"cuando": "2026-12-21T20:00:00-04:00", "titulo": "MAÑANA 10:00 venta (recordatorio)", "mensaje": "Deja lista tu cuenta de Ticketmundo y el método de pago.", "url": "https://conciertos.ticketmundo.com.ve/"}, {"cuando": "2026-12-22T09:00:00-04:00", "titulo": "HOY 10:00 venta (recordatorio)", "mensaje": "Falta 1 hora. Inicia sesión en Ticketmundo.", "url": "https://conciertos.ticketmundo.com.ve/"}, {"cuando": "2026-12-22T09:30:00-04:00", "titulo": "Venta en 30 min (recordatorio)", "mensaje": "Carga el teléfono y revisa tu internet.", "url": "https://conciertos.ticketmundo.com.ve/"}, {"cuando": "2026-12-22T09:45:00-04:00", "titulo": "Venta en 15 min (recordatorio)", "mensaje": "Abre Ticketmundo ya y busca Rawayana.", "url": "https://conciertos.ticketmundo.com.ve/"}, {"cuando": "2026-12-22T09:55:00-04:00", "titulo": "Venta en 5 min (recordatorio)", "mensaje": "Quédate en la página y ten el pago a mano.", "url": "https://conciertos.ticketmundo.com.ve/"}],
+  "cada_n_vueltas": {"noticias": 4, "red": 3},
   "horas_caida_para_avisar": 3,
   "horas_entre_urgentes_de_rumor": 6,
   "hora_latido_caracas": 9,
