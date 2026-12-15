@@ -90,7 +90,9 @@
   "rawayana regreso confirmado",
   "rawayana confirmo conciertos en estadio monumental de caracas",
   "rawayana regresara a venezuela con dos conciertos en caracas en abril de 2027",
-  "rawayana anuncia esperado regreso con tres conciertos en caracas"
+  "rawayana anuncia esperado regreso con tres conciertos en caracas",
+  "rawayana anuncia tres conciertos en el monumental conoce los precios de las entradas",
+  "rawayana anuncia tres conciertos en el monumental de caracas para abril 2027"
  ],
  "fuentes": {
   "google-1": {
@@ -105,7 +107,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-15T13:13:45.449976+00:00"
+   "ultimo_ok": "2026-12-15T13:21:46.210891+00:00"
   },
   "google-3": {
    "fallos": 0,
@@ -140,7 +142,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-15T13:13:45.449976+00:00"
+   "ultimo_ok": "2026-12-15T13:21:46.210891+00:00"
   },
   "bing-4": {
    "fallos": 0,
@@ -156,7 +158,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-15T13:19:46.248546+00:00"
+   "ultimo_ok": "2026-12-15T13:21:46.210891+00:00"
   },
   "after-web": {
    "fallos": 0,
@@ -165,7 +167,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-15T13:19:46.248546+00:00"
+   "ultimo_ok": "2026-12-15T13:21:46.210891+00:00"
   },
   "ticketmundo": {
    "fallos": 0,
@@ -208,7 +210,7 @@
     "https://youtube.com/shorts/xGRG6iLtemA"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-15T13:19:46.248546+00:00"
+   "ultimo_ok": "2026-12-15T13:21:46.210891+00:00"
   },
   "ticketmundo-conciertos": {
    "fallos": 0,
@@ -249,7 +251,7 @@
     "https://youtube.com/shorts/xGRG6iLtemA"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-15T13:19:46.248546+00:00"
+   "ultimo_ok": "2026-12-15T13:21:46.210891+00:00"
   },
   "maketicket": {
    "fallos": 0,
@@ -308,7 +310,7 @@
     "https://www.instagram.com/visual.lab"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-15T13:19:46.248546+00:00"
+   "ultimo_ok": "2026-12-15T13:21:46.210891+00:00"
   },
   "maketicket-sitemap": {
    "fallos": 0,
@@ -426,7 +428,7 @@
     "https://maketicket.online/terminos.html"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-15T13:19:46.248546+00:00"
+   "ultimo_ok": "2026-12-15T13:21:46.210891+00:00"
   },
   "ticketplate-sitemap": {
    "fallos": 0,
@@ -493,7 +495,7 @@
     "https://www.ticketplate.com/yoha-run-and-coffee-party-2612200600"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-15T13:19:46.248546+00:00"
+   "ultimo_ok": "2026-12-15T13:21:46.210891+00:00"
   },
   "tuentrada": {
    "fallos": 0,
@@ -607,7 +609,7 @@
     "https://x.com/tuentrada"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-15T13:19:46.248546+00:00"
+   "ultimo_ok": "2026-12-15T13:21:46.210891+00:00"
   },
   "tuentrada-sitemap": {
    "fallos": 0,
@@ -990,7 +992,7 @@
     "https://www.tuentrada.com/viudaehijas-pinamar"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-15T13:19:46.248546+00:00"
+   "ultimo_ok": "2026-12-15T13:21:46.210891+00:00"
   },
   "mdticket": {
    "fallos": 0,
@@ -1089,7 +1091,7 @@
     "https://www.mdticket.com/tienda/puntos-de-venta/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-15T13:19:46.248546+00:00"
+   "ultimo_ok": "2026-12-15T13:21:46.210891+00:00"
   },
   "banesco-promos": {
    "fallos": 0,
@@ -1131,7 +1133,7 @@
     "https://www.banesco.com/lonuevo/tu-seguridad-evoluciona-con-la-clave-dinamica/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-15T13:19:46.248546+00:00"
+   "ultimo_ok": "2026-12-15T13:21:46.210891+00:00"
   },
   "banesco-prensa": {
    "fallos": 0,
@@ -2057,7 +2059,7 @@
     "https://www.banesco.com/nota-de-prensa/zoom-es-el-nuevo-aliado-de-nativa-para-servicios-de-courier/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-15T13:19:46.248546+00:00"
+   "ultimo_ok": "2026-12-15T13:21:46.210891+00:00"
   },
   "banesco-paginas": {
    "fallos": 0,
@@ -2233,7 +2235,7 @@
     "https://www.banesco.com/tasas-cargos-y-tarifas/tasas-pasivas-personas/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-15T13:19:46.248546+00:00"
+   "ultimo_ok": "2026-12-15T13:21:46.210891+00:00"
   },
   "banesco-inicio": {
    "fallos": 0,
@@ -2415,7 +2417,7 @@
     "https://www.youtube.com/user/BanescoenImagenes"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-15T13:19:46.248546+00:00"
+   "ultimo_ok": "2026-12-15T13:21:46.210891+00:00"
   },
   "google-5": {
    "fallos": 0,
@@ -2429,7 +2431,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-15T13:13:45.449976+00:00"
+   "ultimo_ok": "2026-12-15T13:21:46.210891+00:00"
   },
   "bing-5": {
    "fallos": 0,
@@ -2467,7 +2469,7 @@
    ],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-15T13:15:45.926559+00:00"
+   "ultimo_ok": "2026-12-15T13:21:46.210891+00:00"
   },
   "tt-concerts": {
    "fallos": 0,
@@ -2476,7 +2478,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-15T13:15:45.926559+00:00"
+   "ultimo_ok": "2026-12-15T13:21:46.210891+00:00"
   },
   "tt-cusica": {
    "fallos": 0,
@@ -2494,7 +2496,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-15T13:15:45.926559+00:00"
+   "ultimo_ok": "2026-12-15T13:21:46.210891+00:00"
   },
   "ig-rawayana": {
    "fallos": 0,
@@ -3344,11 +3346,11 @@
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3OTQzNzI4LCJuYmYiOjE3OTczMzg5Mjh9.heZ93qmrAZRK1ZSxXvIcwTVk3dEsVdbg4GoQJdc7_0U"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-15T13:19:46.248546+00:00"
+   "ultimo_ok": "2026-12-15T13:21:46.210891+00:00"
   }
  },
  "latido": "2026-12-15",
- "ultimo_rumor_urgente": "2026-12-14T22:21:14.376318+00:00",
+ "ultimo_rumor_urgente": "2026-12-15T13:21:46.210891+00:00",
  "lugares": {},
  "recordados": []
 }
