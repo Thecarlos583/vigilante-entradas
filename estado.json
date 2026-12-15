@@ -79,7 +79,8 @@
   "rawayana confirma tres conciertos en caracas sepa las fechas y los precios de las entradas",
   "visa y rawayana se unen para celebrar el esperado regreso de la banda a venezuela",
   "rawayana anuncia tres conciertos en el estadio monumental de caracas para abril de 2027 es",
-  "visa patrocinara el regreso de rawayana a venezuela con tres conciertos en caracas"
+  "visa patrocinara el regreso de rawayana a venezuela con tres conciertos en caracas",
+  "concierto de rawayana en venezuela ya tiene fecha conoce el precio de las entradas"
  ],
  "fuentes": {
   "google-1": {
@@ -108,14 +109,14 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-14T23:56:22.376960+00:00"
+   "ultimo_ok": "2026-12-15T00:05:58.758574+00:00"
   },
   "bing-1": {
    "fallos": 0,
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-14T23:56:22.376960+00:00"
+   "ultimo_ok": "2026-12-15T00:05:58.758574+00:00"
   },
   "bing-2": {
    "fallos": 0,
@@ -145,7 +146,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-15T00:03:58.611716+00:00"
+   "ultimo_ok": "2026-12-15T00:05:58.758574+00:00"
   },
   "after-web": {
    "fallos": 0,
@@ -154,7 +155,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-15T00:03:58.611716+00:00"
+   "ultimo_ok": "2026-12-15T00:05:58.758574+00:00"
   },
   "ticketmundo": {
    "fallos": 0,
@@ -197,7 +198,7 @@
     "https://youtube.com/shorts/xGRG6iLtemA"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-15T00:03:58.611716+00:00"
+   "ultimo_ok": "2026-12-15T00:05:58.758574+00:00"
   },
   "ticketmundo-conciertos": {
    "fallos": 0,
@@ -238,7 +239,7 @@
     "https://youtube.com/shorts/xGRG6iLtemA"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-15T00:03:58.611716+00:00"
+   "ultimo_ok": "2026-12-15T00:05:58.758574+00:00"
   },
   "maketicket": {
    "fallos": 0,
@@ -295,7 +296,7 @@
     "https://www.instagram.com/visual.lab"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-15T00:03:58.611716+00:00"
+   "ultimo_ok": "2026-12-15T00:05:58.758574+00:00"
   },
   "maketicket-sitemap": {
    "fallos": 0,
@@ -409,7 +410,7 @@
     "https://maketicket.online/terminos.html"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-15T00:03:58.611716+00:00"
+   "ultimo_ok": "2026-12-15T00:05:58.758574+00:00"
   },
   "ticketplate-sitemap": {
    "fallos": 0,
@@ -476,7 +477,7 @@
     "https://www.ticketplate.com/yoha-run-and-coffee-party-2612200600"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-15T00:03:58.611716+00:00"
+   "ultimo_ok": "2026-12-15T00:05:58.758574+00:00"
   },
   "tuentrada": {
    "fallos": 0,
@@ -589,7 +590,7 @@
     "https://x.com/tuentrada"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-15T00:03:58.611716+00:00"
+   "ultimo_ok": "2026-12-15T00:05:58.758574+00:00"
   },
   "tuentrada-sitemap": {
    "fallos": 0,
@@ -972,7 +973,7 @@
     "https://www.tuentrada.com/viudaehijas-pinamar"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-15T00:03:58.611716+00:00"
+   "ultimo_ok": "2026-12-15T00:05:58.758574+00:00"
   },
   "mdticket": {
    "fallos": 0,
@@ -1071,7 +1072,7 @@
     "https://www.mdticket.com/tienda/puntos-de-venta/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-15T00:03:58.611716+00:00"
+   "ultimo_ok": "2026-12-15T00:05:58.758574+00:00"
   },
   "banesco-promos": {
    "fallos": 0,
@@ -1113,7 +1114,7 @@
     "https://www.banesco.com/lonuevo/tu-seguridad-evoluciona-con-la-clave-dinamica/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-15T00:03:58.611716+00:00"
+   "ultimo_ok": "2026-12-15T00:05:58.758574+00:00"
   },
   "banesco-prensa": {
    "fallos": 0,
@@ -2039,7 +2040,7 @@
     "https://www.banesco.com/nota-de-prensa/zoom-es-el-nuevo-aliado-de-nativa-para-servicios-de-courier/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-15T00:03:58.611716+00:00"
+   "ultimo_ok": "2026-12-15T00:05:58.758574+00:00"
   },
   "banesco-paginas": {
    "fallos": 0,
@@ -2215,7 +2216,7 @@
     "https://www.banesco.com/tasas-cargos-y-tarifas/tasas-pasivas-personas/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-15T00:03:58.611716+00:00"
+   "ultimo_ok": "2026-12-15T00:05:58.758574+00:00"
   },
   "banesco-inicio": {
    "fallos": 0,
@@ -2397,7 +2398,7 @@
     "https://www.youtube.com/user/BanescoenImagenes"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-15T00:03:58.611716+00:00"
+   "ultimo_ok": "2026-12-15T00:05:58.758574+00:00"
   },
   "google-5": {
    "fallos": 0,
@@ -2418,7 +2419,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-14T23:56:22.376960+00:00"
+   "ultimo_ok": "2026-12-15T00:05:58.758574+00:00"
   },
   "bing-6": {
    "fallos": 0,
@@ -2437,7 +2438,7 @@
    ],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-14T23:58:21.811340+00:00"
+   "ultimo_ok": "2026-12-15T00:05:58.758574+00:00"
   },
   "th-concerts": {
    "fallos": 0,
@@ -2484,7 +2485,7 @@
    "iniciada": true,
    "publicaciones": 81,
    "desde": null,
-   "ultimo_ok": "2026-12-14T23:58:21.811340+00:00"
+   "ultimo_ok": "2026-12-15T00:05:58.758574+00:00"
   },
   "ig-58nation": {
    "fallos": 0,
@@ -3194,6 +3195,7 @@
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3ODk3MjA3LCJuYmYiOjE3OTcyOTI0MDd9.KwcOkN5454fCb99e0cqXc_otmphgYh91UjRbF03rlgY",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3ODk3NDQ4LCJuYmYiOjE3OTcyOTI2NDh9.nnxvmvNj-IYzg64rcdBLtfHstWN8Fsa_YnAX_4vphbw",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3ODk3OTAxLCJuYmYiOjE3OTcyOTMxMDF9.sQIfBlx8IAwQXXuZUJEEomPlj6tCp3wucR4j9wMyLgY",
+    "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3ODk4MDIzLCJuYmYiOjE3OTcyOTMyMjN9.Ql0xasi5FIscLPJaOVoHfbUAcYNknEMH05V0UZBczA0",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3ODkwMTEzLCJuYmYiOjE3OTcyODUzMTN9.6OTY3MUB5F3t6Mjna6HaXwaYlTI49ggHaxRzvbUPNoI",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3ODkwNjY5LCJuYmYiOjE3OTcyODU4Njl9.7C0qx3olbFjIvmSvapeBjz7v1CT4kMDXldrOqEkaB8k",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3ODkxOTEzLCJuYmYiOjE3OTcyODcxMTN9.VUit693hT46NKyWwJlzpZKclmur_c0tRU_3ZjpeFFWA",
@@ -3207,7 +3209,7 @@
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk3ODkzMDIyLCJuYmYiOjE3OTcyODgyMjJ9.rfX9rlFWdA2Vre4c-1JAXXBOqpzz3ltCy4zBVf2BTzM"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-15T00:03:58.611716+00:00"
+   "ultimo_ok": "2026-12-15T00:05:58.758574+00:00"
   }
  },
  "latido": "2026-12-14",
