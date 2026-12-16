@@ -115,7 +115,8 @@
   "quieres comprar entradas para rawayana los puntos claves que debes conocer",
   "rawayana en caracas pasos fechas y precios para comprar las entradas",
   "conoce los detalles para comprar entradas a los conciertos de rawayana en caracas maximo c",
-  "rawayana limites y reglas para comprar entradas en caracas"
+  "rawayana limites y reglas para comprar entradas en caracas",
+  "rawayana en venezuela todo lo que debes saber sobre la compra de entradas"
  ],
  "fuentes": {
   "google-1": {
@@ -144,14 +145,14 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-16T15:08:34.109033+00:00"
+   "ultimo_ok": "2026-12-16T15:16:33.439932+00:00"
   },
   "bing-1": {
    "fallos": 0,
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-16T15:08:34.109033+00:00"
+   "ultimo_ok": "2026-12-16T15:16:33.439932+00:00"
   },
   "bing-2": {
    "fallos": 0,
@@ -181,7 +182,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-16T15:14:34.098365+00:00"
+   "ultimo_ok": "2026-12-16T15:16:33.439932+00:00"
   },
   "after-web": {
    "fallos": 0,
@@ -190,7 +191,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-16T15:14:34.098365+00:00"
+   "ultimo_ok": "2026-12-16T15:16:33.439932+00:00"
   },
   "ticketmundo": {
    "fallos": 0,
@@ -235,7 +236,7 @@
     "https://youtube.com/shorts/xGRG6iLtemA"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-16T15:14:34.098365+00:00"
+   "ultimo_ok": "2026-12-16T15:16:33.439932+00:00"
   },
   "ticketmundo-conciertos": {
    "fallos": 0,
@@ -276,7 +277,7 @@
     "https://youtube.com/shorts/xGRG6iLtemA"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-16T15:14:34.098365+00:00"
+   "ultimo_ok": "2026-12-16T15:16:33.439932+00:00"
   },
   "maketicket": {
    "fallos": 0,
@@ -336,7 +337,7 @@
     "https://www.instagram.com/visual.lab"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-16T15:14:34.098365+00:00"
+   "ultimo_ok": "2026-12-16T15:16:33.439932+00:00"
   },
   "maketicket-sitemap": {
    "fallos": 0,
@@ -456,7 +457,7 @@
     "https://maketicket.online/terminos.html"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-16T15:14:34.098365+00:00"
+   "ultimo_ok": "2026-12-16T15:16:33.439932+00:00"
   },
   "ticketplate-sitemap": {
    "fallos": 0,
@@ -526,7 +527,7 @@
     "https://www.ticketplate.com/yoha-run-and-coffee-party-2612200600"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-16T15:14:34.098365+00:00"
+   "ultimo_ok": "2026-12-16T15:16:33.439932+00:00"
   },
   "tuentrada": {
    "fallos": 0,
@@ -640,7 +641,7 @@
     "https://x.com/tuentrada"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-16T15:14:34.098365+00:00"
+   "ultimo_ok": "2026-12-16T15:16:33.439932+00:00"
   },
   "tuentrada-sitemap": {
    "fallos": 0,
@@ -1023,7 +1024,7 @@
     "https://www.tuentrada.com/viudaehijas-pinamar"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-16T15:14:34.098365+00:00"
+   "ultimo_ok": "2026-12-16T15:16:33.439932+00:00"
   },
   "mdticket": {
    "fallos": 0,
@@ -1126,7 +1127,7 @@
     "https://www.mdticket.com/tienda/puntos-de-venta/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-16T15:14:34.098365+00:00"
+   "ultimo_ok": "2026-12-16T15:16:33.439932+00:00"
   },
   "banesco-promos": {
    "fallos": 0,
@@ -1168,7 +1169,7 @@
     "https://www.banesco.com/lonuevo/tu-seguridad-evoluciona-con-la-clave-dinamica/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-16T15:14:34.098365+00:00"
+   "ultimo_ok": "2026-12-16T15:16:33.439932+00:00"
   },
   "banesco-prensa": {
    "fallos": 0,
@@ -2094,7 +2095,7 @@
     "https://www.banesco.com/nota-de-prensa/zoom-es-el-nuevo-aliado-de-nativa-para-servicios-de-courier/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-16T15:14:34.098365+00:00"
+   "ultimo_ok": "2026-12-16T15:16:33.439932+00:00"
   },
   "banesco-paginas": {
    "fallos": 0,
@@ -2270,7 +2271,7 @@
     "https://www.banesco.com/tasas-cargos-y-tarifas/tasas-pasivas-personas/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-16T15:14:34.098365+00:00"
+   "ultimo_ok": "2026-12-16T15:16:33.439932+00:00"
   },
   "banesco-inicio": {
    "fallos": 0,
@@ -2453,7 +2454,7 @@
     "https://www.youtube.com/user/BanescoenImagenes"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-16T15:14:34.098365+00:00"
+   "ultimo_ok": "2026-12-16T15:16:33.439932+00:00"
   },
   "google-5": {
    "fallos": 0,
@@ -2474,7 +2475,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-16T15:08:34.109033+00:00"
+   "ultimo_ok": "2026-12-16T15:16:33.439932+00:00"
   },
   "bing-6": {
    "fallos": 0,
@@ -2493,7 +2494,7 @@
    ],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-16T15:10:34.310482+00:00"
+   "ultimo_ok": "2026-12-16T15:16:33.439932+00:00"
   },
   "th-concerts": {
    "fallos": 0,
@@ -2540,7 +2541,7 @@
    "iniciada": true,
    "publicaciones": 81,
    "desde": null,
-   "ultimo_ok": "2026-12-16T15:10:34.310482+00:00"
+   "ultimo_ok": "2026-12-16T15:16:33.439932+00:00"
   },
   "ig-58nation": {
    "fallos": 0,
@@ -3623,11 +3624,11 @@
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk4MDMzODIwLCJuYmYiOjE3OTc0MjkwMjB9.KXtJ7xYTKHwOz-G1TDZ0er8S4OkgKHz2W1zYnG2pJyM"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-16T15:14:34.098365+00:00"
+   "ultimo_ok": "2026-12-16T15:16:33.439932+00:00"
   }
  },
  "latido": "2026-12-16",
- "ultimo_rumor_urgente": "2026-12-15T22:45:01.311131+00:00",
+ "ultimo_rumor_urgente": "2026-12-16T15:16:33.439932+00:00",
  "lugares": {},
  "recordados": []
 }
