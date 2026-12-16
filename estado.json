@@ -128,7 +128,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-16T19:47:44.717396+00:00"
+   "ultimo_ok": "2026-12-16T19:55:44.327690+00:00"
   },
   "google-2": {
    "fallos": 0,
@@ -163,7 +163,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-16T19:47:44.717396+00:00"
+   "ultimo_ok": "2026-12-16T19:55:44.327690+00:00"
   },
   "bing-3": {
    "fallos": 0,
@@ -186,7 +186,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-16T19:53:45.216217+00:00"
+   "ultimo_ok": "2026-12-16T19:55:44.327690+00:00"
   },
   "after-web": {
    "fallos": 0,
@@ -195,7 +195,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-16T19:53:45.216217+00:00"
+   "ultimo_ok": "2026-12-16T19:55:44.327690+00:00"
   },
   "ticketmundo": {
    "fallos": 0,
@@ -242,7 +242,7 @@
     "https://youtube.com/shorts/xGRG6iLtemA"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-16T19:53:45.216217+00:00"
+   "ultimo_ok": "2026-12-16T19:55:44.327690+00:00"
   },
   "ticketmundo-conciertos": {
    "fallos": 0,
@@ -283,7 +283,7 @@
     "https://youtube.com/shorts/xGRG6iLtemA"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-16T19:53:45.216217+00:00"
+   "ultimo_ok": "2026-12-16T19:55:44.327690+00:00"
   },
   "maketicket": {
    "fallos": 0,
@@ -344,7 +344,7 @@
     "https://www.instagram.com/visual.lab"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-16T19:53:45.216217+00:00"
+   "ultimo_ok": "2026-12-16T19:55:44.327690+00:00"
   },
   "maketicket-sitemap": {
    "fallos": 0,
@@ -465,7 +465,7 @@
     "https://maketicket.online/terminos.html"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-16T19:53:45.216217+00:00"
+   "ultimo_ok": "2026-12-16T19:55:44.327690+00:00"
   },
   "ticketplate-sitemap": {
    "fallos": 0,
@@ -539,7 +539,7 @@
     "https://www.ticketplate.com/yoha-run-and-coffee-party-2612200600"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-16T19:53:45.216217+00:00"
+   "ultimo_ok": "2026-12-16T19:55:44.327690+00:00"
   },
   "tuentrada": {
    "fallos": 0,
@@ -653,7 +653,7 @@
     "https://x.com/tuentrada"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-16T19:53:45.216217+00:00"
+   "ultimo_ok": "2026-12-16T19:55:44.327690+00:00"
   },
   "tuentrada-sitemap": {
    "fallos": 0,
@@ -1036,7 +1036,7 @@
     "https://www.tuentrada.com/viudaehijas-pinamar"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-16T19:53:45.216217+00:00"
+   "ultimo_ok": "2026-12-16T19:55:44.327690+00:00"
   },
   "mdticket": {
    "fallos": 0,
@@ -1139,7 +1139,7 @@
     "https://www.mdticket.com/tienda/puntos-de-venta/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-16T19:53:45.216217+00:00"
+   "ultimo_ok": "2026-12-16T19:55:44.327690+00:00"
   },
   "banesco-promos": {
    "fallos": 0,
@@ -1181,13 +1181,15 @@
     "https://www.banesco.com/lonuevo/tu-seguridad-evoluciona-con-la-clave-dinamica/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-16T19:53:45.216217+00:00"
+   "ultimo_ok": "2026-12-16T19:55:44.327690+00:00"
   },
   "banesco-prensa": {
    "fallos": 0,
    "avisado": false,
    "iniciada": true,
-   "vistos": [],
+   "vistos": [
+    "https://www.banesco.com/nota-de-prensa/banesco-y-rawayana-el-after-en-casa/"
+   ],
    "enlaces": [
     "https://www.banesco.com/nota-de-prensa/",
     "https://www.banesco.com/nota-de-prensa/113-piezas-estaran-en-puja-en-la-xi-subasta-de-fundana-en-ciudad-banesco/",
@@ -1702,6 +1704,7 @@
     "https://www.banesco.com/nota-de-prensa/banesco-y-nativa-organizan-atencion-especial-para-adquisicion-de-puntos-de-venta/",
     "https://www.banesco.com/nota-de-prensa/banesco-y-proyecto-365-ofreceran-el-curso-de-microempresarios-a-emprendedores-de-los-sectores-moda-y-textil/",
     "https://www.banesco.com/nota-de-prensa/banesco-y-proyecto-365-venezuela-abren-nueva-cohorte-del-programa-de-microempresarios/",
+    "https://www.banesco.com/nota-de-prensa/banesco-y-rawayana-el-after-en-casa/",
     "https://www.banesco.com/nota-de-prensa/banesco-y-venezuela-padel-tour-la-alianza-continua-en-2025/",
     "https://www.banesco.com/nota-de-prensa/banesco-y-venezuela-padel-tour-sellaron-convenio-de-apoyo-deportivo/",
     "https://www.banesco.com/nota-de-prensa/banesco-y-visa-llevaran-14-tarjetahabientes-al-mundial-brasil-2014-2/",
@@ -2107,7 +2110,7 @@
     "https://www.banesco.com/nota-de-prensa/zoom-es-el-nuevo-aliado-de-nativa-para-servicios-de-courier/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-16T19:53:45.216217+00:00"
+   "ultimo_ok": "2026-12-16T19:55:44.327690+00:00"
   },
   "banesco-paginas": {
    "fallos": 0,
@@ -2283,7 +2286,7 @@
     "https://www.banesco.com/tasas-cargos-y-tarifas/tasas-pasivas-personas/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-16T19:53:45.216217+00:00"
+   "ultimo_ok": "2026-12-16T19:55:44.327690+00:00"
   },
   "banesco-inicio": {
    "fallos": 0,
@@ -2466,14 +2469,14 @@
     "https://www.youtube.com/user/BanescoenImagenes"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-16T19:53:45.216217+00:00"
+   "ultimo_ok": "2026-12-16T19:55:44.327690+00:00"
   },
   "google-5": {
    "fallos": 0,
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-16T19:47:44.717396+00:00"
+   "ultimo_ok": "2026-12-16T19:55:44.327690+00:00"
   },
   "google-6": {
    "fallos": 0,
@@ -2494,7 +2497,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-16T19:47:44.717396+00:00"
+   "ultimo_ok": "2026-12-16T19:55:44.327690+00:00"
   },
   "th-rawayana": {
    "fallos": 3,
@@ -2530,13 +2533,13 @@
    "ultimo_ok": "2026-12-16T19:38:13.164568+00:00"
   },
   "tt-cusica": {
-   "fallos": 2,
+   "fallos": 0,
    "avisado": false,
    "iniciada": true,
    "vistos": [],
    "enlaces": [],
-   "desde": "2026-12-16T19:43:45.271024+00:00",
-   "ultimo_ok": "2026-12-16T19:36:12.621627+00:00"
+   "desde": null,
+   "ultimo_ok": "2026-12-16T19:55:44.327690+00:00"
   },
   "fb-rawayana": {
    "fallos": 0,
@@ -2556,7 +2559,7 @@
    "ultimo_ok": "2026-12-16T19:40:12.935565+00:00"
   },
   "ig-58nation": {
-   "fallos": 2,
+   "fallos": 3,
    "avisado": false,
    "iniciada": true,
    "publicaciones": 6,
@@ -3702,7 +3705,7 @@
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk4MDUzOTEwLCJuYmYiOjE3OTc0NDkxMTB9.NSbZgIKAV2RmTvLIDl-Pc5MkM4BgYx0yjVG_Mu5Pw_U"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-16T19:53:45.216217+00:00"
+   "ultimo_ok": "2026-12-16T19:55:44.327690+00:00"
   }
  },
  "latido": "2026-12-16",
