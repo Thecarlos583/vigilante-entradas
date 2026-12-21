@@ -158,11 +158,11 @@
    "ultimo_ok": "2026-12-21T19:04:14.351832+00:00"
   },
   "google-3": {
-   "fallos": 6,
+   "fallos": 0,
    "avisado": false,
    "iniciada": true,
-   "desde": "2026-12-21T19:10:02.899252+00:00",
-   "ultimo_ok": "2026-12-21T19:02:13.963406+00:00"
+   "desde": null,
+   "ultimo_ok": "2026-12-21T19:59:40.263316+00:00"
   },
   "google-4": {
    "fallos": 0,
@@ -197,7 +197,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-21T19:50:03.413978+00:00"
+   "ultimo_ok": "2026-12-21T19:59:40.263316+00:00"
   },
   "rawayana-web": {
    "fallos": 0,
@@ -206,7 +206,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-21T19:57:40.423446+00:00"
+   "ultimo_ok": "2026-12-21T19:59:40.263316+00:00"
   },
   "after-web": {
    "fallos": 0,
@@ -215,10 +215,10 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-21T19:57:40.423446+00:00"
+   "ultimo_ok": "2026-12-21T19:59:40.263316+00:00"
   },
   "ticketmundo": {
-   "fallos": 1341,
+   "fallos": 1342,
    "avisado": true,
    "iniciada": true,
    "vistos": [],
@@ -303,7 +303,7 @@
     "https://youtube.com/shorts/xGRG6iLtemA"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-21T19:57:40.423446+00:00"
+   "ultimo_ok": "2026-12-21T19:59:40.263316+00:00"
   },
   "maketicket": {
    "fallos": 0,
@@ -364,7 +364,7 @@
     "https://www.instagram.com/visual.lab"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-21T19:57:40.423446+00:00"
+   "ultimo_ok": "2026-12-21T19:59:40.263316+00:00"
   },
   "maketicket-sitemap": {
    "fallos": 0,
@@ -485,7 +485,7 @@
     "https://maketicket.online/terminos.html"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-21T19:57:40.423446+00:00"
+   "ultimo_ok": "2026-12-21T19:59:40.263316+00:00"
   },
   "ticketplate-sitemap": {
    "fallos": 0,
@@ -564,7 +564,7 @@
     "https://www.ticketplate.com/yoha-run-and-coffee-party-2612200600"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-21T19:57:40.423446+00:00"
+   "ultimo_ok": "2026-12-21T19:59:40.263316+00:00"
   },
   "tuentrada": {
    "fallos": 0,
@@ -693,7 +693,7 @@
     "https://x.com/tuentrada"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-21T19:57:40.423446+00:00"
+   "ultimo_ok": "2026-12-21T19:59:40.263316+00:00"
   },
   "tuentrada-sitemap": {
    "fallos": 0,
@@ -1076,7 +1076,7 @@
     "https://www.tuentrada.com/viudaehijas-pinamar"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-21T19:57:40.423446+00:00"
+   "ultimo_ok": "2026-12-21T19:59:40.263316+00:00"
   },
   "mdticket": {
    "fallos": 0,
@@ -1179,7 +1179,7 @@
     "https://www.mdticket.com/tienda/puntos-de-venta/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-21T19:57:40.423446+00:00"
+   "ultimo_ok": "2026-12-21T19:59:40.263316+00:00"
   },
   "banesco-promos": {
    "fallos": 0,
@@ -1221,7 +1221,7 @@
     "https://www.banesco.com/lonuevo/tu-seguridad-evoluciona-con-la-clave-dinamica/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-21T19:57:40.423446+00:00"
+   "ultimo_ok": "2026-12-21T19:59:40.263316+00:00"
   },
   "banesco-prensa": {
    "fallos": 0,
@@ -2152,7 +2152,7 @@
     "https://www.banesco.com/nota-de-prensa/zoom-es-el-nuevo-aliado-de-nativa-para-servicios-de-courier/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-21T19:57:40.423446+00:00"
+   "ultimo_ok": "2026-12-21T19:59:40.263316+00:00"
   },
   "banesco-paginas": {
    "fallos": 0,
@@ -2329,7 +2329,7 @@
     "https://www.banesco.com/tasas-cargos-y-tarifas/tasas-pasivas-personas/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-21T19:57:40.423446+00:00"
+   "ultimo_ok": "2026-12-21T19:59:40.263316+00:00"
   },
   "banesco-inicio": {
    "fallos": 0,
@@ -2513,7 +2513,7 @@
     "https://www.youtube.com/user/BanescoenImagenes"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-21T19:57:40.423446+00:00"
+   "ultimo_ok": "2026-12-21T19:59:40.263316+00:00"
   },
   "google-5": {
    "fallos": 6,
@@ -2553,7 +2553,7 @@
    ],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-21T19:52:04.190487+00:00"
+   "ultimo_ok": "2026-12-21T19:59:40.263316+00:00"
   },
   "th-concerts": {
    "fallos": 0,
@@ -2600,7 +2600,7 @@
    "iniciada": true,
    "publicaciones": 81,
    "desde": null,
-   "ultimo_ok": "2026-12-21T19:52:04.190487+00:00"
+   "ultimo_ok": "2026-12-21T19:59:40.263316+00:00"
   },
   "ig-58nation": {
    "fallos": 0,
@@ -4673,12 +4673,13 @@
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk4NDg3NTkyLCJuYmYiOjE3OTc4ODI3OTJ9.fQYgERZo6JbZnRORZiG1JLSSvkD8s7uzP_3fczc26pU",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk4NDg3NzA3LCJuYmYiOjE3OTc4ODI5MDd9.jnz5qtatJpVxAwrfE-FvFT0Jqb0NiBt7MaMQ2iULl5U",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk4NDg3OTE5LCJuYmYiOjE3OTc4ODMxMTl9.XI_nscH-OUPGZLjxbxDqOKHxhfT1S2P35YrBVP1jbuI",
+    "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk4NDg4MDM4LCJuYmYiOjE3OTc4ODMyMzh9.1CE0ZtvktFDtP36vKi_jHot4Yq2NNrfn6B2WnOEJFkg",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk4NDgwNzg0LCJuYmYiOjE3OTc4NzU5ODR9.qTSRjbw0DpZcEbbYmcSZZcoo4_QbnBbaUuKzW1pAMTQ",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk4NDgwODk4LCJuYmYiOjE3OTc4NzYwOTh9.eM69iO6ZkaTZDC1YmzfCymtVFCpDJiO5a0Agt2KAekA",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk4NDgyMTkzLCJuYmYiOjE3OTc4NzczOTN9.POaiKe457u-rclRWR8Yfx0yNhCqSaGTnhrcjenCEtm0"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-21T19:57:40.423446+00:00"
+   "ultimo_ok": "2026-12-21T19:59:40.263316+00:00"
   }
  },
  "latido": "2026-12-21",
