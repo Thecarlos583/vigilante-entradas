@@ -167,7 +167,8 @@
   "rawayana sumo tres conciertos en caracas anuncio nuevas fechas para abril de 2027",
   "colapsa la venta de entradas para rawayana en el monumental fila virtual supera los 250 mi",
   "rawayana suma tres fechas en el monumental simon bolivar y llega a seis conciertos",
-  "rawayana agota tres nuevas fechas en caracas"
+  "rawayana agota tres nuevas fechas en caracas",
+  "rawayana suma tres nuevas fechas en caracas para su gira mundial y completa seis funciones"
  ],
  "fuentes": {
   "google-1": {
@@ -189,7 +190,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-22T16:22:57.566259+00:00"
+   "ultimo_ok": "2026-12-22T16:30:58.196007+00:00"
   },
   "google-4": {
    "fallos": 0,
@@ -224,7 +225,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-22T16:22:57.566259+00:00"
+   "ultimo_ok": "2026-12-22T16:30:58.196007+00:00"
   },
   "rawayana-web": {
    "fallos": 0,
@@ -233,7 +234,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-22T16:28:57.976438+00:00"
+   "ultimo_ok": "2026-12-22T16:30:58.196007+00:00"
   },
   "after-web": {
    "fallos": 0,
@@ -242,10 +243,10 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-22T16:28:57.976438+00:00"
+   "ultimo_ok": "2026-12-22T16:30:58.196007+00:00"
   },
   "ticketmundo": {
-   "fallos": 1962,
+   "fallos": 1963,
    "avisado": true,
    "iniciada": true,
    "vistos": [],
@@ -331,7 +332,7 @@
     "https://youtube.com/shorts/xGRG6iLtemA"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-22T16:28:57.976438+00:00"
+   "ultimo_ok": "2026-12-22T16:30:58.196007+00:00"
   },
   "maketicket": {
    "fallos": 0,
@@ -392,7 +393,7 @@
     "https://www.instagram.com/visual.lab"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-22T16:28:57.976438+00:00"
+   "ultimo_ok": "2026-12-22T16:30:58.196007+00:00"
   },
   "maketicket-sitemap": {
    "fallos": 0,
@@ -513,7 +514,7 @@
     "https://maketicket.online/terminos.html"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-22T16:28:57.976438+00:00"
+   "ultimo_ok": "2026-12-22T16:30:58.196007+00:00"
   },
   "ticketplate-sitemap": {
    "fallos": 0,
@@ -592,7 +593,7 @@
     "https://www.ticketplate.com/yoha-run-and-coffee-party-2612200600"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-22T16:28:57.976438+00:00"
+   "ultimo_ok": "2026-12-22T16:30:58.196007+00:00"
   },
   "tuentrada": {
    "fallos": 0,
@@ -723,7 +724,7 @@
     "https://x.com/tuentrada"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-22T16:28:57.976438+00:00"
+   "ultimo_ok": "2026-12-22T16:30:58.196007+00:00"
   },
   "tuentrada-sitemap": {
    "fallos": 0,
@@ -1106,7 +1107,7 @@
     "https://www.tuentrada.com/viudaehijas-pinamar"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-22T16:28:57.976438+00:00"
+   "ultimo_ok": "2026-12-22T16:30:58.196007+00:00"
   },
   "mdticket": {
    "fallos": 0,
@@ -1209,7 +1210,7 @@
     "https://www.mdticket.com/tienda/puntos-de-venta/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-22T16:28:57.976438+00:00"
+   "ultimo_ok": "2026-12-22T16:30:58.196007+00:00"
   },
   "banesco-promos": {
    "fallos": 0,
@@ -1251,7 +1252,7 @@
     "https://www.banesco.com/lonuevo/tu-seguridad-evoluciona-con-la-clave-dinamica/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-22T16:28:57.976438+00:00"
+   "ultimo_ok": "2026-12-22T16:30:58.196007+00:00"
   },
   "banesco-prensa": {
    "fallos": 0,
@@ -2182,7 +2183,7 @@
     "https://www.banesco.com/nota-de-prensa/zoom-es-el-nuevo-aliado-de-nativa-para-servicios-de-courier/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-22T16:28:57.976438+00:00"
+   "ultimo_ok": "2026-12-22T16:30:58.196007+00:00"
   },
   "banesco-paginas": {
    "fallos": 0,
@@ -2359,7 +2360,7 @@
     "https://www.banesco.com/tasas-cargos-y-tarifas/tasas-pasivas-personas/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-22T16:28:57.976438+00:00"
+   "ultimo_ok": "2026-12-22T16:30:58.196007+00:00"
   },
   "banesco-inicio": {
    "fallos": 0,
@@ -2545,7 +2546,7 @@
     "https://youtu.be/umV-sgXvDyw?si=OFvpqD1_CO7w46-v"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-22T16:28:57.976438+00:00"
+   "ultimo_ok": "2026-12-22T16:30:58.196007+00:00"
   },
   "google-5": {
    "fallos": 0,
@@ -2615,7 +2616,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-22T16:24:58.193630+00:00"
+   "ultimo_ok": "2026-12-22T16:30:58.196007+00:00"
   },
   "fb-rawayana": {
    "fallos": 0,
@@ -2640,7 +2641,7 @@
    "iniciada": true,
    "publicaciones": 14,
    "desde": null,
-   "ultimo_ok": "2026-12-22T16:24:58.193630+00:00"
+   "ultimo_ok": "2026-12-22T16:30:58.196007+00:00"
   },
   "cusica-web": {
    "fallos": 0,
@@ -4867,10 +4868,11 @@
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk4NTUyNzE5LCJuYmYiOjE3OTc5NDc5MTl9.Qsoge-sA8leUIMqxp1ow0vUr6j0jZfu2J35YlGkGDXk",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk4NTUyODczLCJuYmYiOjE3OTc5NDgwNzN9.57DS_29sE5R73AQCCn81HayoQ9-flHn1z5txi4OOYJA",
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk4NTUzNTgxLCJuYmYiOjE3OTc5NDg3ODF9.A2KHBbZz-MQs6No1jMxOPNip1R8_8i-uGdxpwTAbQI0",
-    "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk4NTUzNzAyLCJuYmYiOjE3OTc5NDg5MDJ9.MHi-R7-bpEURqo4ETCT-uqnxM1Fc2c8j-0Nmu8Pz4Ak"
+    "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk4NTUzNzAyLCJuYmYiOjE3OTc5NDg5MDJ9.MHi-R7-bpEURqo4ETCT-uqnxM1Fc2c8j-0Nmu8Pz4Ak",
+    "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk4NTYxOTEwLCJuYmYiOjE3OTc5NTcxMTB9.JqfenZvbzfQXK39A6qq1cRwVB_Yr8blVgrQoZr0SdKI"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-22T16:28:57.976438+00:00"
+   "ultimo_ok": "2026-12-22T16:30:58.196007+00:00"
   }
  },
  "latido": "2026-12-22",
