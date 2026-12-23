@@ -243,7 +243,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-23T22:07:02.467110+00:00"
+   "ultimo_ok": "2026-12-23T22:15:02.503743+00:00"
   },
   "google-4": {
    "fallos": 0,
@@ -278,7 +278,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-23T22:07:02.467110+00:00"
+   "ultimo_ok": "2026-12-23T22:15:02.503743+00:00"
   },
   "rawayana-web": {
    "fallos": 0,
@@ -287,7 +287,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-23T22:13:02.771675+00:00"
+   "ultimo_ok": "2026-12-23T22:15:02.503743+00:00"
   },
   "after-web": {
    "fallos": 0,
@@ -296,10 +296,10 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-23T22:13:02.771675+00:00"
+   "ultimo_ok": "2026-12-23T22:15:02.503743+00:00"
   },
   "ticketmundo": {
-   "fallos": 2861,
+   "fallos": 2862,
    "avisado": true,
    "iniciada": true,
    "vistos": [],
@@ -349,7 +349,9 @@
    "fallos": 0,
    "avisado": false,
    "iniciada": true,
-   "vistos": [],
+   "vistos": [
+    "https://rawayana2027.ticketmundo.com.ve/"
+   ],
    "enlaces": [
     "https://alleh2027.ticketmundo.com.ve/",
     "https://backstage.ticketmundo.com/login",
@@ -367,6 +369,7 @@
     "https://losmesoneros.ticketmundo.com.ve/",
     "https://moratenvenezuela.ticketmundo.com.ve/",
     "https://pcm2027.ticketmundo.com.ve/",
+    "https://rawayana2027.ticketmundo.com.ve/",
     "https://teatro.ticketmundo.com.ve/",
     "https://ticketmundo.com.ve/",
     "https://ticketmundo.com.ve/#/",
@@ -385,7 +388,7 @@
     "https://youtube.com/shorts/xGRG6iLtemA"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T22:13:02.771675+00:00"
+   "ultimo_ok": "2026-12-23T22:15:02.503743+00:00"
   },
   "maketicket": {
    "fallos": 0,
@@ -446,7 +449,7 @@
     "https://www.instagram.com/visual.lab"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T22:13:02.771675+00:00"
+   "ultimo_ok": "2026-12-23T22:15:02.503743+00:00"
   },
   "maketicket-sitemap": {
    "fallos": 0,
@@ -567,7 +570,7 @@
     "https://maketicket.online/terminos.html"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T22:13:02.771675+00:00"
+   "ultimo_ok": "2026-12-23T22:15:02.503743+00:00"
   },
   "ticketplate-sitemap": {
    "fallos": 0,
@@ -649,7 +652,7 @@
     "https://www.ticketplate.com/yoha-run-and-coffee-party-2612200600"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T22:13:02.771675+00:00"
+   "ultimo_ok": "2026-12-23T22:15:02.503743+00:00"
   },
   "tuentrada": {
    "fallos": 0,
@@ -781,7 +784,7 @@
     "https://x.com/tuentrada"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T22:13:02.771675+00:00"
+   "ultimo_ok": "2026-12-23T22:15:02.503743+00:00"
   },
   "tuentrada-sitemap": {
    "fallos": 0,
@@ -1164,7 +1167,7 @@
     "https://www.tuentrada.com/viudaehijas-pinamar"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T22:13:02.771675+00:00"
+   "ultimo_ok": "2026-12-23T22:15:02.503743+00:00"
   },
   "mdticket": {
    "fallos": 0,
@@ -1271,7 +1274,7 @@
     "https://www.mdticket.com/tienda/puntos-de-venta/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T22:13:02.771675+00:00"
+   "ultimo_ok": "2026-12-23T22:15:02.503743+00:00"
   },
   "banesco-promos": {
    "fallos": 0,
@@ -1313,7 +1316,7 @@
     "https://www.banesco.com/lonuevo/tu-seguridad-evoluciona-con-la-clave-dinamica/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T22:13:02.771675+00:00"
+   "ultimo_ok": "2026-12-23T22:15:02.503743+00:00"
   },
   "banesco-prensa": {
    "fallos": 0,
@@ -2245,7 +2248,7 @@
     "https://www.banesco.com/nota-de-prensa/zoom-es-el-nuevo-aliado-de-nativa-para-servicios-de-courier/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T22:13:02.771675+00:00"
+   "ultimo_ok": "2026-12-23T22:15:02.503743+00:00"
   },
   "banesco-paginas": {
    "fallos": 0,
@@ -2422,7 +2425,7 @@
     "https://www.banesco.com/tasas-cargos-y-tarifas/tasas-pasivas-personas/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T22:13:02.771675+00:00"
+   "ultimo_ok": "2026-12-23T22:15:02.503743+00:00"
   },
   "banesco-inicio": {
    "fallos": 0,
@@ -2608,7 +2611,7 @@
     "https://youtu.be/umV-sgXvDyw?si=OFvpqD1_CO7w46-v"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T22:13:02.771675+00:00"
+   "ultimo_ok": "2026-12-23T22:15:02.503743+00:00"
   },
   "google-5": {
    "fallos": 0,
@@ -2660,7 +2663,7 @@
    ],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-23T22:09:03.321124+00:00"
+   "ultimo_ok": "2026-12-23T22:15:02.503743+00:00"
   },
   "tt-concerts": {
    "fallos": 0,
@@ -2669,7 +2672,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-23T22:09:03.321124+00:00"
+   "ultimo_ok": "2026-12-23T22:15:02.503743+00:00"
   },
   "tt-cusica": {
    "fallos": 1,
@@ -2687,7 +2690,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-23T22:09:03.321124+00:00"
+   "ultimo_ok": "2026-12-23T22:15:02.503743+00:00"
   },
   "ig-rawayana": {
    "fallos": 0,
@@ -5221,12 +5224,14 @@
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk4NjYzOTg0LCJuYmYiOjE3OTgwNTkxODR9.LdVZsh1r3x78KFxR6BoGfJ8322LSRWWOyNpc3VN1RDw"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T22:13:02.771675+00:00"
+   "ultimo_ok": "2026-12-23T22:15:02.503743+00:00"
   }
  },
  "latido": "2026-12-23",
  "ultimo_rumor_urgente": "2026-12-23T18:39:30.045918+00:00",
- "lugares": {},
+ "lugares": {
+  "https://rawayana2027.ticketmundo.com.ve/": "Ticketmundo conciertos"
+ },
  "recordados": [
   "2026-12-21T20:00:00-04:00",
   "2026-12-22T09:00:00-04:00",
@@ -5235,9 +5240,9 @@
   "2026-12-22T09:55:00-04:00"
  ],
  "venta": {
-  "issue": 27,
-  "titulo": "Rawayana en Caracas: más de 200 mil personas en cola virtual para comprar entradas",
-  "url": "https://diariodelosandes.com/rawayana-en-caracas-mas-200-mil-personas-en-cola-virtual-para-comprar-entradas/",
-  "ultimo": "2026-12-23T22:05:02.679012+00:00"
+  "issue": 30,
+  "titulo": "https://rawayana2027.ticketmundo.com.ve/",
+  "url": "https://rawayana2027.ticketmundo.com.ve/",
+  "ultimo": "2026-12-23T22:15:02.503743+00:00"
  }
 }
