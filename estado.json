@@ -197,7 +197,8 @@
   "rawayana agota seis fechas en el estadio monumental de caracas para abril de 2027",
   "locura total rawayana agoto sus seis conciertos en el estadio monumental de caracas",
   "rawayana corona un sold out inedito en venezuela seis estadios agotados en menos de 24 hor",
-  "rawayana agota seis conciertos en el monumental de caracas"
+  "rawayana agota seis conciertos en el monumental de caracas",
+  "rawayana agoto en horas las seis funciones en caracas y el publico pide mas fechas"
  ],
  "fuentes": {
   "google-1": {
@@ -219,7 +220,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-23T15:58:59.818976+00:00"
+   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
   },
   "google-4": {
    "fallos": 0,
@@ -254,7 +255,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-23T15:58:59.818976+00:00"
+   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
   },
   "rawayana-web": {
    "fallos": 0,
@@ -263,7 +264,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:05:00.227068+00:00"
+   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
   },
   "after-web": {
    "fallos": 0,
@@ -272,10 +273,10 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:05:00.227068+00:00"
+   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
   },
   "ticketmundo": {
-   "fallos": 2676,
+   "fallos": 2677,
    "avisado": true,
    "iniciada": true,
    "vistos": [],
@@ -361,7 +362,7 @@
     "https://youtube.com/shorts/xGRG6iLtemA"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:05:00.227068+00:00"
+   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
   },
   "maketicket": {
    "fallos": 0,
@@ -422,7 +423,7 @@
     "https://www.instagram.com/visual.lab"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:05:00.227068+00:00"
+   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
   },
   "maketicket-sitemap": {
    "fallos": 0,
@@ -543,7 +544,7 @@
     "https://maketicket.online/terminos.html"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:05:00.227068+00:00"
+   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
   },
   "ticketplate-sitemap": {
    "fallos": 0,
@@ -624,7 +625,7 @@
     "https://www.ticketplate.com/yoha-run-and-coffee-party-2612200600"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:05:00.227068+00:00"
+   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
   },
   "tuentrada": {
    "fallos": 0,
@@ -756,7 +757,7 @@
     "https://x.com/tuentrada"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:05:00.227068+00:00"
+   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
   },
   "tuentrada-sitemap": {
    "fallos": 0,
@@ -1139,7 +1140,7 @@
     "https://www.tuentrada.com/viudaehijas-pinamar"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:05:00.227068+00:00"
+   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
   },
   "mdticket": {
    "fallos": 0,
@@ -1246,7 +1247,7 @@
     "https://www.mdticket.com/tienda/puntos-de-venta/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:05:00.227068+00:00"
+   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
   },
   "banesco-promos": {
    "fallos": 0,
@@ -1288,7 +1289,7 @@
     "https://www.banesco.com/lonuevo/tu-seguridad-evoluciona-con-la-clave-dinamica/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:05:00.227068+00:00"
+   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
   },
   "banesco-prensa": {
    "fallos": 0,
@@ -2219,7 +2220,7 @@
     "https://www.banesco.com/nota-de-prensa/zoom-es-el-nuevo-aliado-de-nativa-para-servicios-de-courier/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:05:00.227068+00:00"
+   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
   },
   "banesco-paginas": {
    "fallos": 0,
@@ -2396,7 +2397,7 @@
     "https://www.banesco.com/tasas-cargos-y-tarifas/tasas-pasivas-personas/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:05:00.227068+00:00"
+   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
   },
   "banesco-inicio": {
    "fallos": 0,
@@ -2582,7 +2583,7 @@
     "https://youtu.be/umV-sgXvDyw?si=OFvpqD1_CO7w46-v"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:05:00.227068+00:00"
+   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
   },
   "google-5": {
    "fallos": 0,
@@ -2646,7 +2647,7 @@
    "ultimo_ok": "2026-12-23T16:02:59.370397+00:00"
   },
   "tt-cusica": {
-   "fallos": 1,
+   "fallos": 2,
    "avisado": false,
    "iniciada": true,
    "vistos": [],
@@ -2677,7 +2678,7 @@
    "iniciada": true,
    "publicaciones": 12,
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:00:59.374961+00:00"
+   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
   },
   "cusica-web": {
    "fallos": 0,
@@ -5127,7 +5128,7 @@
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk4NjQzOTAxLCJuYmYiOjE3OTgwMzkxMDF9.w6_HpVmU3qgtmPC-S6S7dtRZ7mGGyrhtBA2dbPiFxfk"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:05:00.227068+00:00"
+   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
   }
  },
  "latido": "2026-12-23",
