@@ -198,7 +198,8 @@
   "locura total rawayana agoto sus seis conciertos en el estadio monumental de caracas",
   "rawayana corona un sold out inedito en venezuela seis estadios agotados en menos de 24 hor",
   "rawayana agota seis conciertos en el monumental de caracas",
-  "rawayana agoto en horas las seis funciones en caracas y el publico pide mas fechas"
+  "rawayana agoto en horas las seis funciones en caracas y el publico pide mas fechas",
+  "rawayana agota seis conciertos en caracas y el publico pide nuevas fechas"
  ],
  "fuentes": {
   "google-1": {
@@ -213,7 +214,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:00:59.374961+00:00"
+   "ultimo_ok": "2026-12-23T16:09:00.083149+00:00"
   },
   "google-3": {
    "fallos": 0,
@@ -248,7 +249,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:00:59.374961+00:00"
+   "ultimo_ok": "2026-12-23T16:09:00.083149+00:00"
   },
   "bing-4": {
    "fallos": 0,
@@ -264,7 +265,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
+   "ultimo_ok": "2026-12-23T16:09:00.083149+00:00"
   },
   "after-web": {
    "fallos": 0,
@@ -273,10 +274,10 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
+   "ultimo_ok": "2026-12-23T16:09:00.083149+00:00"
   },
   "ticketmundo": {
-   "fallos": 2677,
+   "fallos": 2678,
    "avisado": true,
    "iniciada": true,
    "vistos": [],
@@ -362,7 +363,7 @@
     "https://youtube.com/shorts/xGRG6iLtemA"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
+   "ultimo_ok": "2026-12-23T16:09:00.083149+00:00"
   },
   "maketicket": {
    "fallos": 0,
@@ -423,7 +424,7 @@
     "https://www.instagram.com/visual.lab"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
+   "ultimo_ok": "2026-12-23T16:09:00.083149+00:00"
   },
   "maketicket-sitemap": {
    "fallos": 0,
@@ -544,7 +545,7 @@
     "https://maketicket.online/terminos.html"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
+   "ultimo_ok": "2026-12-23T16:09:00.083149+00:00"
   },
   "ticketplate-sitemap": {
    "fallos": 0,
@@ -625,7 +626,7 @@
     "https://www.ticketplate.com/yoha-run-and-coffee-party-2612200600"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
+   "ultimo_ok": "2026-12-23T16:09:00.083149+00:00"
   },
   "tuentrada": {
    "fallos": 0,
@@ -757,7 +758,7 @@
     "https://x.com/tuentrada"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
+   "ultimo_ok": "2026-12-23T16:09:00.083149+00:00"
   },
   "tuentrada-sitemap": {
    "fallos": 0,
@@ -1140,7 +1141,7 @@
     "https://www.tuentrada.com/viudaehijas-pinamar"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
+   "ultimo_ok": "2026-12-23T16:09:00.083149+00:00"
   },
   "mdticket": {
    "fallos": 0,
@@ -1247,7 +1248,7 @@
     "https://www.mdticket.com/tienda/puntos-de-venta/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
+   "ultimo_ok": "2026-12-23T16:09:00.083149+00:00"
   },
   "banesco-promos": {
    "fallos": 0,
@@ -1289,7 +1290,7 @@
     "https://www.banesco.com/lonuevo/tu-seguridad-evoluciona-con-la-clave-dinamica/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
+   "ultimo_ok": "2026-12-23T16:09:00.083149+00:00"
   },
   "banesco-prensa": {
    "fallos": 0,
@@ -2220,7 +2221,7 @@
     "https://www.banesco.com/nota-de-prensa/zoom-es-el-nuevo-aliado-de-nativa-para-servicios-de-courier/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
+   "ultimo_ok": "2026-12-23T16:09:00.083149+00:00"
   },
   "banesco-paginas": {
    "fallos": 0,
@@ -2397,7 +2398,7 @@
     "https://www.banesco.com/tasas-cargos-y-tarifas/tasas-pasivas-personas/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
+   "ultimo_ok": "2026-12-23T16:09:00.083149+00:00"
   },
   "banesco-inicio": {
    "fallos": 0,
@@ -2583,7 +2584,7 @@
     "https://youtu.be/umV-sgXvDyw?si=OFvpqD1_CO7w46-v"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
+   "ultimo_ok": "2026-12-23T16:09:00.083149+00:00"
   },
   "google-5": {
    "fallos": 0,
@@ -2597,7 +2598,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:00:59.374961+00:00"
+   "ultimo_ok": "2026-12-23T16:09:00.083149+00:00"
   },
   "bing-5": {
    "fallos": 0,
@@ -2635,15 +2636,15 @@
    ],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:02:59.370397+00:00"
+   "ultimo_ok": "2026-12-23T16:09:00.083149+00:00"
   },
   "tt-concerts": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true,
    "vistos": [],
    "enlaces": [],
-   "desde": null,
+   "desde": "2026-12-23T16:09:00.083149+00:00",
    "ultimo_ok": "2026-12-23T16:02:59.370397+00:00"
   },
   "tt-cusica": {
@@ -2662,7 +2663,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:02:59.370397+00:00"
+   "ultimo_ok": "2026-12-23T16:09:00.083149+00:00"
   },
   "ig-rawayana": {
    "fallos": 0,
@@ -5128,7 +5129,7 @@
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk4NjQzOTAxLCJuYmYiOjE3OTgwMzkxMDF9.w6_HpVmU3qgtmPC-S6S7dtRZ7mGGyrhtBA2dbPiFxfk"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-23T16:06:59.779549+00:00"
+   "ultimo_ok": "2026-12-23T16:09:00.083149+00:00"
   }
  },
  "latido": "2026-12-23",
@@ -5145,6 +5146,6 @@
   "issue": 27,
   "titulo": "Rawayana en Caracas: más de 200 mil personas en cola virtual para comprar entradas",
   "url": "https://diariodelosandes.com/rawayana-en-caracas-mas-200-mil-personas-en-cola-virtual-para-comprar-entradas/",
-  "ultimo": "2026-12-23T15:09:22.597479+00:00"
+  "ultimo": "2026-12-23T16:09:00.083149+00:00"
  }
 }
