@@ -260,7 +260,8 @@
   "ya son 9 fechas rawayana suma tres conciertos mas en su regreso a casa",
   "rawayana agrega tres nuevas fechas a su regreso a venezuela tras agotarse seis funciones",
   "venezuela rawayana abre tres nuevas fechas en el monumental",
-  "entradas falsas de rawayana robaron 12 002 usdt y la proxima venta es el 6 de enero"
+  "entradas falsas de rawayana robaron 12 002 usdt y la proxima venta es el 6 de enero",
+  "estafa con entradas de rawayana tres paginas falsas de ticketmundo cobraron al menos 12 00"
  ],
  "fuentes": {
   "google-1": {
@@ -282,7 +283,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-26T18:15:35.691558+00:00"
+   "ultimo_ok": "2026-12-26T18:23:35.853689+00:00"
   },
   "google-4": {
    "fallos": 0,
@@ -317,7 +318,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-26T18:15:35.691558+00:00"
+   "ultimo_ok": "2026-12-26T18:23:35.853689+00:00"
   },
   "rawayana-web": {
    "fallos": 0,
@@ -326,7 +327,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-26T18:21:36.351101+00:00"
+   "ultimo_ok": "2026-12-26T18:23:35.853689+00:00"
   },
   "after-web": {
    "fallos": 0,
@@ -335,10 +336,10 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-26T18:21:36.351101+00:00"
+   "ultimo_ok": "2026-12-26T18:23:35.853689+00:00"
   },
   "ticketmundo": {
-   "fallos": 4925,
+   "fallos": 4926,
    "avisado": true,
    "iniciada": true,
    "vistos": [],
@@ -427,7 +428,7 @@
     "https://youtube.com/shorts/xGRG6iLtemA"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-26T18:21:36.351101+00:00"
+   "ultimo_ok": "2026-12-26T18:23:35.853689+00:00"
   },
   "maketicket": {
    "fallos": 0,
@@ -489,7 +490,7 @@
     "https://www.instagram.com/visual.lab"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-26T18:21:36.351101+00:00"
+   "ultimo_ok": "2026-12-26T18:23:35.853689+00:00"
   },
   "maketicket-sitemap": {
    "fallos": 0,
@@ -611,7 +612,7 @@
     "https://maketicket.online/terminos.html"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-26T18:21:36.351101+00:00"
+   "ultimo_ok": "2026-12-26T18:23:35.853689+00:00"
   },
   "ticketplate-sitemap": {
    "fallos": 0,
@@ -693,7 +694,7 @@
     "https://www.ticketplate.com/yoha-run-and-coffee-party-2612200600"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-26T18:21:36.351101+00:00"
+   "ultimo_ok": "2026-12-26T18:23:35.853689+00:00"
   },
   "tuentrada": {
    "fallos": 0,
@@ -825,7 +826,7 @@
     "https://x.com/tuentrada"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-26T18:21:36.351101+00:00"
+   "ultimo_ok": "2026-12-26T18:23:35.853689+00:00"
   },
   "tuentrada-sitemap": {
    "fallos": 0,
@@ -1208,7 +1209,7 @@
     "https://www.tuentrada.com/viudaehijas-pinamar"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-26T18:21:36.351101+00:00"
+   "ultimo_ok": "2026-12-26T18:23:35.853689+00:00"
   },
   "mdticket": {
    "fallos": 0,
@@ -1315,7 +1316,7 @@
     "https://www.mdticket.com/tienda/puntos-de-venta/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-26T18:21:36.351101+00:00"
+   "ultimo_ok": "2026-12-26T18:23:35.853689+00:00"
   },
   "banesco-promos": {
    "fallos": 0,
@@ -1357,7 +1358,7 @@
     "https://www.banesco.com/lonuevo/tu-seguridad-evoluciona-con-la-clave-dinamica/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-26T18:21:36.351101+00:00"
+   "ultimo_ok": "2026-12-26T18:23:35.853689+00:00"
   },
   "banesco-prensa": {
    "fallos": 0,
@@ -2289,7 +2290,7 @@
     "https://www.banesco.com/nota-de-prensa/zoom-es-el-nuevo-aliado-de-nativa-para-servicios-de-courier/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-26T18:21:36.351101+00:00"
+   "ultimo_ok": "2026-12-26T18:23:35.853689+00:00"
   },
   "banesco-paginas": {
    "fallos": 0,
@@ -2466,7 +2467,7 @@
     "https://www.banesco.com/tasas-cargos-y-tarifas/tasas-pasivas-personas/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-26T18:21:36.351101+00:00"
+   "ultimo_ok": "2026-12-26T18:23:35.853689+00:00"
   },
   "banesco-inicio": {
    "fallos": 0,
@@ -2652,7 +2653,7 @@
     "https://youtu.be/umV-sgXvDyw?si=OFvpqD1_CO7w46-v"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-26T18:21:36.351101+00:00"
+   "ultimo_ok": "2026-12-26T18:23:35.853689+00:00"
   },
   "google-5": {
    "fallos": 0,
@@ -2692,7 +2693,7 @@
    ],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-26T18:17:35.982851+00:00"
+   "ultimo_ok": "2026-12-26T18:23:35.853689+00:00"
   },
   "th-concerts": {
    "fallos": 0,
@@ -2739,7 +2740,7 @@
    "iniciada": true,
    "publicaciones": 81,
    "desde": null,
-   "ultimo_ok": "2026-12-26T18:17:35.982851+00:00"
+   "ultimo_ok": "2026-12-26T18:23:35.853689+00:00"
   },
   "ig-58nation": {
    "fallos": 0,
@@ -5680,7 +5681,7 @@
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk4OTEyMTM2LCJuYmYiOjE3OTgzMDczMzZ9.4WMXPIvFRFw0yaoNHc3D8NgPOcbaKFkWJCs-KD9_rNo"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-26T18:21:36.351101+00:00"
+   "ultimo_ok": "2026-12-26T18:23:35.853689+00:00"
   }
  },
  "latido": "2026-12-26",
