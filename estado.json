@@ -272,7 +272,8 @@
   "contrapunto te explica que es una residencia musical rawayana es el primero en hacerlo en ",
   "rawayana llevara el after por toda venezuela en septiembre tras demanda de sus fanaticos",
   "rawayana suma tres nuevas fechas para conciertos en caracas",
-  "rawayana agota en pocas horas las seis funciones anunciadas en caracas"
+  "rawayana agota en pocas horas las seis funciones anunciadas en caracas",
+  "estafan a seguidores de rawayana con entradas falsas"
  ],
  "fuentes": {
   "google-1": {
@@ -301,14 +302,14 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-28T14:28:25.292960+00:00"
+   "ultimo_ok": "2026-12-28T14:36:24.938754+00:00"
   },
   "bing-1": {
    "fallos": 0,
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-28T14:28:25.292960+00:00"
+   "ultimo_ok": "2026-12-28T14:36:24.938754+00:00"
   },
   "bing-2": {
    "fallos": 0,
@@ -338,7 +339,7 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-28T14:34:24.973043+00:00"
+   "ultimo_ok": "2026-12-28T14:36:24.938754+00:00"
   },
   "after-web": {
    "fallos": 0,
@@ -347,10 +348,10 @@
    "vistos": [],
    "enlaces": [],
    "desde": null,
-   "ultimo_ok": "2026-12-28T14:34:24.973043+00:00"
+   "ultimo_ok": "2026-12-28T14:36:24.938754+00:00"
   },
   "ticketmundo": {
-   "fallos": 6249,
+   "fallos": 6250,
    "avisado": true,
    "iniciada": true,
    "vistos": [],
@@ -439,7 +440,7 @@
     "https://youtube.com/shorts/xGRG6iLtemA"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-28T14:34:24.973043+00:00"
+   "ultimo_ok": "2026-12-28T14:36:24.938754+00:00"
   },
   "maketicket": {
    "fallos": 0,
@@ -501,7 +502,7 @@
     "https://www.instagram.com/visual.lab"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-28T14:34:24.973043+00:00"
+   "ultimo_ok": "2026-12-28T14:36:24.938754+00:00"
   },
   "maketicket-sitemap": {
    "fallos": 0,
@@ -623,7 +624,7 @@
     "https://maketicket.online/terminos.html"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-28T14:34:24.973043+00:00"
+   "ultimo_ok": "2026-12-28T14:36:24.938754+00:00"
   },
   "ticketplate-sitemap": {
    "fallos": 0,
@@ -705,7 +706,7 @@
     "https://www.ticketplate.com/yoha-run-and-coffee-party-2612200600"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-28T14:34:24.973043+00:00"
+   "ultimo_ok": "2026-12-28T14:36:24.938754+00:00"
   },
   "tuentrada": {
    "fallos": 0,
@@ -839,7 +840,7 @@
     "https://x.com/tuentrada"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-28T14:34:24.973043+00:00"
+   "ultimo_ok": "2026-12-28T14:36:24.938754+00:00"
   },
   "tuentrada-sitemap": {
    "fallos": 0,
@@ -1222,7 +1223,7 @@
     "https://www.tuentrada.com/viudaehijas-pinamar"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-28T14:34:24.973043+00:00"
+   "ultimo_ok": "2026-12-28T14:36:24.938754+00:00"
   },
   "mdticket": {
    "fallos": 0,
@@ -1329,7 +1330,7 @@
     "https://www.mdticket.com/tienda/puntos-de-venta/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-28T14:34:24.973043+00:00"
+   "ultimo_ok": "2026-12-28T14:36:24.938754+00:00"
   },
   "banesco-promos": {
    "fallos": 0,
@@ -1371,7 +1372,7 @@
     "https://www.banesco.com/lonuevo/tu-seguridad-evoluciona-con-la-clave-dinamica/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-28T14:34:24.973043+00:00"
+   "ultimo_ok": "2026-12-28T14:36:24.938754+00:00"
   },
   "banesco-prensa": {
    "fallos": 0,
@@ -2303,7 +2304,7 @@
     "https://www.banesco.com/nota-de-prensa/zoom-es-el-nuevo-aliado-de-nativa-para-servicios-de-courier/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-28T14:34:24.973043+00:00"
+   "ultimo_ok": "2026-12-28T14:36:24.938754+00:00"
   },
   "banesco-paginas": {
    "fallos": 0,
@@ -2480,7 +2481,7 @@
     "https://www.banesco.com/tasas-cargos-y-tarifas/tasas-pasivas-personas/"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-28T14:34:24.973043+00:00"
+   "ultimo_ok": "2026-12-28T14:36:24.938754+00:00"
   },
   "banesco-inicio": {
    "fallos": 0,
@@ -2666,7 +2667,7 @@
     "https://youtu.be/umV-sgXvDyw?si=OFvpqD1_CO7w46-v"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-28T14:34:24.973043+00:00"
+   "ultimo_ok": "2026-12-28T14:36:24.938754+00:00"
   },
   "google-5": {
    "fallos": 0,
@@ -2687,7 +2688,7 @@
    "avisado": false,
    "iniciada": true,
    "desde": null,
-   "ultimo_ok": "2026-12-28T14:28:25.292960+00:00"
+   "ultimo_ok": "2026-12-28T14:36:24.938754+00:00"
   },
   "bing-6": {
    "fallos": 0,
@@ -2732,12 +2733,12 @@
    "ultimo_ok": "2026-12-28T14:32:24.843680+00:00"
   },
   "tt-cusica": {
-   "fallos": 0,
+   "fallos": 1,
    "avisado": false,
    "iniciada": true,
    "vistos": [],
    "enlaces": [],
-   "desde": null,
+   "desde": "2026-12-28T14:36:24.938754+00:00",
    "ultimo_ok": "2026-12-28T14:30:24.881298+00:00"
   },
   "fb-rawayana": {
@@ -2763,7 +2764,7 @@
    "iniciada": true,
    "publicaciones": 16,
    "desde": null,
-   "ultimo_ok": "2026-12-28T14:30:24.881298+00:00"
+   "ultimo_ok": "2026-12-28T14:36:24.938754+00:00"
   },
   "cusica-web": {
    "fallos": 0,
@@ -5773,11 +5774,11 @@
     "https://shopify.com/62933565488/account?locale=es&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpOXR1N2otc2IubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk5MDYzOTExLCJuYmYiOjE3OTg0NTkxMTF9.6Z4WW7nE0zyeBvVfbOUy2Xlg5klG8WqVAP9ym4u4eRg"
    ],
    "desde": null,
-   "ultimo_ok": "2026-12-28T14:34:24.973043+00:00"
+   "ultimo_ok": "2026-12-28T14:36:24.938754+00:00"
   }
  },
  "latido": "2026-12-28",
- "ultimo_rumor_urgente": "2026-12-27T22:05:28.415651+00:00",
+ "ultimo_rumor_urgente": "2026-12-28T14:36:24.938754+00:00",
  "lugares": {
   "https://rawayana2027.ticketmundo.com.ve/": "Ticketmundo conciertos"
  },
